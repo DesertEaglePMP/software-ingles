@@ -17,7 +17,7 @@ export function anki(){const f=s=>String(s??'').replace(/[\t\n\r]+/g,' ').replac
 /* ---------- Obsidian: bóveda con notas enlazadas ---------- */
 const plain=s=>s.replace(/[\\/:*?"<>|#^[\]]/g,'').trim();
 const uName=u=>`${u.lv} ${u.id.split('-')[1]} ${plain(u.t)}`;
-export const unitMd=(u,link=w=>`**${w}**`)=>`## Aprende\n${u.learn.join('\n\n')}\n\n## Ejemplos\n${u.ex.map(([a,b])=>`- **${a}** ${b}`).join('\n')}\n\n## Errores frecuentes\n${u.trap.map(([a,b,c])=>`- ~~${a}~~ → **${b}**. ${c}`).join('\n')}\n\n## Palabras\n${u.vocab.map(wordOf).filter(Boolean).map(w=>`- ${link(w.w)}: ${w.es}`).join('\n')}\n\n## Tarea\n${u.task.p}\n`;
+export const unitMd=(u,link=w=>`**${w}**`)=>`## Aprende\n${u.learn.join('\n\n')}\n\n## Ejemplos\n${u.ex.map(([a,b])=>`- **${a}** ${b}`).join('\n')}\n\n## Errores frecuentes\n${u.trap.map(([a,b,c])=>`- ~~${a}~~ → **${b}** ${c}`).join('\n')}\n\n## Palabras\n${u.vocab.map(wordOf).filter(Boolean).map(w=>`- ${link(w.w)}: ${w.es}`).join('\n')}\n\n## Tarea\n${u.task.p}\n`;
 export function obsidian(){const F=[],y=o=>`---\n${Object.entries(o).map(([k,v])=>`${k}: ${JSON.stringify(v)}`).join('\n')}\n---\n`;const R='Ruta C1/';const st=u=>S.units[u.id];
   F.push([R+'Inicio.md',`# Ruta C1\n\n${D.levels.map(l=>`## ${l.id}: ${l.n}\n${D.units.filter(u=>u.lv===l.id).map(u=>`- [${(st(u)?.best||0)>=.8?'x':' '}] [[${uName(u)}|${u.t}]]${st(u)?` (${Math.round(st(u).best*100)} %)`:''}`).join('\n')}`).join('\n\n')}\n\n## Registro\n- [[Errores]]\n- [[Simulacros]]\n`]);
   for(const u of D.units)F.push([`${R}Unidades/${uName(u)}.md`,y({nivel:u.lv,codigo:u.id,nota:st(u)?Math.round(st(u).best*100):null,tags:['ingles/unidad']})+`# ${u.t}\n${u.o}\n\nVolver a [[Inicio]]\n\n`+unitMd(u,w=>`[[${plain(w)}]]`)]);
