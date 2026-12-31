@@ -1,0 +1,9 @@
+node_modules/
+dist/
+movil/android/
+*.jks
+*.keystore
+*.p12
+.env*
+__pycache__/
+.DS_Store

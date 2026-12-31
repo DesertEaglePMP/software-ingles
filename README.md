@@ -1,1 +1,51 @@
-# software-ingles
+# Ruta C1: inglés para TOEFL e IELTS
+
+Curso de inglés para hispanohablantes, de A1 a C1, con simulacros completos de TOEFL iBT (formato 2026) e IELTS Academic.
+
+**[Abrir la página web](https://deserteaglepmp.github.io/software-ingles/)** · **[Descargar la app](https://github.com/DesertEaglePMP/software-ingles/releases/latest)**
+
+## Instalar
+
+| Equipo | Qué hacer |
+|---|---|
+| Android 8 o posterior | Descarga `RutaC1-Android.apk` y ábrelo. Android pedirá permitir la instalación desde el navegador. |
+| iPhone y iPad | Abre la página web en Safari, toca Compartir y luego Agregar a inicio. |
+| Windows | `RutaC1-Windows.exe`. Si aparece SmartScreen: Más información, Ejecutar de todas formas. |
+| Mac | `RutaC1-Mac.dmg`. La primera vez, autoriza la app en Ajustes del Sistema, Privacidad y seguridad. |
+| Linux | `RutaC1-Linux.AppImage`, con permiso de ejecución. |
+
+Los instaladores no llevan firma comercial, por eso los sistemas muestran esos avisos. Cada versión trae `SHA256.txt` para comprobar la descarga.
+
+## Qué incluye
+
+- 40 unidades paso a paso con explicación, audio, vocabulario, cuestionario y tarea. Prueba de nivel al inicio.
+- 533 palabras con pronunciación AFI, definición y ejemplo, con repaso espaciado.
+- Cuatro audiolibros con texto sincronizado, leídos por la voz del dispositivo.
+- Simulacro de TOEFL: Reading y Listening adaptativos en dos etapas, Writing y Speaking.
+- Simulacro de IELTS Academic: 40 preguntas de Listening, 40 de Reading, dos tareas de Writing y tres partes de Speaking.
+- Cada respuesta de Reading y Listening se justifica con la frase literal del texto o del audio.
+- Exporta a Anki, Obsidian, Notion (CSV), Quizlet y calendario.
+
+## Límites
+
+- Las preguntas son originales. No son exámenes oficiales, y este proyecto no está afiliado a ETS, IELTS ni Cambridge.
+- Las bandas de Reading y Listening son estimaciones. ETS no publica una tabla de aciertos a banda para el formato nuevo.
+- La corrección de Writing y Speaking usa Claude con una clave de API propia, que se guarda solo en tu dispositivo. Orienta, no reemplaza a un evaluador.
+- El Speaking se evalúa por la transcripción: no mide la pronunciación. En la app de computadora no hay dictado, así que se escribe la respuesta o se usa Chrome.
+- El progreso se guarda en cada dispositivo. Para pasarlo a otro, usa la copia de seguridad en Enlaces.
+
+## Desarrollo
+
+```bash
+npm ci
+npm run contenido    # genera site/data desde src/
+npm run web          # http://localhost:8080
+npm run escritorio   # app de computadora
+pip install playwright && CHROME=$(which google-chrome) python tests/e2e.py site /tmp
+```
+
+La página se publica al subir cambios a `main`. Una etiqueta `v1.2.3` compila las apps, las prueba y crea la versión.
+
+Para que Android pueda actualizar la app sin desinstalarla, todas las versiones deben llevar la misma firma. Crea un almacén de claves con alias `rutac1` y guárdalo en los secretos `ANDROID_KEYSTORE_B64` y `ANDROID_KEYSTORE_PASS` del repositorio. Sin ellos, cada versión usa una clave de un solo uso: guarda tu copia de seguridad antes de desinstalar la versión anterior.
+
+El material de terceros y sus licencias están en [TERCEROS.md](TERCEROS.md).

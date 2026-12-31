@@ -1,0 +1,31 @@
+{
+  "name": "ruta-c1-ingles",
+  "productName": "Ruta C1",
+  "version": "1.0.0",
+  "description": "Curso de inglés de A1 a C1 para hispanohablantes, con simulacros de TOEFL iBT e IELTS Academic",
+  "license": "UNLICENSED",
+  "author": "Ruta C1",
+  "homepage": "https://github.com/DesertEaglePMP/software-ingles",
+  "main": "escritorio/main.cjs",
+  "scripts": {
+    "contenido": "node build.mjs",
+    "web": "npx --yes http-server site -p 8080 -c-1",
+    "escritorio": "electron .",
+    "empaquetar": "electron-builder --publish never"
+  },
+  "devDependencies": {
+    "cmu-pronouncing-dictionary": "3.0.0",
+    "electron": "45.8.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "io.github.deserteaglepmp.rutac1",
+    "productName": "Ruta C1",
+    "files": ["site/**", "escritorio/**", "package.json"],
+    "directories": { "output": "dist" },
+    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }], "icon": "recursos/icon.png", "artifactName": "RutaC1-Windows.${ext}" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "language": "3082" },
+    "mac": { "target": [{ "target": "dmg", "arch": ["universal"] }], "icon": "recursos/icon.png", "category": "public.app-category.education", "identity": "-", "hardenedRuntime": false, "artifactName": "RutaC1-Mac.${ext}", "extendInfo": { "NSMicrophoneUsageDescription": "Para grabarte y escuchar tu pronunciación" } },
+    "linux": { "target": [{ "target": "AppImage", "arch": ["x64"] }], "icon": "recursos/icon.png", "category": "Education", "artifactName": "RutaC1-Linux.${ext}" }
+  }
+}

@@ -1,0 +1,664 @@
+@level A1 | Fundamentos | Presentarte, describir y preguntar con frases completas
+@unit a1-1 | El verbo to be | Decir quién eres, de dónde eres y cómo estás
+@learn
+En inglés **toda oración necesita sujeto**. En español decimos «Soy ingeniero»; en inglés falta algo si no dices **I am** an engineer.
+El verbo *to be* cubre «ser» y «estar»: **I am / you are / he, she, it is / we, you, they are**. Al hablar se contrae: *I'm, you're, he's, we're, they're*.
+Para negar añade **not** (*I'm not, she isn't, they aren't*). Para preguntar, **invierte**: *You are ready → Are you ready?*
+La edad va con *to be*, no con *have*: *I'm 30 years old*.
+@ex
+I'm from Peru, but I live in Canada. | Soy de Perú, pero vivo en Canadá.
+She isn't a student. She's a teacher. | Ella no es estudiante. Es profesora.
+Are they at home? | ¿Están ellos en casa?
+It's cold today. | Hoy hace frío.
+We're ready for the test. | Estamos listos para el examen.
+@trap
+I have 25 years. | I am 25 years old. | La edad se expresa con to be.
+Is very important. | It is very important. | El sujeto it es obligatorio.
+I'm engineer. | I'm an engineer. | Las profesiones en singular llevan a/an.
+@vocab
+teacher | profesor | a person who teaches | My teacher is very patient.
+student | estudiante | a person who studies | He's a student at this university.
+home | hogar, casa | the place where you live | I'm at home today.
+ready | listo | prepared to do something | Are you ready?
+tired | cansado | needing rest | I'm tired after work.
+country | país | a nation such as Peru or Japan | Peru is a beautiful country.
+name | nombre | the word people call you | My name is Ana.
+hungry | hambriento | wanting food | The children are hungry.
+@quiz
+? She ___ from Brazil.
+* is
+- are
+- am
+- be
+! Con he, she, it se usa is.
+? Choose the correct sentence.
+* He is 40 years old.
+- He has 40 years.
+- He is 40 years.
+- He have 40 years old.
+! La edad usa to be, y years va con old.
+? ___ you a doctor?
+* Are
+- Is
+- Do
+- Am
+! Pregunta con to be: se invierte el orden, sin do.
+? «Es difícil» in English is:
+* It is difficult.
+- Is difficult.
+- It difficult is.
+- Difficult is.
+! El sujeto it es obligatorio.
+= They ___ not at school today. (to be) | are | They va con are.
+= I am ___ engineer. (a / an) | an | Engineer empieza con sonido de vocal.
+# We are not ready for the exam. | Sujeto + to be + not + complemento.
+# Are your parents at home? | En la pregunta, to be va antes del sujeto.
+@task W | Escribe 5 oraciones para presentarte: nombre, edad, país, profesión y cómo estás hoy.
+@unit a1-2 | Presente simple | Hablar de rutinas y hechos
+@learn
+Usa el presente simple para **hábitos** y **hechos**: *I work every day. Water boils at 100 °C.*
+Con **he, she, it** el verbo lleva **-s**: *she works, he studies, it goes*. Es el error más frecuente en los exámenes, incluso en niveles altos.
+Para negar y preguntar usa el auxiliar **do / does**; entonces el verbo vuelve a su forma base: *She doesn't work. Does she work?*
+Los adverbios de frecuencia (*always, usually, often, sometimes, never*) van **antes del verbo principal** y **después de to be**: *I always read; I am always late*.
+@ex
+I get up at six every morning. | Me levanto a las seis cada mañana.
+My sister works in a hospital. | Mi hermana trabaja en un hospital.
+We don't eat meat. | No comemos carne.
+Does this bus go to the centre? | ¿Este bus va al centro?
+He is never late. | Él nunca llega tarde.
+@trap
+She work here. | She works here. | Tercera persona singular lleva -s.
+Does he works? | Does he work? | La -s ya está en does.
+I no like coffee. | I don't like coffee. | Se niega con do/does + not.
+@vocab
+get up | levantarse | to leave your bed | I get up at seven.
+work | trabajar | to do a job | They work in an office.
+often | a menudo | many times | We often cook at home.
+never | nunca | at no time | She never drinks coffee.
+breakfast | desayuno | the first meal of the day | Breakfast is at eight.
+leave | salir, irse | to go away from a place | I leave home at eight.
+evening | tarde-noche | the time between afternoon and night | I study in the evening.
+week | semana | seven days | I have class twice a week.
+@quiz
+? My brother ___ English every night.
+* studies
+- study
+- studys
+- studying
+! Consonante + y cambia a -ies.
+? She ___ live in Lima.
+* doesn't
+- don't
+- isn't
+- not
+! Negación con does + not en tercera persona.
+? Choose the correct word order.
+* I usually have lunch at one.
+- I have usually lunch at one.
+- Usually I lunch have at one.
+- I have lunch usually at one o'clock always.
+! El adverbio de frecuencia va antes del verbo principal.
+? Where ___ your parents work?
+* do
+- does
+- are
+- is
+! Your parents equivale a they.
+= Does he ___ (speak) English? | speak | Después de does el verbo va en forma base.
+= The museum ___ (open) at nine every day. | opens | The museum es it, lleva -s.
+# She does not eat meat. | Sujeto + does not + verbo base.
+# What time do you get up? | Palabra interrogativa + auxiliar + sujeto + verbo.
+@task S | Describe your typical day in 6 sentences: when you get up, work or study, eat and sleep.
+@unit a1-3 | Artículos, plurales y this/that | Nombrar cosas con precisión
+@learn
+**a / an** es «uno cualquiera», con sustantivos contables en singular. Depende del **sonido**: *a university* (suena «yu»), *an hour* (la h es muda).
+**the** es algo que ambos ya identificamos: *Close the door*.
+**Sin artículo** cuando generalizas: *Dogs are friendly. Life is short.* En español decimos «La vida es corta»; aquí el inglés quita el artículo.
+Plurales: *book → books, box → boxes, city → cities*. Irregulares: *child → children, person → people, man → men, woman → women*.
+**this / these** es cerca; **that / those** es lejos. Los adjetivos **nunca** llevan plural: *red cars*.
+@ex
+I need an umbrella. | Necesito un paraguas.
+The umbrella is in the car. | El paraguas está en el auto.
+Children learn quickly. | Los niños aprenden rápido.
+These shoes are expensive. | Estos zapatos son caros.
+Is that your phone? | ¿Ese es tu teléfono?
+@trap
+The life is beautiful. | Life is beautiful. | Sin the al hablar en general.
+The peoples are nice. | People are nice. | People ya es plural.
+two news cars | two new cars | El adjetivo no tiene plural.
+@vocab
+child | niño | a young person | The child is asleep.
+umbrella | paraguas | a thing that protects you from rain | Take an umbrella.
+shoes | zapatos | things you wear on your feet | My shoes are wet.
+expensive | caro | costing a lot of money | That phone is expensive.
+cheap | barato | costing little money | This café is cheap.
+people | gente, personas | more than one person | Many people live here.
+city | ciudad | a large town | Lima is a big city.
+between | entre dos | in the space separating two things | The bank is between two shops.
+@quiz
+? I waited for ___ hour.
+* an
+- a
+- the
+- one a
+! La h de hour es muda: suena vocal.
+? ___ is important for everyone.
+* Health
+- The health
+- A health
+- Healths
+! Generalización: sin artículo.
+? Three ___ are waiting outside.
+* women
+- womans
+- woman
+- womens
+! Plural irregular de woman.
+? ___ books over there are mine.
+* Those
+- These
+- That
+- This
+! Plural y lejos: those.
+= She studies at ___ university in Lima. (a / an) | a | University suena como «yu», consonante.
+= There are five ___ (child) in the park. | children | Plural irregular.
+# These are my new shoes. | These con plural cercano.
+# People need clean water. | Sin the en una afirmación general.
+@task W | Describe tu habitación en 6 oraciones. Usa there is, there are, a, an y the.
+@unit a1-4 | Have got, can y posesivos | Hablar de lo que tienes y sabes hacer
+@learn
+**have / has** expresa posesión: *I have two brothers. She has a car.* En británico verás también *have got*: *I've got a car*.
+**can** no cambia y va seguido del verbo **sin to**: *He can swim*, nunca *He cans to swim*. Negación: *can't*. Pregunta: *Can you help me?*
+Posesivos: **my, your, his, her, its, our, their**. Dependen de **quién posee**: *su madre de él = his mother; su madre de ella = her mother*.
+Posesión con nombres: **'s**: *Ana's house*, *my parents' car* (plural: apóstrofo al final).
+@ex
+I can speak Spanish and a little English. | Hablo español y un poco de inglés.
+Can you help me, please? | ¿Puedes ayudarme, por favor?
+Her brother has a new job. | El hermano de ella tiene un trabajo nuevo.
+This is my parents' house. | Esta es la casa de mis padres.
+We can't come tonight. | No podemos venir esta noche.
+@trap
+He can to drive. | He can drive. | Después de can no va to.
+the house of Ana | Ana's house | Con personas se prefiere 's.
+She loves his mother. (de ella) | She loves her mother. | El posesivo concuerda con el poseedor.
+@vocab
+help | ayudar | to make something easier for someone | Can you help me?
+drive | conducir | to control a car | He can't drive.
+job | empleo | work you are paid for | She has a new job.
+family | familia | parents, children and relatives | My family is big.
+swim | nadar | to move through water | Can you swim?
+key | llave, clave | a thing that opens a lock | I can't find my keys.
+free | libre, gratis | not busy; costing nothing | Are you free on Friday?
+together | juntos | with each other | We study together.
+@quiz
+? She ___ two sisters.
+* has
+- have
+- is
+- haves
+! Tercera persona: has.
+? He can ___ very fast.
+* run
+- to run
+- runs
+- running
+! Can + verbo base.
+? Maria is with ___ husband.
+* her
+- his
+- their
+- she
+! Poseedora femenina: her.
+? Whose car is this? It's ___ .
+* Ana's
+- of Ana
+- Anas
+- the Ana
+! Posesión con 's.
+= My parents love ___ garden. (de ellos) | their | Poseedores they: their.
+= ___ you open the window, please? | Can/Could | Petición con can o could.
+# My brother's wife can speak French. | 's más can más verbo base.
+# We can't find our keys. | Can't + verbo base; posesivo our.
+@task S | Say what you can and can't do. Give 3 things for each and explain one of them.
+@unit a1-5 | Presente continuo | Contar lo que pasa ahora
+@learn
+**am / is / are + verbo-ing** describe lo que ocurre **ahora** o un **plan ya acordado**: *I'm working now. I'm meeting Ana tomorrow.*
+Compara: *I work in a bank* (siempre) y *I'm working from home this week* (temporal).
+Los verbos de **estado** no suelen ir en continuo: *know, want, need, like, believe, understand*. Di *I want water*, no *I'm wanting water*.
+Ortografía: *make → making, run → running, study → studying*.
+@ex
+What are you doing? | ¿Qué estás haciendo?
+I'm looking for my glasses. | Estoy buscando mis lentes.
+She's meeting a client tomorrow. | Mañana se reúne con un cliente.
+They aren't watching TV. | No están viendo televisión.
+I understand the question now. | Ahora entiendo la pregunta.
+@trap
+I'm understanding you. | I understand you. | Verbo de estado, presente simple.
+What you are doing? | What are you doing? | Falta la inversión.
+She working today. | She is working today. | Falta el auxiliar to be.
+@vocab
+look for | buscar | to try to find | I'm looking for a flat.
+wait | esperar | to stay until something happens | We're waiting for the bus.
+wear | llevar puesto | to have clothes on your body | He's wearing a coat.
+now | ahora | at this moment | I'm busy now.
+weather | clima | sun, rain, wind and so on | The weather is changing.
+learn | aprender | to get knowledge or a skill | I'm learning English.
+meet | reunirse, conocer | to come together with someone | I'm meeting a friend.
+need | necesitar | to have to have something | I need more time.
+@quiz
+? Look! It ___ .
+* is raining
+- rains
+- raining
+- rain
+! Acción en curso ahora.
+? I ___ what you mean.
+* understand
+- am understanding
+- understanding
+- understands
+! Understand es verbo de estado.
+? We ___ dinner with Tom on Friday. It's in the diary.
+* are having
+- have had
+- having
+- has
+! Plan acordado: presente continuo.
+? Which one is spelled correctly?
+* running
+- runing
+- makeing
+- studing
+! Se dobla la n: running.
+= They are ___ (sit) in the garden. | sitting | Se dobla la t.
+= She usually walks, but today she ___ (drive). | is driving/'s driving | Situación temporal de hoy.
+# What is your sister doing now? | What + is + sujeto + -ing.
+# I am not working this week. | Situación temporal en negativo.
+@task S | Look around you. Describe what is happening right now in 5 sentences, then tell me two plans for this week.
+@unit a1-6 | Preguntas, números y cantidades | Conseguir información en la vida real
+@learn
+Orden de una pregunta: **Palabra interrogativa + auxiliar + sujeto + verbo**: *Where do you live?*
+**How much** va con incontables y precios (*How much water? How much is it?*). **How many** va con contables (*How many days?*).
+**some** en afirmaciones y ofrecimientos; **any** en preguntas y negaciones: *I have some time. I don't have any money.*
+Incontables en inglés, contables en español: **information, advice, furniture, homework, news**. Nunca llevan -s.
+Teléfonos: cifra por cifra, 0 se dice *oh* o *zero*, y 55 *double five*. Practícalo: aparece en IELTS Listening parte 1.
+@ex
+How much does this cost? | ¿Cuánto cuesta esto?
+How many people are coming? | ¿Cuántas personas vienen?
+Would you like some coffee? | ¿Quieres café?
+We don't have any homework today. | Hoy no tenemos tarea.
+My number is oh seven double five, one three nine. | Mi número es 0755 139.
+@trap
+How many money? | How much money? | Money es incontable.
+an information | a piece of information | Information no es contable.
+Where you live? | Where do you live? | Falta el auxiliar do.
+@vocab
+information | información | facts about something | I need some information.
+advice | consejo | an opinion about what to do | She gave me good advice.
+price | precio | the amount of money something costs | The price is on the box.
+spell | deletrear | to say the letters of a word | Can you spell your surname?
+surname | apellido | your family name | My surname is Torres.
+address | dirección | where you live or work | What's your address?
+change | cambio, cambiar | money returned; to become different | Here's your change.
+appointment | cita | an arranged meeting time | I have an appointment at ten.
+@quiz
+? How ___ sugar do you want?
+* much
+- many
+- lot
+- any
+! Sugar es incontable.
+? I don't have ___ questions.
+* any
+- some
+- no
+- a
+! Any en negaciones.
+? ___ does the film start?
+* What time
+- What hour is
+- When time
+- How time
+! La hora de un evento: What time...?
+? She gave me some useful ___ .
+* advice
+- advices
+- an advice
+- advises
+! Advice es incontable.
+= How ___ languages do you speak? | many | Languages es contable.
+= Where ___ your sister work? | does | Tercera persona: does.
+# How much does this jacket cost? | How much + does + sujeto + verbo.
+# Can you spell your surname, please? | Fórmula típica de llamadas telefónicas.
+@task S | You are calling a language school. Ask 5 questions about price, schedule, address, number of students and start date.
+@level A2 | Vida diaria | Pasado, planes, comparaciones y consejos
+@unit a2-1 | Pasado simple | Narrar lo que ocurrió
+@learn
+Acciones **terminadas en un momento terminado**: *yesterday, last week, in 2019, two days ago*.
+Regulares: **-ed** (*worked, studied, stopped*). La terminación suena de tres formas: /t/ *worked*, /d/ *played*, /ɪd/ solo tras t o d: *wanted, needed*. No digas «work-ed».
+Irregulares frecuentes: *go→went, have→had, see→saw, take→took, buy→bought, think→thought, make→made, get→got, find→found, give→gave*.
+Negación y pregunta con **did** + verbo base: *I didn't go. Did you go?* Con *to be*: **was / were**, sin did.
+@ex
+We went to Cusco last year. | Fuimos a Cusco el año pasado.
+She didn't call me yesterday. | Ella no me llamó ayer.
+Did you see the news? | ¿Viste las noticias?
+The hotel was small but clean. | El hotel era pequeño pero limpio.
+I bought this bag two days ago. | Compré este bolso hace dos días.
+@trap
+I didn't went. | I didn't go. | Tras did va el verbo base.
+Did you were there? | Were you there? | To be no usa did.
+I worked here since 2020. | I have worked here since 2020. | Si continúa hasta hoy, no es pasado simple.
+@vocab
+ago | hace (tiempo) | before now | I arrived an hour ago.
+buy | comprar | to get by paying money | We bought a car.
+arrive | llegar | to reach a place | The train arrived late.
+trip | viaje corto | a journey to a place and back | The trip was wonderful.
+forget | olvidar | not to remember | I forgot my password.
+borrow | pedir prestado | to take and return later | I borrowed a book.
+lend | prestar | to give for a short time | She lent me her pen.
+enough | suficiente | as much as necessary | We had enough food.
+@quiz
+? They ___ the museum last Sunday.
+* visited
+- have visited
+- visit
+- were visit
+! Last Sunday: momento terminado.
+? ___ you at work yesterday?
+* Were
+- Did
+- Was
+- Are
+! To be en pasado con you: were.
+? In which word is -ed pronounced /ɪd/?
+* needed
+- worked
+- played
+- watched
+! Solo después de t o d.
+? I ___ enough money, so I didn't buy it.
+* didn't have
+- didn't had
+- hadn't
+- don't had
+! Did not + verbo base.
+= She ___ (take) the bus this morning. | took | Irregular: take, took.
+= Did he ___ (find) his keys? | find | Tras did, verbo base.
+# We did not see them last night. | Sujeto + did not + verbo base.
+# Where did you buy that jacket? | Wh + did + sujeto + verbo base.
+@task W | Write 80 words about your last trip: where you went, who with, what you did and how it was.
+@unit a2-2 | Futuro: will, going to y continuo | Planes, decisiones y predicciones
+@learn
+**be going to**: intención ya decidida o evidencia visible: *I'm going to study medicine. Look at those clouds, it's going to rain.*
+**Presente continuo**: cita fijada: *I'm seeing the dentist at four*.
+**will**: decisión en el momento, promesas y predicciones de opinión: *I'll help you. I think prices will rise.*
+Tras **when, if, before, after, as soon as** no uses will: *I'll call you when I arrive*, no *when I will arrive*.
+@ex
+I'm going to apply for a scholarship. | Voy a postular a una beca.
+It's heavy. I'll carry it. | Pesa. Yo lo llevo.
+We're flying to Madrid on Monday. | Volamos a Madrid el lunes.
+I'll text you as soon as I know. | Te escribo en cuanto sepa.
+I don't think it will be easy. | No creo que sea fácil.
+@trap
+When I will finish, I'll call. | When I finish, I'll call. | Sin will tras when.
+I will to go. | I will go. | Will + verbo base.
+I think it won't work. | I don't think it will work. | En inglés se niega think.
+@vocab
+scholarship | beca | money given to a student to study | She won a scholarship.
+apply | postular, solicitar | to ask formally for something | I applied for the job.
+as soon as | en cuanto | immediately when | Call me as soon as you land.
+probably | probablemente | very likely | It will probably rain.
+flight | vuelo | a journey by plane | Our flight leaves at six.
+decide | decidir | to choose after thinking | They decided to stay.
+hope | esperar, desear | to want something to happen | I hope you pass.
+book | reservar | to arrange in advance | I booked two tickets.
+@quiz
+? "The phone is ringing." "OK, I ___ it."
+* 'll answer
+- 'm going to answer
+- answer
+- 'm answering to
+! Decisión en el momento.
+? I'll start dinner when they ___ .
+* arrive
+- will arrive
+- are going to arrive
+- arrived will
+! Tras when con sentido futuro: presente.
+? Look at the time! We ___ late.
+* are going to be
+- will to be
+- are be
+- going to be
+! Evidencia presente: going to.
+? I ___ my doctor at 3 p.m. tomorrow. I made the appointment last week.
+* am seeing
+- see will
+- saw
+- seeing
+! Cita fijada: presente continuo.
+= If it ___ (rain), we'll stay at home. | rains | Tras if: presente simple.
+= She is ___ to study law. | going | be going to + verbo.
+# I will call you as soon as I arrive. | Presente tras as soon as.
+# I do not think it will be easy. | La negación va en think.
+@task S | Talk for one minute about your plans for the next twelve months and why they matter to you.
+@unit a2-3 | Comparativos y superlativos | Comparar opciones con datos
+@learn
+Adjetivos cortos: **-er / the -est**: *cheap, cheaper, the cheapest*. Largos: **more / the most**: *more useful, the most useful*.
+Irregulares: *good, better, the best; bad, worse, the worst; far, further, the furthest*.
+Igualdad: **as ... as**: *Lima is as humid as Miami*. Inferioridad: *not as ... as* o *less ... than*.
+Intensifica con **much, far, slightly**: *much cheaper, slightly higher*. Esto vale oro en IELTS Writing Task 1.
+@ex
+This laptop is lighter than mine. | Esta laptop es más ligera que la mía.
+It's the most popular course in the school. | Es el curso más popular de la escuela.
+Trains aren't as fast as planes. | Los trenes no son tan rápidos como los aviones.
+Rents are much higher in the centre. | Los alquileres son mucho más altos en el centro.
+The more you read, the faster you learn. | Cuanto más lees, más rápido aprendes.
+@trap
+more cheap | cheaper | Adjetivo corto: -er.
+the better student of the class | the best student in the class | Superlativo + in con lugares o grupos.
+different than/of | different from | La preposición más segura es from.
+@vocab
+slightly | ligeramente | a little | It's slightly cheaper.
+increase | aumentar, aumento | to become larger | Sales increased in May.
+decrease | disminuir | to become smaller | Demand decreased.
+average | promedio | the usual amount | The average age is 30.
+useful | útil | helpful | It's a useful tool.
+crowded | abarrotado | full of people | The bus was crowded.
+rent | alquiler | money paid to use a home | My rent went up.
+choice | elección, opción | something you choose | You made a good choice.
+@quiz
+? This exercise is ___ than the last one.
+* easier
+- more easy
+- easyer
+- the easiest
+! Easy termina en y: easier.
+? She's the ___ player in the team.
+* best
+- better
+- most good
+- goodest
+! Superlativo irregular.
+? My city isn't as big ___ yours.
+* as
+- than
+- like
+- that
+! Igualdad: as ... as.
+? Prices are ___ higher than last year.
+* much
+- very
+- more
+- most
+! Un comparativo se intensifica con much, no con very.
+= Today is ___ (bad) than yesterday. | worse | Irregular: bad, worse.
+= It is the ___ (expensive) hotel in town. | most expensive | Adjetivo largo: the most.
+# This test is not as difficult as the last one. | Not as + adjetivo + as.
+# It was the happiest day of my life. | Superlativo con the.
+@task W | Compare two cities you know in 80 to 100 words. Use at least five comparative structures.
+@unit a2-4 | Modales: should, must, have to | Dar consejos y expresar obligación
+@learn
+**should** es consejo. **must** es obligación que siente quien habla o regla escrita. **have to** es obligación externa: *I have to wear a uniform*.
+Cuidado con los negativos: **mustn't** = prohibido; **don't have to** = no es necesario. *You mustn't smoke here; you don't have to come early.*
+**may / might / could** expresan posibilidad: *It might be true*.
+Todos los modales van con verbo base, sin to (excepto *have to, ought to*).
+@ex
+You should review your notes every day. | Deberías repasar tus apuntes cada día.
+Candidates must bring a valid passport. | Los candidatos deben traer un pasaporte vigente.
+You don't have to pay now. | No tienes que pagar ahora.
+You mustn't use your phone in the exam. | No debes usar el teléfono en el examen.
+She might be at the library. | Puede que esté en la biblioteca.
+@trap
+You must to study. | You must study. | Must sin to.
+You mustn't come if you're busy. (no hace falta) | You don't have to come if you're busy. | Falta de obligación: don't have to.
+Maybe she can be ill. | She may be ill. | Posibilidad: may, might, could.
+@vocab
+allow | permitir | to let someone do something | Phones aren't allowed.
+avoid | evitar | to stay away from | Avoid long sentences.
+rule | regla | a statement of what you must do | Follow the rules.
+health | salud | the condition of your body | Sleep is good for your health.
+habit | hábito | something you do regularly | Reading is a good habit.
+improve | mejorar | to get better | My listening is improving.
+advise | aconsejar | to give advice | They advised me to wait.
+instead | en su lugar | in place of something | Walk instead.
+@quiz
+? You ___ wear a tie. It's optional.
+* don't have to
+- mustn't
+- must
+- shouldn't to
+! Opcional: don't have to.
+? Visitors ___ feed the animals. It's dangerous.
+* mustn't
+- don't have to
+- might
+- needn't to
+! Prohibición: mustn't.
+? You look tired. You ___ go to bed early.
+* should
+- ought
+- have
+- should to
+! Consejo: should + base.
+? Take a coat. It ___ be cold later.
+* might
+- must to
+- can to
+- should to
+! Posibilidad: might.
+= She ___ to work on Saturdays because her boss says so. | has | Obligación externa: has to.
+= You should ___ (drink) more water. | drink | Modal + verbo base.
+# You do not have to answer every question. | Ausencia de obligación.
+# Candidates must bring a valid passport. | Regla escrita: must.
+@task S | A friend wants to learn English fast. Give five pieces of advice and a reason for each.
+@unit a2-5 | Pasado continuo y conectores | Contar historias con contexto
+@learn
+**was / were + -ing** pinta el fondo; el **pasado simple** es la acción que interrumpe: *I was cooking when the lights went out*.
+**when** suele introducir la acción corta; **while**, la larga.
+Conectores para ordenar: *first, then, after that, eventually, suddenly, in the end*.
+**used to** + verbo expresa hábitos pasados que ya no existen: *I used to smoke*.
+@ex
+I was sleeping when you called. | Estaba durmiendo cuando llamaste.
+While we were walking, it started to snow. | Mientras caminábamos, empezó a nevar.
+She used to live in Arequipa. | Ella vivía en Arequipa.
+In the end, we decided to go home. | Al final decidimos ir a casa.
+What were you doing at nine last night? | ¿Qué hacías anoche a las nueve?
+@trap
+I use to go to the gym. (hoy) | I usually go to the gym. | Used to es solo pasado.
+When I was arriving, he left. | When I arrived, he left. | Acción puntual: pasado simple.
+At the end, we agreed. | In the end, we agreed. | At the end lleva of: at the end of the film.
+@vocab
+suddenly | de repente | quickly and without warning | Suddenly, the door opened.
+while | mientras | during the time that | He read while I cooked.
+eventually | finalmente | after a long time | Eventually, they found it.
+happen | suceder | to take place | What happened?
+miss | perder, extrañar | to fail to catch; to feel sad without | I missed the bus.
+notice | notar, aviso | to see or become aware of | I noticed a change.
+fall asleep | quedarse dormido | to begin to sleep | He fell asleep on the sofa.
+realise | darse cuenta | to understand suddenly | I realised I was wrong.
+@quiz
+? I ___ TV when the phone rang.
+* was watching
+- watched
+- am watching
+- were watching
+! Acción de fondo interrumpida.
+? «Eventually» means:
+* after some time, finally
+- maybe
+- sometimes
+- by accident
+! Falso amigo: no es «eventualmente».
+? My father ___ play football, but he stopped.
+* used to
+- use to
+- usually
+- was used
+! Hábito pasado terminado.
+? «I realised my mistake» means:
+* I became aware of it
+- I made it on purpose
+- I repaired it
+- I repeated it
+! Falso amigo: realise es darse cuenta.
+= While she ___ (study), her brother was cooking. | was studying | While + pasado continuo.
+= Did you ___ to live here? | use | Tras did: use to, sin d.
+# We were having dinner when the lights went out. | Fondo + interrupción.
+# I used to walk to school every day. | Hábito pasado.
+@task W | Tell a true story in about 100 words: a day when something unexpected happened. Use when, while, suddenly and in the end.
+@unit a2-6 | Preposiciones y phrasal verbs básicos | Tiempo, lugar y verbos de dos partes
+@learn
+Tiempo: **at** (hora: *at six, at night*), **on** (día: *on Monday, on 5 May*), **in** (periodo: *in June, in 2026, in the morning*).
+Lugar: **at** punto (*at the bus stop*), **on** superficie (*on the wall*), **in** interior (*in the box*).
+Movimiento: **to** destino (*go to school*), pero **go home** sin to. *Arrive at* un edificio, *arrive in* una ciudad.
+Phrasal verbs: el pronombre va **en medio**: *turn it off, pick her up*, nunca *turn off it*.
+@ex
+The exam is on Friday at nine. | El examen es el viernes a las nueve.
+I was born in July. | Nací en julio.
+We arrived in Toronto at night. | Llegamos a Toronto de noche.
+Please fill in this form. | Por favor, complete este formulario.
+It's cold. Put your coat on. | Hace frío. Ponte el abrigo.
+@trap
+in Monday | on Monday | Los días llevan on.
+arrive to London | arrive in London | Arrive in/at, nunca to.
+Turn off it. | Turn it off. | Pronombre entre verbo y partícula.
+@vocab
+fill in | completar | to write information on a form | Fill in your name.
+pick up | recoger | to collect | I'll pick you up at six.
+turn off | apagar | to stop a machine | Turn off the lights.
+find out | averiguar | to discover | I found out the truth.
+give up | rendirse, dejar | to stop trying | Don't give up.
+look after | cuidar | to take care of | She looks after her mother.
+grow up | crecer, criarse | to become an adult | I grew up in Trujillo.
+on time | puntual | at the correct time | The train was on time.
+@quiz
+? The meeting is ___ Tuesday ___ 10 a.m.
+* on / at
+- in / at
+- on / in
+- at / on
+! Día: on. Hora: at.
+? She arrived ___ Paris yesterday.
+* in
+- to
+- at
+- on
+! Ciudad: arrive in.
+? "Where's my jacket?" "I ___ ."
+* picked it up
+- picked up it
+- pick up it
+- it picked up
+! Pronombre en medio.
+? «To give up» means:
+* to stop trying
+- to give a present
+- to stand up
+- to return something
+! Rendirse.
+= My birthday is ___ March. | in | Mes: in.
+= Can you look ___ my dog this weekend? | after | Look after: cuidar.
+# Please turn it off before you leave. | Pronombre entre verbo y partícula.
+# We arrived at the airport on time. | Edificio: arrive at.
+@task S | Tell me about where you grew up and what you usually did at different times of the day, week and year.

@@ -1,0 +1,778 @@
+@level B1 | Independencia | Conectar tiempos, expresar opinión y entender textos reales
+@unit b1-1 | Presente perfecto | Unir el pasado con el ahora
+@learn
+**have / has + participio** conecta pasado y presente. Tres usos: experiencia (*I've been to Chile*), resultado actual (*I've lost my keys*) y duración hasta hoy (*I've lived here for ten years*).
+**for** + duración (*for two hours*); **since** + punto de inicio (*since 2020*).
+**already, just** en afirmaciones; **yet** al final de preguntas y negaciones; **ever / never** para experiencias.
+Si dices **cuándo**, cambia a pasado simple: *I've seen it. I saw it on Monday.*
+«Vivo aquí desde hace 5 años» = *I **have lived** here for five years*, nunca *I live here since*.
+@ex
+I've studied English for three years. | Estudio inglés desde hace tres años.
+Have you ever taken the TOEFL? | ¿Alguna vez has dado el TOEFL?
+She hasn't replied yet. | Ella aún no ha respondido.
+The number of students has doubled since 2015. | El número de estudiantes se ha duplicado desde 2015.
+I've just finished the report. | Acabo de terminar el informe.
+@trap
+I live here since 2018. | I have lived here since 2018. | Situación que continúa: perfecto.
+I have seen him yesterday. | I saw him yesterday. | Con momento terminado: pasado simple.
+It's the first time I do this. | It's the first time I've done this. | Tras the first time: perfecto.
+@vocab
+experience | experiencia | knowledge from doing things | She has a lot of experience.
+recently | recientemente | not long ago | I've recently moved.
+achieve | lograr | to succeed in doing | He has achieved his goals.
+develop | desarrollar | to grow or build gradually | They've developed a new app.
+already | ya | before now | I've already eaten.
+yet | aún, todavía | until now | Have you finished yet?
+research | investigación | detailed study of a subject | Research has shown clear benefits.
+rise | subir, aumento | to go up | Temperatures have risen.
+@quiz
+? I ___ her since we were children.
+* have known
+- know
+- knew
+- am knowing
+! Since + situación que continúa.
+? They ___ the bridge in 1998.
+* built
+- have built
+- has built
+- have been building
+! In 1998: pasado simple.
+? Has the post arrived ___ ?
+* yet
+- already yet
+- since
+- still
+! Yet al final de la pregunta.
+? We've been here ___ two hours.
+* for
+- since
+- during
+- from
+! Duración: for.
+= She has never ___ (eat) sushi. | eaten | Participio de eat.
+= Sales have fallen ___ January. | since | Punto de inicio: since.
+# I have lived in this city for ten years. | Perfecto + for + duración.
+# It is the best film I have ever seen. | Superlativo + presente perfecto.
+@task S | Talk about three important things you have done in your life and one thing you haven't done yet. Explain why they matter.
+@unit b1-2 | Condicionales 0, 1 y 2 | Hablar de causas, posibilidades e hipótesis
+@learn
+**Cero** (siempre cierto): *If you heat ice, it melts.*
+**Primero** (posible): *If I pass, I'll celebrate.* Presente tras if, will en la otra parte.
+**Segundo** (hipotético): *If I had more time, I'd read more.* Pasado tras if, **would** + base en la otra parte. No habla del pasado, sino de algo irreal ahora.
+Con to be se prefiere **were** para todas las personas: *If I were you, I'd wait.*
+**unless** = if not: *Unless you practise, you won't improve.*
+@ex
+If I were you, I'd take the test in May. | Yo que tú, daría el examen en mayo.
+If taxes rose, people would spend less. | Si subieran los impuestos, la gente gastaría menos.
+You'll fail unless you revise. | Reprobarás a menos que repases.
+What would you do if you won the lottery? | ¿Qué harías si ganaras la lotería?
+If it doesn't rain, we'll go out. | Si no llueve, saldremos.
+@trap
+If I would have money, I'd travel. | If I had money, I'd travel. | Nunca would justo tras if.
+If I will see her, I'll tell her. | If I see her, I'll tell her. | Sin will tras if.
+Unless you don't study, you'll pass. | Unless you study, you won't pass. | Unless ya es negativo.
+@vocab
+unless | a menos que | except if | I won't go unless you come.
+government | gobierno | the people who control a country | The government raised taxes.
+benefit | beneficio | an advantage | Exercise has many benefits.
+afford | permitirse, costear | to have enough money for | I can't afford a car.
+tax | impuesto | money paid to the government | Taxes are high here.
+wealthy | adinerado | very rich | He comes from a wealthy family.
+reduce | reducir | to make smaller | We must reduce waste.
+pollution | contaminación | damage to air, water or land | Air pollution is a problem.
+@quiz
+? If I ___ more free time, I'd learn the piano.
+* had
+- have
+- would have
+- will have
+! Segundo condicional: pasado tras if.
+? If you ___ water to 100 °C, it boils.
+* heat
+- will heat
+- heated
+- would heat
+! Condicional cero.
+? I won't go ___ you come with me.
+* unless
+- if
+- when
+- because
+! Unless = a menos que.
+? Which sentence is hypothetical?
+* If cities banned cars, the air would be cleaner.
+- If you mix red and blue, you get purple.
+- If I finish early, I'll call you.
+- If it rains, the match is cancelled.
+! Pasado + would: hipótesis.
+= If I ___ (be) you, I would accept the offer. | were/was | If I were you.
+= If she studies hard, she ___ (pass). | will pass/'ll pass | Primer condicional.
+# If I were rich, I would build a school. | Segundo condicional.
+# You will not improve unless you practise. | Unless + presente.
+@task W | What would happen if public transport were free in your city? Write 120 words with at least three second conditionals.
+@unit b1-3 | Voz pasiva | Describir procesos y hechos con tono académico
+@learn
+**to be + participio**. El foco pasa a la acción o al resultado: *The bridge was built in 1932.*
+Se conjuga solo **to be**: *is made, was made, has been made, will be made, can be made, is being made*.
+Úsala cuando el agente es desconocido, obvio o irrelevante. Es la base de los **diagramas de proceso** en IELTS Task 1.
+«Se habla español» = *Spanish **is spoken***. Muchas frases con «se» se traducen con pasiva.
+@ex
+The beans are dried and then roasted. | Los granos se secan y luego se tuestan.
+The results will be published in June. | Los resultados se publicarán en junio.
+The building has been restored. | El edificio ha sido restaurado.
+English is spoken all over the world. | Se habla inglés en todo el mundo.
+Mistakes can be avoided. | Los errores se pueden evitar.
+@trap
+It was build in 1990. | It was built in 1990. | Participio de build: built.
+The accident was happened. | The accident happened. | Happen no admite pasiva.
+In Peru is spoken Spanish. | Spanish is spoken in Peru. | El sujeto va primero.
+@vocab
+produce | producir | to make or grow | The factory produces glass.
+process | proceso | a series of steps | The process takes two days.
+publish | publicar | to make available to the public | The study was published in 2024.
+discover | descubrir | to find for the first time | A new species was discovered.
+replace | reemplazar | to put something in place of another | The old system was replaced.
+store | almacenar, tienda | to keep for later use | Grain is stored in silos.
+remove | quitar, retirar | to take away | The seeds are removed.
+damage | dañar, daño | to harm | The roof was damaged.
+@quiz
+? The letters ___ yesterday.
+* were sent
+- was sent
+- were send
+- sent
+! Plural pasado: were + participio.
+? Coffee ___ in more than 50 countries.
+* is grown
+- grows it
+- is grew
+- are grown
+! Coffee es incontable: is grown.
+? The new hospital ___ next year.
+* will be opened
+- will opened
+- will be open it
+- is been opened
+! Will be + participio.
+? Which verb cannot be passive?
+* arrive
+- write
+- build
+- choose
+! Arrive es intransitivo.
+= The glass is ___ (melt) at a high temperature. | melted | Participio regular.
+= Three people have ___ rescued. | been | Perfecto pasivo: have been + participio.
+# The results have been published online. | Have been + participio.
+# The bottles are washed before they are filled. | Pasiva en presente para procesos.
+@task W | Describe how a product from your country is made (coffee, cheese, textiles...). Use 120 words and at least five passive verbs.
+@unit b1-4 | Relativas | Combinar ideas en una sola oración
+@learn
+**who** personas, **which** cosas, **that** ambas, **where** lugares, **whose** posesión, **when** tiempo.
+**Especificativas** (sin comas) identifican: *The student who won is Peruvian.* Puedes omitir el pronombre si es **objeto**: *The book (that) I bought*.
+**Explicativas** (con comas) añaden un dato: *Lima, which has ten million people, is humid.* Aquí **no** se usa *that* ni se omite el pronombre.
+**which** puede referirse a toda la idea anterior: *He passed, which surprised everyone.*
+@ex
+The woman who called is my tutor. | La mujer que llamó es mi tutora.
+This is the lab where I work. | Este es el laboratorio donde trabajo.
+The author, whose first book failed, became famous. | El autor, cuyo primer libro fracasó, se hizo famoso.
+The course I took was online. | El curso que tomé fue en línea.
+Prices fell, which helped consumers. | Los precios bajaron, lo cual ayudó a los consumidores.
+@trap
+The man which lives here | The man who lives here | Personas: who o that.
+My city, that is old, ... | My city, which is old, ... | Con comas no se usa that.
+The book that I bought it | The book that I bought | No repitas el objeto.
+@vocab
+include | incluir | to have as a part | The price includes breakfast.
+provide | proporcionar | to give something needed | The school provides laptops.
+environment | medio ambiente, entorno | the natural world; surroundings | We must protect the environment.
+expert | experto | a person with special knowledge | Experts disagree on this.
+feature | característica | an important part | The phone has new features.
+solution | solución | an answer to a problem | There's no simple solution.
+require | requerir | to need | The job requires patience.
+local | local | of a particular area | We buy local food.
+@quiz
+? The scientist ___ discovered it was very young.
+* who
+- which
+- whose
+- where
+! Persona como sujeto: who.
+? Cusco, ___ was the Inca capital, receives many tourists.
+* which
+- that
+- where
+- what
+! Con comas: which.
+? In which sentence can «that» be omitted?
+* The film that we saw was long.
+- The man that called you is here.
+- The bus that goes to the airport is late.
+- The dog that bit me was small.
+! Solo se omite cuando es objeto.
+? A writer ___ books sell well.
+* whose
+- who
+- which
+- who's
+! Posesión: whose.
+= That's the restaurant ___ we first met. | where | Lugar: where.
+= He refused to help, ___ made her angry. | which | Which resume la idea anterior.
+# The course that I took was very useful. | Relativa especificativa.
+# The man whose car was stolen called the police. | Whose + sustantivo.
+@task S | Describe an object that is important to you. Say who gave it to you, where you keep it and what it is used for. Use relative clauses.
+@unit b1-5 | Gerundio o infinitivo | Elegir la forma correcta tras cada verbo
+@learn
+**Verbo + -ing**: *enjoy, avoid, finish, suggest, consider, keep, mind, practise*. *I enjoy reading.*
+**Verbo + to**: *want, decide, hope, plan, agree, refuse, learn, manage, afford*. *She decided to leave.*
+**Tras preposición, siempre -ing**: *interested in learning, before leaving, by practising*.
+**Persona + to**: *I want you to help me*, nunca *I want that you help me*.
+Cambian de sentido: *stop smoking* (dejar de) y *stop to smoke* (parar para); *remember to call* (acordarse de hacerlo) y *remember calling* (recordar haberlo hecho).
+@ex
+I enjoy listening to podcasts. | Disfruto escuchar pódcast.
+We managed to finish on time. | Logramos terminar a tiempo.
+She's good at solving problems. | Es buena resolviendo problemas.
+My parents want me to study abroad. | Mis padres quieren que estudie en el extranjero.
+I look forward to hearing from you. | Quedo a la espera de su respuesta.
+@trap
+I want that you come. | I want you to come. | Want + persona + to.
+I look forward to hear from you. | I look forward to hearing from you. | Aquí to es preposición.
+for to learn | to learn | Propósito: to + verbo, sin for.
+@vocab
+manage | lograr, gestionar | to succeed in doing something difficult | I managed to finish.
+suggest | sugerir | to give an idea | She suggested waiting.
+consider | considerar | to think about carefully | I'm considering moving.
+abroad | en el extranjero | in another country | He studies abroad.
+encourage | animar | to give confidence to do something | They encouraged me to apply.
+refuse | negarse | to say no | He refused to answer.
+effort | esfuerzo | energy used to do something | It takes a lot of effort.
+skill | habilidad | the ability to do something well | Writing is a useful skill.
+@quiz
+? They suggested ___ earlier.
+* leaving
+- to leave
+- leave
+- that to leave
+! Suggest + -ing.
+? He wants ___ the report today.
+* me to finish
+- that I finish
+- me finishing
+- I finish
+! Want + persona + to.
+? She left without ___ goodbye.
+* saying
+- to say
+- say
+- said
+! Tras preposición: -ing.
+? «He stopped to drink water» means:
+* He paused in order to drink water.
+- He no longer drinks water.
+- He never drank water.
+- He was drinking water before.
+! Stop to = parar para.
+= I can't afford ___ (buy) a new laptop. | to buy | Afford + to.
+= You can improve by ___ (read) every day. | reading | By + -ing.
+# My teacher encouraged me to apply for the scholarship. | Encourage + persona + to.
+# I am looking forward to meeting you. | Look forward to + -ing.
+@task W | Write an email of 100 words to a language school. Say why you want to study there, what you enjoy and what you hope to achieve.
+@unit b1-6 | Conectores y párrafos | Escribir un párrafo claro
+@learn
+Un párrafo académico tiene **idea principal, explicación, ejemplo y cierre**.
+Añadir: *in addition, moreover*. Contrastar: *however, although, whereas, despite*. Causa: *because, since, due to*. Resultado: *therefore, as a result*. Ejemplo: *for instance, such as*.
+Gramática del conector: **although** + oración (*although it was late*); **despite** + sustantivo o -ing (*despite the rain*); **however** empieza oración nueva y lleva coma.
+No unas dos oraciones solo con coma (*comma splice*): usa punto, punto y coma o conjunción.
+@ex
+Although it was expensive, we bought it. | Aunque era caro, lo compramos.
+Despite the rain, the match continued. | A pesar de la lluvia, el partido continuó.
+The plan is good. However, it is costly. | El plan es bueno. Sin embargo, es costoso.
+Flights were cancelled due to the storm. | Se cancelaron vuelos debido a la tormenta.
+Some fruits, such as mangoes, are exported. | Algunas frutas, como el mango, se exportan.
+@trap
+Despite it was raining, ... | Although it was raining, ... | Despite no va con oración.
+It was late, however we stayed. | It was late. However, we stayed. | However no une oraciones con coma.
+Although he was tired, but he worked. | Although he was tired, he worked. | Although y but no van juntos.
+@vocab
+however | sin embargo | but; used to show contrast | It's cheap. However, it's slow.
+therefore | por lo tanto | for that reason | It was late; therefore, we left.
+whereas | mientras que | in contrast with the fact that | He's tall, whereas she's short.
+despite | a pesar de | without being affected by | Despite the cost, we agreed.
+due to | debido a | because of | The delay was due to fog.
+furthermore | además | in addition | Furthermore, it saves time.
+evidence | evidencia, pruebas | facts that show something is true | There is strong evidence for this.
+claim | afirmar, afirmación | to say something is true | Critics claim it is unfair.
+@quiz
+? ___ the traffic, we arrived on time.
+* Despite
+- Although
+- However
+- Because
+! Despite + sustantivo.
+? The city is noisy. ___, it is full of opportunities.
+* However
+- Although
+- Despite
+- Whereas
+! Nueva oración con coma: however.
+? Which sentence is correct?
+* Although she was ill, she took the exam.
+- Although she was ill, but she took the exam.
+- Despite she was ill, she took the exam.
+- She was ill, however she took the exam.
+! Un solo conector y con oración completa.
+? The school closed ___ low enrolment.
+* due to
+- because
+- since
+- therefore
+! Due to + sustantivo.
+= Many animals, such ___ wolves, live in groups. | as | Such as.
+= The north is dry, ___ the south is wet. (contraste) | whereas/while | Contraste directo en una oración.
+# Although it was late, nobody wanted to leave. | Although + oración, coma.
+# As a result, the company lost many customers. | As a result + coma.
+@task W | Write one paragraph (100 to 120 words) with a clear topic sentence, an explanation and an example: Should children learn a second language early?
+@unit b1-7 | Comprensión lectora: idea, detalle e inferencia | Leer con método
+@learn
+**Skimming** (1 minuto): título, primera oración de cada párrafo, conclusión. Sirve para la **idea principal**.
+**Scanning**: buscar nombres, cifras y palabras clave. Sirve para el **detalle**.
+**Inferencia**: lo que el texto obliga a concluir sin decirlo. La respuesta correcta siempre tiene apoyo en una línea concreta.
+Los distractores típicos: palabras copiadas del texto con otro sentido, información verdadera pero no preguntada, y absolutos (*all, never, only*).
+Las respuestas **parafrasean**: *children* pasa a *young people*, *fell* pasa a *declined*. Entrena sinónimos.
+@ex
+The main idea is usually in the first lines. | La idea principal suele estar en las primeras líneas.
+The author implies that the plan failed. | El autor da a entender que el plan fracasó.
+According to the passage, sales fell. | Según el texto, las ventas cayeron.
+This word refers to the previous sentence. | Esta palabra se refiere a la oración anterior.
+Which of the following is NOT mentioned? | ¿Cuál de las siguientes NO se menciona?
+@trap
+"Few people came" = vino algo de gente | casi nadie vino | Few es negativo; a few es «algunos».
+"actually" = actualmente | en realidad | Falso amigo: actualmente es currently.
+"hardly" = duramente | apenas | Hardly any = casi nada.
+@vocab
+imply | insinuar, implicar | to suggest without saying directly | His tone implied doubt.
+according to | según | as stated by | According to experts, it's safe.
+main | principal | most important | What's the main idea?
+refer to | referirse a | to mention or be about | This refers to the map.
+purpose | propósito | the reason for something | What's the purpose of the text?
+actually | en realidad | in fact | It's actually quite easy.
+hardly | apenas | almost not | I could hardly hear him.
+passage | pasaje, texto | a short part of a text | Read the passage twice.
+@quiz
+? «Few residents supported the plan.» This means:
+* Most residents did not support it.
+- Some residents supported it with enthusiasm.
+- All residents opposed it.
+- The plan had local support.
+! Few = casi ninguno.
+? "Bees visited the garden, yet hardly any returned." What can be inferred?
+* Almost all the bees did not come back.
+- The bees returned with difficulty.
+- The garden had many bees later.
+- The bees worked hard.
+! Hardly any = casi ninguna.
+? «Actually» means:
+* in fact
+- at present
+- actively
+- recently
+! Falso amigo.
+? The best way to find a date in a long text is to:
+* scan for numbers
+- read every word slowly
+- read the conclusion only
+- translate the text
+! Scanning.
+= "Sales declined" is a paraphrase of "sales ___ ". (fall) | fell | Pasado de fall.
+= The author ___ (insinúa) that the data are wrong. | implies/suggests | Imply o suggest.
+# According to the passage, the river was polluted. | According to + fuente.
+# The writer implies that the plan was unsuccessful. | Imply that + oración.
+@task W | Read any chapter in Audiolibros. Write a 100-word summary in your own words: main idea, two details and one inference.
+@level B2 | Nivel universitario | Matizar, argumentar y comprender discurso académico
+@unit b2-1 | Pasado perfecto y narración | Ordenar hechos sin ambigüedad
+@learn
+**had + participio** marca lo que ocurrió **antes** de otro punto del pasado: *When we arrived, the lecture had started.*
+Si el orden ya es obvio (*before, after*), el pasado simple basta. No lo uses en cada verbo.
+**had been + -ing** resalta duración: *She had been waiting for an hour when he came.*
+**By + momento** pide perfecto: *By 2010, the population had doubled.* Muy útil para describir gráficos históricos.
+@ex
+By the time I arrived, everyone had left. | Cuando llegué, todos se habían ido.
+She was exhausted because she had been studying all night. | Estaba agotada porque había estudiado toda la noche.
+By 1950 the factory had closed. | Para 1950 la fábrica ya había cerrado.
+I realised I had made a mistake. | Me di cuenta de que había cometido un error.
+Had they met before the conference? | ¿Se habían conocido antes de la conferencia?
+@trap
+When I arrived, the film started. (ya había empezado) | When I arrived, the film had started. | Anterioridad: had + participio.
+I had saw it. | I had seen it. | Participio, no pasado.
+By 2000 the city doubled. | By 2000 the city had doubled. | By + fecha pasada: past perfect.
+@vocab
+decline | declinar, descenso | to become less or worse | The industry had declined.
+previously | anteriormente | before this time | It had previously been a farm.
+exhausted | agotado | extremely tired | We were exhausted.
+consequence | consecuencia | a result of an action | It had serious consequences.
+abandon | abandonar | to leave permanently | The town had been abandoned.
+settle | asentarse, resolver | to begin to live in a place | Farmers settled near the river.
+witness | presenciar, testigo | to see something happen | They had witnessed the eruption.
+subsequently | posteriormente | after something else | He subsequently resigned.
+@quiz
+? By the time the police came, the thief ___ .
+* had escaped
+- escaped has
+- has escaped
+- was escape
+! Acción anterior a otra pasada.
+? Which is the clearest meaning of «She had left when I called»?
+* She left first; then I called.
+- I called first; then she left.
+- We spoke before she left.
+- She left because I called.
+! Had left ocurre antes.
+? He was tired because he ___ all day.
+* had been working
+- has been working
+- was work
+- had been work
+! Duración previa a un momento pasado.
+? By 1900, the population ___ to two million.
+* had grown
+- has grown
+- grows
+- was grow
+! By + fecha pasada.
+= I had never ___ (see) snow before that trip. | seen | Participio de see.
+= The lecture had already ___ (begin) when we sat down. | begun | Participio de begin.
+# By the time we arrived, the shop had closed. | By the time + past perfect.
+# She realised that she had forgotten her passport. | Realised + anterioridad.
+@task S | Tell the story of a decision that changed your life. Explain what had happened before it and what happened afterwards.
+@unit b2-2 | Tercer condicional, mixtos y wish | Hablar de lo que no ocurrió
+@learn
+**Tercero**: *If I had known, I **would have** come.* Pasado irreal, ya no puede cambiar.
+**Mixto**: causa pasada, efecto presente: *If I had studied medicine, I would be a doctor now.*
+**wish / if only** retrocede un tiempo: *I wish I **knew** (ahora). I wish I **had known** (antes). I wish it **would** stop raining (queja).*
+**should have / could have / might have + participio** critica o especula: *They should have acted sooner.*
+@ex
+If they had invested earlier, the crisis would have been avoided. | Si hubieran invertido antes, se habría evitado la crisis.
+I wish I had more time. | Ojalá tuviera más tiempo.
+She must have forgotten. | Debe de haberse olvidado.
+You could have told me. | Podrías habérmelo dicho.
+If I had slept, I wouldn't be so tired now. | Si hubiera dormido, no estaría tan cansado ahora.
+@trap
+If I would have known | If I had known | Nunca would tras if.
+I wish I have a car. | I wish I had a car. | Wish retrocede un tiempo.
+You should had gone. | You should have gone. | Modal + have + participio.
+@vocab
+regret | lamentar, arrepentirse | to feel sorry about | I regret not studying more.
+prevent | prevenir, impedir | to stop from happening | It could have been prevented.
+opportunity | oportunidad | a chance to do something | I missed the opportunity.
+invest | invertir | to put money or effort into | They invested in education.
+outcome | resultado | the final result | The outcome was unexpected.
+otherwise | de lo contrario | if not | Hurry; otherwise we'll be late.
+blame | culpar | to say someone is responsible | Don't blame yourself.
+warn | advertir | to tell about a danger | They had been warned.
+@quiz
+? If she ___ the warning, she would have stayed at home.
+* had heard
+- would have heard
+- heard
+- has heard
+! Tercer condicional.
+? I wish I ___ speak five languages.
+* could
+- can
+- will
+- may
+! Wish + pasado para el presente irreal.
+? «They must have left» means:
+* I'm almost sure they left.
+- They were obliged to leave.
+- They ought to leave.
+- They have permission to leave.
+! Deducción sobre el pasado.
+? If I had taken that job, I ___ in Chile now.
+* would be living
+- would have lived
+- will live
+- had lived
+! Mixto: efecto presente.
+= You should ___ told me earlier. | have | Should have + participio.
+= If only I ___ (know) the answer yesterday! | had known | Lamento sobre el pasado.
+# If I had known, I would have called you. | Tercer condicional.
+# The accident could have been avoided. | Could have been + participio.
+@task W | Write 150 words about a historical event. Explain what would have happened if one decision had been different.
+@unit b2-3 | Hedging: opinar con precisión | Sonar académico sin exagerar
+@learn
+Los exámenes premian la **precisión**. *Social media causes depression* es demasiado fuerte; *Heavy use of social media **may contribute to** depression* es defendible.
+Verbos: *tend to, appear to, seem to, may, might, is likely to*. Adverbios: *generally, largely, arguably, to some extent*.
+Estructuras: *There is some evidence that..., It could be argued that..., This suggests that...*
+Combina una postura clara con matiz: *Although critics raise valid concerns, the benefits largely outweigh the costs.*
+@ex
+Children tend to learn faster through play. | Los niños tienden a aprender más rápido jugando.
+It could be argued that exams are necessary. | Podría argumentarse que los exámenes son necesarios.
+The policy is unlikely to succeed. | Es poco probable que la política tenga éxito.
+This suggests that income plays a role. | Esto sugiere que el ingreso influye.
+The benefits largely outweigh the drawbacks. | Los beneficios superan en gran medida las desventajas.
+@trap
+Everybody knows that... | It is widely accepted that... | Evita generalizar.
+It is probably that | It is likely that | Probable/likely, no probably.
+In my opinion, I think... | I believe that... | Redundante.
+@vocab
+tend to | tender a | to be likely to do | Prices tend to rise in summer.
+likely | probable | expected to happen | It's likely to rain.
+outweigh | superar, pesar más que | to be more important than | The benefits outweigh the risks.
+drawback | desventaja | a disadvantage | The main drawback is cost.
+contribute | contribuir | to help cause | Stress contributes to illness.
+arguably | posiblemente, se puede afirmar | it can be argued | It is arguably his best work.
+extent | grado, medida | how large or important something is | I agree to some extent.
+widespread | generalizado | existing in many places | There is widespread support.
+@quiz
+? Which sentence is the most academic?
+* Regular exercise may reduce the risk of illness.
+- Exercise always stops people getting ill.
+- Everybody knows exercise is the best thing.
+- Exercise totally kills illness.
+! Matiz con may y vocabulario preciso.
+? Demand is ___ to increase next year.
+* likely
+- probably
+- possible
+- maybe
+! Be likely to.
+? «The advantages outweigh the disadvantages» means:
+* There are stronger advantages than disadvantages.
+- They are equal.
+- The disadvantages are heavier.
+- There are no disadvantages.
+! Outweigh = pesar más.
+? ___, the plan was a success, though not everyone agreed.
+* Arguably
+- Hardly
+- Barely
+- Absolutely never
+! Arguably introduce una opinión defendible.
+= I agree with this view to some ___ . | extent/degree | To some extent.
+= Young people ___ to use their phones more than adults. (tendency) | tend | Tend to.
+# It could be argued that technology isolates people. | Estructura impersonal con hedging.
+# The benefits are likely to outweigh the costs. | Be likely to + verbo.
+@task W | "Universities should be free for everyone." To what extent do you agree? Write 180 words using at least five hedging expressions.
+@unit b2-4 | Describir datos y tendencias | Vocabulario de gráficos para IELTS Task 1
+@learn
+Estructura: **1)** parafrasea el enunciado, **2)** *overview* con las 2 o 3 tendencias principales, sin cifras, **3-4)** detalles con datos comparados.
+Verbos: *rise, climb, soar; fall, drop, plummet; fluctuate, level off, remain stable, peak at*.
+Dos moldes: *Sales rose sharply* (verbo + adverbio) y *There was a sharp rise **in** sales* (adjetivo + sustantivo).
+Preposiciones: *rise **by** 10%* (diferencia), *rise **to** 50%* (llegada), *from 40% to 50%*, *an increase **of** 10%*, *stand **at** 30%*.
+@ex
+The figure rose from 20% to 35%. | La cifra subió de 20 % a 35 %.
+There was a gradual decline in car use. | Hubo un descenso gradual del uso del auto.
+Exports peaked at 5 million tonnes in 2015. | Las exportaciones alcanzaron un máximo de 5 millones de toneladas en 2015.
+Overall, demand increased in all three countries. | En general, la demanda aumentó en los tres países.
+Twice as many women as men chose biology. | El doble de mujeres que de hombres eligió biología.
+@trap
+an increase of sales | an increase in sales | Increase in + tema; of + cantidad.
+The 20% of people | 20% of people | Los porcentajes no llevan the.
+It raised to 50%. | It rose to 50%. | Raise necesita objeto; rise no.
+@vocab
+fluctuate | fluctuar | to go up and down | Prices fluctuated all year.
+peak | alcanzar un máximo | to reach the highest point | Demand peaked in May.
+plummet | desplomarse | to fall suddenly and quickly | Shares plummeted.
+steady | constante | gradual and regular | There was a steady rise.
+sharp | brusco | sudden and large | We saw a sharp fall.
+proportion | proporción | a part compared with the whole | A small proportion walked.
+approximately | aproximadamente | about, not exactly | It cost approximately $50.
+respectively | respectivamente | in the same order as mentioned | They scored 8 and 9 respectively.
+@quiz
+? Unemployment fell ___ 3%, from 9% to 6%.
+* by
+- to
+- at
+- of
+! Diferencia: by.
+? There was a sharp increase ___ the number of visitors.
+* in
+- of
+- on
+- at
+! Increase in + tema.
+? Prices ___ dramatically last year.
+* rose
+- raised
+- were risen
+- rised
+! Rise, rose, risen: sin objeto.
+? What should the overview contain?
+* the main trends, without detailed figures
+- every number in the chart
+- your personal opinion
+- the reasons for the changes
+! El overview resume tendencias.
+= The figure ___ at 40% in 2020. (stand) | stood | Stood at: se situaba en.
+= After 2010 the line levelled ___ . | off/out | Level off: estabilizarse.
+# There was a gradual rise in the number of cyclists. | There was + adjetivo + sustantivo + in.
+# The figure peaked at 60 percent in 2015. | Peak at + cifra.
+@task W | Imagine a chart of internet use in your country from 2000 to 2020. Write an IELTS-style report (150 words): introduction, overview and two detail paragraphs.
+@unit b2-5 | Escuchar discurso académico | Seguir una clase y tomar notas
+@learn
+Un profesor **anuncia** lo importante: *The key point is..., What's interesting here is..., Let's turn to...*
+Señales de contraste: *but, actually, in fact, contrary to what you might expect*. Tras ellas suele estar la respuesta.
+Toma **notas mínimas**: columnas causa / efecto, flechas, abreviaturas. Anota ideas, no oraciones.
+Habla natural: *going to → gonna, want to → wanna, did you → didja*; las palabras gramaticales se debilitan (/ə/).
+Aprovecha las pausas para **leer las preguntas siguientes** y predecir tipo de palabra: número, nombre, lugar.
+@ex
+Let's turn to the second cause. | Pasemos a la segunda causa.
+What I want to stress here is the timing. | Lo que quiero subrayar es el momento.
+Contrary to popular belief, bats are not blind. | Al contrario de lo que se cree, los murciélagos no son ciegos.
+To put it simply, demand exceeded supply. | Dicho simplemente, la demanda superó la oferta.
+I'll come back to this in a moment. | Volveré a esto en un momento.
+@trap
+"I couldn't agree more" = no estoy de acuerdo | estoy totalmente de acuerdo | Es acuerdo total.
+"fifteen" / "fifty" | fifTEEN / FIFty | Cambia la sílaba fuerte.
+"can" / "can't" | /kən/ débil / /kænt/ fuerte | Escucha la fuerza de la vocal.
+@vocab
+lecture | clase magistral | a formal talk to students | The lecture lasted an hour.
+assignment | tarea, trabajo | work given to students | The assignment is due Friday.
+due | con plazo, previsto | expected by a certain time | The essay is due on Monday.
+emphasise | enfatizar | to give special importance | She emphasised the risks.
+assume | suponer | to think true without proof | Don't assume it's correct.
+crucial | crucial | extremely important | Timing is crucial.
+deadline | fecha límite | the latest time to finish | The deadline is noon.
+campus | campus | the land and buildings of a university | The campus is huge.
+@quiz
+? "I couldn't agree more." The speaker:
+* agrees completely
+- disagrees
+- is unsure
+- wants to change the topic
+! Acuerdo total.
+? Which phrase signals a change of topic?
+* Let's turn to
+- As I said
+- In other words
+- For instance
+! Turn to = pasar a.
+? "The essay is due on the twelfth." When must it be handed in?
+* by the 12th
+- after the 12th
+- in 12 days
+- at 12 o'clock
+! Due = plazo.
+? You hear: "It was planned for Tuesday, but actually we've moved it to Thursday." When is it?
+* Thursday
+- Tuesday
+- both days
+- it's cancelled
+! La corrección tras but actually es la respuesta.
+= To ___ it simply, the plan failed. | put | To put it simply.
+= Contrary ___ popular belief, it is safe. | to | Contrary to.
+# What I want to stress is the importance of sleep. | Cleft sentence con what.
+# The deadline has been moved to Thursday. | Pasiva en perfecto.
+@task S | Choose a topic you know well. Give a two-minute mini lecture with an introduction, two key points and a conclusion. Use signpost phrases.
+@unit b2-6 | Estilo indirecto y verbos de reporte | Citar y resumir a otros
+@learn
+Al reportar en pasado, el tiempo suele retroceder: *"I am ill" → She said she **was** ill; "I will go" → He said he **would** go*.
+Preguntas reportadas: **orden de afirmación**, sin do: *She asked where I **lived**. He asked **if** I was ready.*
+Verbos con matiz: *claim* (afirmar, quizá dudoso), *argue, point out, acknowledge, deny, warn, recommend*.
+**say something** / **tell someone**: *She said (that)..., She told me (that)...*
+Clave en TOEFL Academic Discussion: *I agree with Paul's point that..., As Claire points out, ...*
+@ex
+She asked me where I was from. | Me preguntó de dónde era.
+The author argues that cities need more trees. | El autor sostiene que las ciudades necesitan más árboles.
+He denied taking the money. | Negó haber tomado el dinero.
+They told us the train had been cancelled. | Nos dijeron que habían cancelado el tren.
+As Claire points out, cost is an obstacle. | Como señala Claire, el costo es un obstáculo.
+@trap
+She said me | She told me / She said to me | Say no lleva persona directa.
+He asked where was the bank. | He asked where the bank was. | Orden de afirmación.
+He recommended me to go. | He recommended that I go. / He recommended going. | Recommend no lleva persona + to.
+@vocab
+argue | argumentar, discutir | to give reasons for an opinion | He argues that taxes are too low.
+deny | negar | to say something is not true | She denied the claim.
+point out | señalar | to mention an important fact | He pointed out an error.
+acknowledge | reconocer | to accept as true | Critics acknowledge the progress.
+state | declarar | to say or write formally | The report states three causes.
+recommend | recomendar | to suggest as good | Doctors recommend walking.
+wonder | preguntarse | to want to know | I wonder why he left.
+summarise | resumir | to give the main points | Summarise the lecture.
+@quiz
+? She asked me where ___ .
+* I worked
+- did I work
+- do I work
+- worked I
+! Pregunta indirecta en orden afirmativo.
+? He ___ me that he was leaving.
+* told
+- said
+- spoke
+- explained
+! Tell + persona.
+? "I'll help," he said. He said he ___ help.
+* would
+- will be
+- had
+- can to
+! Will pasa a would.
+? Which verb shows doubt about the statement?
+* claims
+- shows
+- proves
+- demonstrates
+! Claim: afirma sin que conste.
+= The doctor recommended ___ (drink) more water. | drinking | Recommend + -ing.
+= He asked ___ I had finished. (sí o no) | if/whether | Pregunta de sí o no: if, whether.
+# The author argues that sleep improves memory. | Verbo de reporte + that.
+# They asked us where we had bought it. | Orden de afirmación y anterioridad.
+@task W | Watch or read a news story. Report in 150 words what two different people said about it, using at least five reporting verbs.
+@unit b2-7 | Colocaciones y formación de palabras | Vocabulario que sube la nota
+@learn
+Una **colocación** es la pareja natural: *make a decision, do research, take responsibility, heavy traffic, strong coffee, highly unlikely*. Aprende bloques, no palabras sueltas.
+**make** crear o producir (*make a mistake, make progress*). **do** actividad (*do homework, do business*). **take** (*take a break, take notes*).
+Familias: *decide, decision, decisive, decisively*. En **Complete the Words** (TOEFL) y en completar resúmenes (IELTS) debes reconocer la forma que pide la gramática.
+Sufijos: sustantivos *-tion, -ment, -ness, -ity*; adjetivos *-ive, -ful, -less, -able*; adverbios *-ly*.
+@ex
+We need to make a decision soon. | Tenemos que tomar una decisión pronto.
+She did some research on bees. | Investigó sobre las abejas.
+Technology plays a key role in education. | La tecnología juega un papel clave en la educación.
+It's highly unlikely that he'll agree. | Es muy improbable que acepte.
+The changes had a significant impact. | Los cambios tuvieron un impacto significativo.
+@trap
+do a mistake | make a mistake | Mistake va con make.
+make an exam | take an exam | Rendir: take; crear el examen: write.
+take a decision (US) | make a decision | Make es la opción segura.
+@vocab
+significant | significativo | large or important | There was a significant change.
+impact | impacto | a strong effect | It had an impact on health.
+role | rol, papel | the part something plays | Diet plays a role in health.
+progress | progreso | movement towards a goal | You're making progress.
+reliable | confiable | that can be trusted | Use reliable sources.
+awareness | conciencia | knowledge of something | Raise awareness of the issue.
+effective | eficaz | producing the wanted result | It's an effective method.
+growth | crecimiento | an increase in size | Economic growth slowed.
+@quiz
+? Researchers ___ an experiment last year.
+* conducted
+- made up
+- took
+- did make
+! Conduct an experiment.
+? The campaign aims to ___ awareness.
+* raise
+- rise
+- grow up
+- lift up
+! Raise awareness.
+? The new policy had a ___ impact.
+* significant
+- signify
+- significance
+- significantly
+! Adjetivo antes de sustantivo.
+? You have ___ a lot of progress.
+* made
+- done
+- taken
+- had done
+! Make progress.
+= The ___ (develop) of the vaccine took a year. | development | Sustantivo en -ment.
+= The results were ___ (surprise) good. | surprisingly | Adverbio antes de adjetivo.
+# Education plays a crucial role in reducing poverty. | Play a role in + -ing.
+# We need reliable evidence before making a decision. | Colocaciones: reliable evidence, make a decision.
+@task S | Speak for 90 seconds: what is the most effective way to learn vocabulary? Use at least six collocations from this unit.

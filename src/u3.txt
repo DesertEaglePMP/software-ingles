@@ -1,0 +1,779 @@
+@level C1 | Dominio | Flexibilidad, estilo y argumentos complejos. Explicaciones en inglés
+@unit c1-1 | Inversion and emphasis | Highlight ideas with advanced structures
+@learn
+From here on, explanations are in English: you need to **think** in the language.
+After a **negative or limiting expression** in first position, invert the subject and auxiliary: *Never **have I seen** such a crowd. Not only **did they win**, but they also broke a record. Rarely **do we** question this.*
+**Cleft sentences** focus one element: *It was the cost **that** worried them. What matters most **is** consistency.*
+Conditionals can drop *if*: ***Had I known**, I would have waited. **Should you need** help, call us. **Were it** cheaper, more people would use it.*
+One or two of these in an essay show range. Five look mechanical.
+@ex
+Not only is it cheaper, but it is also cleaner. | No solo es más barato, sino también más limpio.
+Rarely do governments admit failure. | Rara vez los gobiernos admiten un fracaso.
+What the data show is a gradual shift. | Lo que muestran los datos es un cambio gradual.
+Had they acted sooner, lives would have been saved. | De haber actuado antes, se habrían salvado vidas.
+Only then did she understand the problem. | Solo entonces entendió el problema.
+@trap
+Not only it is cheap | Not only is it cheap | Invert after not only.
+Never I have seen | Never have I seen | Invert after never in first position.
+It was him who he called | It was he who called | One subject only.
+@vocab
+scarcely | apenas | almost not | Scarcely had we sat down when it began.
+shift | cambio, giro | a change in position or direction | There has been a shift in attitudes.
+consistency | constancia, coherencia | the quality of always being the same | Consistency beats intensity.
+undermine | socavar | to make weaker gradually | Errors undermine your argument.
+notion | noción | an idea or belief | I reject the notion that art is useless.
+profound | profundo | very great or deep | It had a profound effect.
+compelling | convincente | very persuasive | She made a compelling case.
+inevitable | inevitable | certain to happen | Change is inevitable.
+@quiz
+? Seldom ___ such a clear explanation.
+* have I heard
+- I have heard
+- I heard
+- heard I have
+! Negative adverb first, so invert.
+? ___ you require assistance, please contact reception.
+* Should
+- Would
+- If should
+- Had
+! Should you = if you should.
+? Not until 1928 ___ the right to vote equally with men.
+* did British women gain
+- British women gained
+- gained British women
+- British women did gain
+! Inversion after not until + time.
+? Which sentence uses a cleft structure correctly?
+* What worries me is the cost.
+- What worries me it is the cost.
+- That worries me is the cost.
+- It worries me what the cost.
+! What-clause + be + focus.
+= ___ I known about the strike, I would have driven. | Had | Had I known = if I had known.
+= Only after the exam ___ he relax. (past) | did/could | Only after + inversion.
+# Not only did they win but they also broke the record. | Not only + did + subject + base verb.
+# It was the cost that worried them most. | It-cleft: It was X that...
+@task W | Write 200 words on this statement: "Progress always has a price." Include one inversion, one cleft sentence and one conditional without if.
+@unit c1-2 | Nominalisation and academic style | Write dense, precise prose
+@learn
+Academic English turns actions into nouns: *Prices rose quickly and people protested* → *The rapid **rise** in prices triggered widespread **protests***. This lets you link cause and effect inside one clause.
+Prefer precise verbs to phrasal ones: *look into → investigate, go up → increase, get rid of → eliminate*.
+Avoid contractions, *a lot of*, *things*, *nowadays* as an opener, and rhetorical questions.
+Balance matters: too many nouns make a text heavy. Use one nominalisation to **summarise** what you just said: *This **decline**..., Such **measures**...*
+@ex
+The introduction of the tax led to a reduction in waste. | La introducción del impuesto llevó a una reducción de los residuos.
+This decline can be attributed to migration. | Este descenso puede atribuirse a la migración.
+The study investigates the effects of noise. | El estudio investiga los efectos del ruido.
+Such measures have proved ineffective. | Tales medidas han resultado ineficaces.
+There is little agreement among researchers. | Hay poco acuerdo entre los investigadores.
+@trap
+a big amount of people | a large number of people | Number for countable nouns.
+researches show | research shows | Research is uncountable.
+The informations are | The information is | Information is uncountable.
+@vocab
+attribute | atribuir | to say something is caused by | The rise is attributed to tourism.
+investigate | investigar | to examine carefully | We investigated the cause.
+eliminate | eliminar | to remove completely | The vaccine eliminated the disease.
+trigger | desencadenar | to cause to start | The law triggered protests.
+measure | medida | an action to deal with a problem | New measures were introduced.
+implement | implementar | to put a plan into action | The policy was implemented in May.
+substantial | sustancial | large in amount | A substantial sum was spent.
+framework | marco | a system of ideas or rules | We need a legal framework.
+@quiz
+? Choose the most formal version of «Scientists looked into why bees died».
+* Scientists investigated the causes of bee mortality.
+- Scientists checked out why bees died a lot.
+- Scientists had a look at dead bees.
+- Scientists wanted to know about bees dying and stuff.
+! Precise verb plus nominalisation.
+? A large ___ of students failed.
+* number
+- amount
+- quantity of
+- deal
+! Countable plural: number.
+? The fall in sales can be ___ to poor planning.
+* attributed
+- contributed
+- distributed
+- caused
+! Attributed to.
+? Which word best summarises «Rents doubled in five years»?
+* This surge
+- This stability
+- This decline
+- This proposal
+! Surge = sudden large increase.
+= The ___ (implement) of the reform took two years. | implementation | Noun form in -ation.
+= The sudden ___ (grow) of the city created problems. | growth | Noun form of grow.
+# This decline can be attributed to several factors. | Summary noun + passive.
+# Research shows that noise affects concentration. | Research is singular.
+@task W | Rewrite in formal style (120 words): "Nowadays lots of kids are on their phones all day and parents get worried because they think it's bad for school and stuff."
+@unit c1-3 | Participle clauses and complex noun phrases | Pack information elegantly
+@learn
+A participle clause shortens a full clause that has **the same subject**: *Because it is surrounded by water, the city...* → ***Surrounded by water**, the city floods often. **Having finished** the work, she left.*
+Reduced relatives: *people **living** in cities, the method **used** in the study*.
+Avoid the **dangling participle**: *Walking home, the rain started* says the rain was walking. Write *Walking home, **I** got caught in the rain.*
+Result clause: *The river flooded, **destroying** two bridges.*
+@ex
+Having read the report, she changed her mind. | Tras leer el informe, cambió de opinión.
+The method used in the study was simple. | El método usado en el estudio era simple.
+The river flooded, destroying two bridges. | El río se desbordó y destruyó dos puentes.
+Compared with cars, trains emit less carbon. | Comparados con los autos, los trenes emiten menos carbono.
+Not knowing the city, he asked for directions. | Como no conocía la ciudad, pidió indicaciones.
+@trap
+Being raining, we stayed. | As it was raining, we stayed. | The clause needs a subject of its own.
+Opening the door, the cat ran out. | When I opened the door, the cat ran out. | Dangling participle.
+people which living here | people living here | Reduced relative: no pronoun.
+@vocab
+emit | emitir | to send out light, gas or sound | Factories emit carbon dioxide.
+surround | rodear | to be all around | Mountains surround the town.
+derive | derivar, obtener | to come from a source | The word derives from Latin.
+comprise | comprender, constar de | to consist of | The course comprises ten units.
+adjacent | adyacente | next to | The lab is adjacent to the library.
+vast | vasto | extremely large | Vast areas remain unexplored.
+retain | retener | to keep | Clay retains water.
+exceed | exceder | to be greater than | Demand exceeded supply.
+@quiz
+? ___ the exam, she felt relieved.
+* Having finished
+- Have finished
+- Being finish
+- Finished she
+! Perfect participle for a completed action.
+? Which sentence has a dangling participle?
+* Driving to work, a deer appeared.
+- Driving to work, I saw a deer.
+- Having lost his keys, he called his wife.
+- Built in 1900, the house needs repairs.
+! The deer was not driving.
+? The students ___ to the ceremony were delighted.
+* invited
+- inviting
+- who invited
+- were invited
+! Reduced passive relative.
+? The volcano erupted, ___ ash over the valley.
+* spreading
+- spread it
+- spreads
+- to have spread
+! Result clause with -ing.
+= The method ___ (use) in this study is new. | used | Past participle: passive meaning.
+= ___ (compare) with last year, sales are up. | Compared | Compared with.
+# Having read the report, she changed her mind. | Same subject in both parts.
+# People living in cities tend to earn more. | Reduced relative as subject.
+@task W | Describe a place that changed greatly over time (180 words). Use at least four participle clauses and check that none is dangling.
+@unit c1-4 | Idiomatic fluency | Sound natural in the speaking test
+@learn
+Fluency is not speed. It is **keeping going** without long silences or constant self-correction.
+Buy time naturally: *That's an interesting question. Let me think... I've never really thought about that, but...*
+Develop every answer: **answer + reason + example + contrast**. One idea well developed beats four listed.
+Use idiomatic language you fully control: *in the long run, it boils down to, to be honest, a drop in the ocean*. A misplaced idiom costs more than it earns.
+Stress **content words** and let grammar words shrink. English rhythm depends on it.
+@ex
+It boils down to money, really. | En el fondo, todo se reduce al dinero.
+I'd say it depends on the person. | Diría que depende de la persona.
+In the long run, it pays off. | A la larga, vale la pena.
+I can't stand noisy restaurants. | No soporto los restaurantes ruidosos.
+Off the top of my head, I'd say twenty. | Así de memoria, diría que veinte.
+@trap
+I am agree. | I agree. | Agree is a verb.
+It depends of | It depends on | Preposition: on.
+I have my own opinion about, how do you say... | Let me put it another way... | Paraphrase in English when you get stuck.
+@vocab
+in the long run | a la larga | over a long period | It's cheaper in the long run.
+boil down to | reducirse a | to have as its main cause | It boils down to trust.
+pay off | dar frutos | to bring good results | Hard work pays off.
+drawback | inconveniente | a disadvantage | The only drawback is the noise.
+take for granted | dar por sentado | to fail to appreciate | We take clean water for granted.
+keep up with | mantener el ritmo de | to move at the same speed as | I can't keep up with the news.
+cope with | sobrellevar | to deal with something difficult | She copes well with stress.
+overwhelming | abrumador | very strong or too much | The workload was overwhelming.
+@quiz
+? "It boils down to trust" means:
+* Trust is the main issue.
+- Trust is getting hotter.
+- Trust is disappearing.
+- Trust is unimportant.
+! Boil down to = se reduce a.
+? Which is the best way to gain time in the speaking test?
+* That's something I haven't considered before, but I'd say...
+- Eeeh, eeeh, no sé.
+- Repeat the question three times.
+- Stay silent for ten seconds.
+! A natural filler that leads into an answer.
+? We take electricity for ___ .
+* granted
+- grant
+- given
+- sure
+! Fixed phrase.
+? She finds it hard to ___ with stress.
+* cope
+- stand
+- support
+- resist
+! Cope with.
+= It depends ___ the weather. | on | Depend on.
+= All that practice finally paid ___ . | off | Pay off.
+# In the long run regular practice pays off. | Fixed phrase + phrasal verb.
+# We tend to take our health for granted. | Take + object + for granted.
+@task S | Some people say technology has made us less sociable. Do you agree? Speak for two minutes with a reason, an example and a contrasting view.
+@unit c1-5 | Critical reading: argument, tone and purpose | Handle the hardest questions
+@learn
+Separate the writer's **claim**, the **evidence** and the **counter-argument**. Harder questions test which is which.
+Tone words: *sceptical, cautious, dismissive, enthusiastic, neutral*. Look at adverbs: *supposedly, merely, remarkably, admittedly*.
+**True / False / Not Given** (IELTS): *False* means the text **contradicts** the statement; *Not Given* means the text **does not say**. Never use what you know.
+Rhetorical purpose: why is this detail here? To **illustrate**, **contrast**, **concede** or **refute**.
+@ex
+The so-called miracle cure had no effect. | La supuesta cura milagrosa no tuvo efecto.
+Admittedly, the sample was small. | Hay que reconocer que la muestra era pequeña.
+The author is sceptical of the claim. | El autor es escéptico ante la afirmación.
+This example illustrates the main point. | Este ejemplo ilustra la idea central.
+Critics dismiss the theory as outdated. | Los críticos descartan la teoría por anticuada.
+@trap
+"The study was merely descriptive" = valioso | the writer minimises it | Merely reduces importance.
+"Not Given" because you disagree | Not Given only if the text is silent | Use the text, not your opinion.
+"sensible" = sensible | sensato | False friend: sensitive = sensible (es).
+@vocab
+sceptical | escéptico | having doubts | Experts remain sceptical.
+merely | meramente | only, just | It was merely a guess.
+admittedly | hay que admitir que | used to accept a fact | Admittedly, it is costly.
+refute | refutar | to prove wrong | The data refute the claim.
+illustrate | ilustrar | to make clear with examples | The case illustrates the risk.
+bias | sesgo | an unfair preference | The survey contains bias.
+ambiguous | ambiguo | having more than one meaning | The wording is ambiguous.
+controversial | controvertido | causing disagreement | It's a controversial theory.
+@quiz
+? "The so-called expert offered no data." The writer's tone is:
+* sceptical
+- admiring
+- neutral
+- grateful
+! So-called signals doubt.
+? Text: "Most of the birds left in autumn." Statement: "All the birds left in autumn."
+* False
+- True
+- Not Given
+- Impossible to test
+! Most contradicts all.
+? Text: "The museum opened in 1950 and is popular." Statement: "Entry to the museum is free."
+* Not Given
+- False
+- True
+- Yes
+! The text says nothing about price.
+? A writer begins with «Admittedly». What is probably next?
+* a concession to the other side
+- a new example of the same point
+- the final conclusion
+- a definition
+! Admittedly concedes a point.
+= The evidence ___ (refute) the claim, so it was abandoned. (present or past) | refutes/refuted | Refute = prove wrong.
+= A sample with a hidden preference contains ___ . | bias | Bias.
+# The author remains sceptical of these claims. | Sceptical of.
+# This example was included to illustrate the risk. | Purpose with to + verb.
+@task W | Find an opinion article. In 180 words identify the main claim, the evidence, one weakness and the author's tone.
+@unit c1-6 | Punctuation, cohesion and editing | Turn a good draft into a high score
+@learn
+**Semicolon** joins two complete, related sentences: *The plan failed; nobody was surprised.* **Colon** introduces an explanation or list after a complete sentence.
+**Cohesion** is more than linkers. Repeat with variation: *this policy, the measure, it*. Start from what the reader already knows and end with the new information.
+Keep **parallel structure**: *to read, to write and to speak*, not *to read, writing and speak*.
+Edit in three passes: 1) does each paragraph answer the question? 2) subject and verb agreement, tenses, articles; 3) spelling and punctuation. Reserve three minutes for this in the test.
+@ex
+The plan failed; nobody was surprised. | El plan fracasó; nadie se sorprendió.
+One thing is clear: prices will rise. | Una cosa es clara: los precios subirán.
+The course teaches students to read, write and argue. | El curso enseña a leer, escribir y argumentar.
+The number of applicants has fallen. | El número de postulantes ha bajado.
+Neither the teacher nor the students were ready. | Ni el profesor ni los estudiantes estaban listos.
+@trap
+The number of cars have risen. | The number of cars has risen. | The number of... is singular.
+It was late, we left. | It was late, so we left. | Comma splice.
+He likes reading, to swim and music. | He likes reading, swimming and listening to music. | Parallel structure.
+@vocab
+coherent | coherente | logical and easy to follow | Write a coherent paragraph.
+concise | conciso | short and clear | Keep your answer concise.
+draft | borrador | an early version of a text | This is only a first draft.
+revise | repasar, revisar | to study again or improve | Revise your essay carefully.
+accurate | exacto, preciso | correct in every detail | The figures are accurate.
+relevant | pertinente | connected with the subject | Give a relevant example.
+convey | transmitir | to communicate an idea | The image conveys sadness.
+thorough | minucioso | complete and careful | They did a thorough review.
+@quiz
+? Choose the correctly punctuated sentence.
+* The evidence is weak; the theory survives.
+- The evidence is weak, the theory survives.
+- The evidence is weak the theory survives.
+- The evidence; is weak the theory survives.
+! Two complete sentences: semicolon.
+? The number of tourists ___ risen.
+* has
+- have
+- are
+- were
+! The number of + singular verb.
+? She enjoys hiking, cooking and ___ .
+* painting
+- to paint
+- paint
+- she paints
+! Parallel structure.
+? Each of the students ___ a laptop.
+* has
+- have
+- are having
+- were given it
+! Each is singular.
+= A number of students ___ (be, present) absent today. | are | A number of = several: plural.
+= Neither of the answers ___ (be, present) correct. | is | Neither of: singular in formal English.
+# One thing is clear and nobody can deny it. | Two coordinated clauses.
+# The number of applicants has fallen since last year. | Singular verb and present perfect.
+@task W | Take an essay you wrote earlier in this course and rewrite it in 250 words. Fix at least five errors and add one semicolon and one colon.
+@level EX | Estrategia de examen | Una unidad por cada sección de TOEFL e IELTS
+@unit ex-1 | TOEFL Reading | Completar palabras, textos cotidianos y pasajes académicos
+@learn
+Son unas **50 preguntas en cerca de 30 minutos**, en dos etapas: la primera decide si la segunda es más fácil o más difícil. Llegar a la difícil abre las notas altas, así que **cuida la primera etapa**.
+**Complete the Words**: falta la segunda mitad de varias palabras. Lee el párrafo entero, decide la categoría (verbo, plural, adverbio) y completa. Revisa siempre -s, -ed, -tion, -ly.
+**Read in Daily Life**: avisos, correos, menús. Lee primero la pregunta y busca el dato.
+**Academic Passage**: unas 200 palabras y 5 preguntas: idea, detalle, vocabulario, inferencia, propósito. No dejes nada en blanco.
+@ex
+The word "it" in the passage refers to the river. | La palabra «it» del texto se refiere al río.
+What can be inferred about the author? | ¿Qué se puede inferir sobre el autor?
+The notice is intended for residents. | El aviso está dirigido a los residentes.
+The word is closest in meaning to rapid. | La palabra es más cercana en significado a rápido.
+Why does the author mention salt? | ¿Por qué el autor menciona la sal?
+@trap
+Traducir palabra por palabra | Leer por bloques de sentido | No hay tiempo para traducir.
+Elegir la opción con palabras idénticas | Elegir la que parafrasea | La copia literal suele ser distractor.
+Pasar 3 minutos en una pregunta | Marcar la mejor y seguir | Cada ítem vale igual.
+@vocab
+notice | aviso | a written announcement | Read the notice on the door.
+resident | residente | a person living in a place | Residents must register.
+refund | reembolso | money given back | You can request a refund.
+available | disponible | that can be used or obtained | Seats are available.
+species | especie | a group of similar living things | The species is rare.
+surface | superficie | the outside or top layer | The surface is smooth.
+gradually | gradualmente | slowly, over time | It gradually cooled.
+origin | origen | where something begins | The origin is unknown.
+@quiz
+? In Complete the Words, "The scien_____ published the results" needs:
+* scientists
+- scientific
+- science
+- scientifically
+! El verbo publicar necesita un sujeto: personas.
+? In a two-stage adaptive section, why is the first stage critical?
+* It decides the difficulty of the second stage.
+- It is the only part that counts.
+- It has no time limit.
+- It is optional.
+! La etapa 1 dirige a un módulo inferior o superior.
+? The best answer to a vocabulary question is the word that:
+* keeps the sentence's meaning
+- looks most similar
+- is the longest
+- is the most formal
+! Sustituye y comprueba el sentido.
+? "Pets are welcome in the courtyard only." Where can you take a dog?
+* the courtyard
+- anywhere
+- nowhere
+- the restaurant
+! Only limita el lugar.
+= The city grew rap___ after 1900. (escribe la palabra completa) | rapidly | Adverbio tras verbo.
+= Several stud___ have confirmed this. (palabra completa) | studies | Plural por several y have.
+# What can be inferred from the second paragraph? | Pregunta típica de inferencia.
+# The notice is intended for new residents. | Intended for: dirigido a.
+@task W | Haz el bloque de Reading del simulacro TOEFL. Después escribe en 80 palabras qué tipo de pregunta te costó más y qué harás distinto.
+@unit ex-2 | TOEFL Listening | Respuestas, conversaciones, anuncios y charlas
+@learn
+Unas **47 preguntas en cerca de 29 minutos**. El audio se oye **una sola vez**.
+**Listen and Choose a Response**: oyes una frase y eliges la réplica natural. Suele ser **indirecta**: a *Is the library open?* se responde *It closes at nine on Fridays*.
+**Conversation y Announcement**: quién, qué problema, qué harán después.
+**Academic Talk**: 100 a 250 palabras y 4 preguntas. Anota tema, 2 ideas, 1 ejemplo.
+Si pierdes una frase, suéltala. Aferrarte a ella te hace perder las tres siguientes.
+@ex
+Didn't she already submit it? | ¿No lo había entregado ya?
+I'd check with the front desk. | Yo preguntaría en recepción.
+What will the man probably do next? | ¿Qué hará probablemente el hombre después?
+Not that I know of. | Que yo sepa, no.
+What does the speaker imply? | ¿Qué da a entender el hablante?
+@trap
+"Do you mind if I sit here?" "Yes." (= puedes) | "Not at all." | Mind = molestar.
+"How come you're late?" = ¿cómo vienes? | ¿por qué llegas tarde? | How come = why.
+Elegir la réplica que repite una palabra | Elegir la que responde a la intención | La repetición es trampa habitual.
+@vocab
+submit | entregar, enviar | to give formally | Submit the form online.
+mind | molestar, importar | to be annoyed by | Do you mind waiting?
+schedule | horario, programar | a plan of times | The schedule has changed.
+postpone | posponer | to move to a later time | The talk was postponed.
+front desk | recepción | the place where visitors are helped | Ask at the front desk.
+register | inscribirse | to put your name on a list | Register before Friday.
+extension | prórroga | extra time | She asked for an extension.
+refreshments | refrigerios | light food and drinks | Refreshments will be served.
+@quiz
+? "Do you mind if I open the window?" Best response:
+* Not at all, go ahead.
+- Yes, I mind it is open.
+- The window is clean.
+- I opened it yesterday.
+! Not at all concede permiso.
+? "How come Lisa isn't here?" Best response:
+* She had a dentist appointment.
+- By bus, I think.
+- She came yesterday.
+- Yes, she is.
+! How come = why.
+? "Has the package been delivered?" Best response:
+* Not that I know of.
+- It's a heavy package.
+- I deliver on Mondays.
+- Yes, please.
+! Respuesta indirecta natural.
+? "The workshop has been postponed until further notice." This means:
+* A new date will be given later.
+- It starts later today.
+- It is happening now.
+- Nobody noticed it.
+! Until further notice = hasta nuevo aviso.
+= "Do you ___ waiting a moment?" "Not at all." | mind | Mind + -ing.
+= She asked for an ___ because she needed more time. | extension | Prórroga.
+# What will the woman probably do next? | Pregunta de predicción.
+# The workshop has been postponed until Monday. | Pasiva perfecta.
+@task S | Escucha una charla del simulacro. Explica en inglés, en 60 segundos, el tema, dos ideas y un ejemplo.
+@unit ex-3 | TOEFL Writing | Ordenar oraciones, correo y discusión académica
+@learn
+**Build a Sentence** (10 ítems): busca primero sujeto y verbo; coloca luego los complementos. En preguntas, decide si es directa (*Where is it?*) o indirecta (*Do you know where it is?*).
+**Write an Email** (7 minutos): cumple **todos** los puntos pedidos, usa saludo, propósito en la primera línea, un párrafo por punto y cierre. Cuida el tono.
+**Academic Discussion** (10 minutos, 100 palabras o más): postura en la primera oración, una razón **desarrollada**, un ejemplo concreto y referencia a un compañero.
+Reserva 1 minuto para revisar -s, tiempos y artículos.
+@ex
+I am writing to request an extension. | Le escribo para solicitar una prórroga.
+I would appreciate it if you could reply by Friday. | Agradecería que respondiera antes del viernes.
+While I see Paul's point, I believe that cost matters more. | Entiendo el punto de Paul, pero creo que el costo importa más.
+Thank you for your understanding. | Gracias por su comprensión.
+Could you tell me where the office is? | ¿Podría decirme dónde está la oficina?
+@trap
+Hello teacher! I want... | Dear Professor Hill, I am writing to... | Registro inadecuado.
+Do you know where is it? | Do you know where it is? | Pregunta indirecta.
+Repetir lo que dijo el compañero | Añadir una razón nueva | Se valora la contribución.
+@vocab
+request | solicitar | to ask formally | I am writing to request help.
+appreciate | agradecer, valorar | to be grateful for | I appreciate your time.
+inconvenience | inconveniente | trouble or difficulty | Sorry for the inconvenience.
+attach | adjuntar | to add a file | I have attached the form.
+regarding | con respecto a | about | I'm writing regarding my order.
+perspective | perspectiva | a way of seeing something | From my perspective, it helps.
+contribute | aportar | to give or add | I'd like to contribute an idea.
+sincerely | atentamente | formal closing in a letter | Sincerely, Ana Torres
+@quiz
+? Best first line for an email to a professor you missed class with:
+* I am writing to apologise for missing class on Monday.
+- Hey, what's up?
+- I didn't go because I was ill, sorry, bye.
+- You must send me the notes.
+! Propósito claro y registro formal.
+? Which is the correct indirect question?
+* Could you tell me when the class starts?
+- Could you tell me when does the class start?
+- Could you tell me when starts the class?
+- Could you tell me does the class start when?
+! Orden de afirmación.
+? In Academic Discussion, the best response:
+* takes a position and develops one reason with an example
+- lists six reasons without support
+- copies both classmates' ideas
+- asks the professor a question
+! Desarrollo antes que cantidad.
+? I would appreciate it if you ___ reply soon.
+* could
+- can
+- will
+- must
+! Fórmula: would appreciate it if you could.
+= I am looking forward to ___ (hear) from you. | hearing | To es preposición.
+= Please find the form ___ (attach). | attached | Participio.
+# Could you tell me where the main office is? | Pregunta indirecta.
+# I am writing to request more information about the course. | Propósito en la primera línea.
+@task W | Write an email (7 minutes). You borrowed a library book and lost it. Explain what happened, apologise and propose a solution.
+@unit ex-4 | TOEFL Speaking | Repetir y responder una entrevista
+@learn
+**Listen and Repeat** (7 oraciones, cada una se oye una vez): repite **exactamente**. Guarda bloques de sentido, no palabras. Imita ritmo y entonación. Tienes entre 8 y 12 segundos.
+**Take an Interview** (4 preguntas, 45 segundos cada una, sin preparación): las primeras son personales; las últimas piden opinión.
+Molde de 45 segundos: respuesta directa (5 s), razón (15 s), ejemplo (20 s), cierre (5 s).
+Entrena todos los días con *Repite*: la memoria auditiva mejora mucho en pocas semanas.
+@ex
+Please return the equipment to the front desk. | Por favor devuelva el equipo a recepción.
+The guided tour begins next to the main entrance. | La visita guiada empieza junto a la entrada principal.
+Personally, I prefer studying in the morning. | Personalmente, prefiero estudiar en la mañana.
+The main reason is that I can concentrate better. | La razón principal es que me concentro mejor.
+For example, last year I took an online course. | Por ejemplo, el año pasado tomé un curso en línea.
+@trap
+Quedarse en silencio | Decir la parte que recuerdas con buen ritmo | Una repetición parcial puntúa; el silencio no.
+Hablar muy rápido | Ritmo estable y claro | La inteligibilidad pesa más.
+Responder con una frase | Razón y ejemplo | 45 segundos piden desarrollo.
+@vocab
+equipment | equipo | tools or machines for a task | Return the equipment.
+entrance | entrada | the way into a place | Meet at the entrance.
+personally | personalmente | in my own opinion | Personally, I'd wait.
+prefer | preferir | to like more | I prefer tea to coffee.
+concentrate | concentrarse | to give full attention | I can't concentrate here.
+exhibit | exposición, exhibir | an object shown in public | Don't touch the exhibits.
+guide | guía | a person who shows the way | The guide speaks Spanish.
+membership | membresía | being part of a group | Membership is free.
+@quiz
+? In Listen and Repeat, if you miss part of the sentence you should:
+* say the parts you remember clearly
+- stay silent
+- say a different sentence
+- ask to hear it again
+! El audio no se repite y lo parcial suma.
+? A good 45-second answer has:
+* a direct answer, a reason and an example
+- four different opinions
+- a memorised introduction only
+- a question for the interviewer
+! Respuesta, razón, ejemplo.
+? Which sounds most natural?
+* I'd say mornings work best for me.
+- Mornings is the best for me it is.
+- For me is better the morning.
+- I am agree with the morning.
+! Orden y verbo correctos.
+? The words normally stressed in English are:
+* nouns, main verbs, adjectives
+- articles and prepositions
+- all words equally
+- only the first word
+! Palabras de contenido.
+= The main reason ___ that it saves time. | is | The main reason is that.
+= I prefer tea ___ coffee. | to | Prefer A to B.
+# Please return the equipment to the front desk. | Oración típica de Listen and Repeat.
+# The main reason is that I can concentrate better. | Molde para dar razones.
+@task S | Interview (45 seconds): Do you prefer to study alone or with other people? Explain why and give an example.
+@unit ex-5 | IELTS Listening | Cuatro partes, cuarenta respuestas
+@learn
+**30 minutos, 4 partes, 40 preguntas, una sola audición**. 1: conversación práctica; 2: monólogo social; 3: conversación académica; 4: clase.
+**Predice** antes de oír: ¿número, nombre, plural, lugar?
+Respeta el límite: *NO MORE THAN TWO WORDS AND/OR A NUMBER*. Tres palabras cuentan como error.
+Espera **autocorrecciones**: *It's 15 Mill Road... sorry, 50.* Vale la última.
+La **ortografía cuenta**. Practica fechas, dobles letras y deletreo.
+@ex
+Could you spell that for me? | ¿Podría deletreármelo?
+That's double L, E, Y. | Es doble L, E, Y.
+It was going to be Tuesday, but now it's Thursday. | Iba a ser el martes, pero ahora es el jueves.
+The museum is opposite the car park. | El museo está frente al estacionamiento.
+Entry is free for the under-twelves. | La entrada es gratis para menores de doce.
+@trap
+Escribir la primera cifra que oyes | Esperar la confirmación | Las correcciones son habituales.
+"the library card" con límite de 2 palabras | library card | El artículo hace pasar el límite.
+"accomodation" | accommodation | Doble c y doble m.
+@vocab
+accommodation | alojamiento | a place to stay | Accommodation is included.
+opposite | enfrente de | facing something | It's opposite the bank.
+deposit | depósito, fianza | money paid in advance | A deposit is required.
+enquiry | consulta | a question for information | I have an enquiry.
+postcode | código postal | letters or numbers in an address | What's your postcode?
+insurance | seguro | protection against loss | Travel insurance is advised.
+leaflet | folleto | a printed sheet of information | Take a leaflet.
+venue | lugar del evento | a place where an event happens | The venue has changed.
+@quiz
+? "NO MORE THAN TWO WORDS." Which answer is acceptable?
+* swimming pool
+- the swimming pool
+- big swimming pool
+- a swimming pool
+! Los artículos cuentan como palabras.
+? You hear "sixteen, sorry, sixty pounds". Write:
+* 60
+- 16
+- 1660
+- 616
+! Vale la corrección.
+? Which spelling is correct?
+* accommodation
+- accomodation
+- acommodation
+- accommadation
+! Doble c, doble m.
+? In a gap like "Cost: £ ___ per person", you should expect:
+* a number
+- a name
+- a verb
+- a place
+! Predicción por contexto.
+= The bank is ___ the station, on the other side of the road. | opposite | Enfrente de.
+= You must pay a ___ of £50 in advance. | deposit | Fianza.
+# Could you spell your surname for me please? | Típica de la parte 1.
+# The meeting was moved from Tuesday to Thursday. | Autocorrección o cambio de fecha.
+@task S | Imagine you are calling a hotel. Spell your name, give a phone number, two dates and a special request.
+@unit ex-6 | IELTS Reading | Sesenta minutos, tres textos, cuarenta preguntas
+@learn
+**2150 a 2750 palabras en total, 60 minutos, sin tiempo extra**. Reparte: 17, 20 y 23 minutos, porque la dificultad sube.
+**True / False / Not Given**: las afirmaciones siguen el orden del texto. *False* contradice; *Not Given* no aparece.
+**Matching headings**: resume cada párrafo en 4 palabras y luego mira la lista. Hazlo antes de los detalles.
+**Summary completion**: busca la zona, decide la categoría gramatical y copia la palabra **exacta**.
+Deja las *matching information* para el final: no siguen orden.
+@ex
+The writer claims that the method is flawed. | El autor afirma que el método es defectuoso.
+Choose the correct heading for each paragraph. | Elige el título correcto para cada párrafo.
+Write no more than two words. | Escribe no más de dos palabras.
+The statement contradicts the information. | La afirmación contradice la información.
+There is no information on this. | No hay información sobre esto.
+@trap
+Marcar False porque «no lo dice» | Not Given | Si el texto calla, es Not Given.
+Leer todo despacio y luego las preguntas | Skimming de 2 minutos y a las preguntas | El tiempo no alcanza.
+Cambiar la palabra copiada | Copiarla tal cual | En completar, cópiala exacta.
+@vocab
+flawed | defectuoso | having mistakes | The argument is flawed.
+heading | título, encabezado | a title for a section | Choose a heading.
+contradict | contradecir | to say the opposite | The results contradict the theory.
+survey | encuesta | a set of questions for many people | The survey reached 900 people.
+decade | década | ten years | It took a decade.
+harvest | cosecha | the gathering of crops | The harvest was poor.
+scarce | escaso | not enough | Water is scarce.
+sustainable | sostenible | able to continue without damage | We need sustainable farming.
+@quiz
+? Text: "The bridge took six years to build." Statement: "The bridge was built in less than five years."
+* False
+- True
+- Not Given
+- Partly true
+! Contradicción directa.
+? Text: "The bridge took six years to build." Statement: "The bridge was expensive."
+* Not Given
+- False
+- True
+- Yes
+! No se habla del costo.
+? Which should you usually do first?
+* skim the passage quickly
+- translate the first paragraph
+- answer the last question
+- count the words
+! Vista general y luego preguntas.
+? A heading should match:
+* the main idea of the paragraph
+- one detail in it
+- the longest sentence
+- the last word
+! Idea principal, no detalle.
+= Water is ___ in the desert. (not enough) | scarce | Escaso.
+= The two reports ___ each other: one says yes, the other says no. | contradict | Contradecir.
+# Choose the correct heading for each paragraph. | Instrucción típica.
+# The statement contradicts the information in the text. | Definición de False.
+@task W | Haz un texto del simulacro IELTS Reading con cronómetro de 20 minutos. Escribe qué preguntas fallaste y por qué, en 80 palabras.
+@unit ex-7 | IELTS Writing | Informe de 150 palabras y ensayo de 250
+@learn
+**Task 2 vale el doble**: 40 minutos para ella, 20 para Task 1.
+Ensayo en 4 párrafos: **introducción** (parafrasea + tesis), **cuerpo 1**, **cuerpo 2** (una idea cada uno, con razón y ejemplo), **conclusión**.
+Identifica el tipo: *agree or disagree*, *discuss both views and give your opinion*, *problems and solutions*, *advantages and disadvantages*. Si no respondes a **todas** las partes, la nota se limita.
+Cuatro criterios de igual peso: tarea, coherencia y cohesión, léxico, gramática.
+No memorices plantillas: los examinadores las reconocen y no puntúan.
+@ex
+This essay argues that the benefits are limited. | Este ensayo sostiene que los beneficios son limitados.
+One major reason is the cost of housing. | Una razón importante es el costo de la vivienda.
+A clear example is the city of Oslo. | Un ejemplo claro es la ciudad de Oslo.
+While some argue that..., I believe that... | Mientras algunos sostienen que..., yo creo que...
+In conclusion, governments should act now. | En conclusión, los gobiernos deben actuar ahora.
+@trap
+Escribir 230 palabras | 260 a 290 palabras | Por debajo de 250 pierdes puntos.
+Dar opinión en Task 1 | Solo describir datos | Task 1 no pide causas ni opinión.
+Una idea por oración, sin desarrollo | Razón + ejemplo por párrafo | Se evalúa el desarrollo.
+@vocab
+issue | problema, asunto | an important subject or problem | Housing is a serious issue.
+policy | política (norma) | an official plan | The policy was popular.
+individual | individuo | a single person | Individuals can help too.
+tackle | abordar | to deal with a problem | We must tackle poverty.
+fund | financiar | to provide money for | The state funds schools.
+burden | carga | something difficult to bear | Debt is a heavy burden.
+lack | falta, carecer de | the state of not having enough | There is a lack of housing.
+society | sociedad | people living together in a community | Society has changed.
+@quiz
+? How much time should you give Task 2?
+* about 40 minutes
+- about 20 minutes
+- about 10 minutes
+- 60 minutes
+! Vale el doble que Task 1.
+? "Discuss both views and give your opinion." You must:
+* explain both sides and state your view
+- explain only your view
+- explain one side
+- describe a graph
+! Responde a todas las partes.
+? In Task 1 you should NOT:
+* give your personal opinion
+- write an overview
+- compare figures
+- paraphrase the question
+! Task 1 es descriptiva.
+? Best thesis statement:
+* I believe that public transport should be free because it reduces inequality.
+- This essay is about transport.
+- Transport is a thing people use.
+- There are many opinions in the world.
+! Postura y razón.
+= Governments must ___ the problem of homelessness. (abordar) | tackle/address | Tackle o address.
+= There is a ___ of affordable housing. (falta) | lack/shortage | Lack of.
+# Governments should invest more money in public transport. | Afirmación clara de una medida.
+# One major reason is the lack of affordable housing. | Introduce la razón.
+@task W | Write an IELTS Task 2 essay (250 words): Some people think that children should start school at a very early age. Others believe they should start later. Discuss both views and give your opinion.
+@unit ex-8 | IELTS Speaking | Tres partes con un examinador
+@learn
+**11 a 14 minutos**. Parte 1: temas familiares (2 o 3 oraciones por respuesta). Parte 2: tarjeta, **1 minuto para preparar** y hasta 2 para hablar. Parte 3: debate abstracto.
+En la parte 2 anota **palabras clave** para cada punto y añade una historia: los detalles te dan tiempo.
+En la parte 3 generaliza: *people tend to, in many countries, this is largely because*. Compara pasado, presente y futuro.
+Criterios de igual peso: fluidez y coherencia, léxico, gramática, pronunciación. **El acento no se penaliza**; la falta de claridad sí.
+Corregirte una vez está bien. Hacerlo en cada frase baja la fluidez.
+@ex
+I come from a small town in the mountains. | Vengo de un pueblo pequeño en las montañas.
+What I remember most clearly is the noise. | Lo que recuerdo con más claridad es el ruido.
+There are a couple of reasons for this. | Hay un par de razones para esto.
+Compared with my parents' generation, we travel more. | En comparación con la generación de mis padres, viajamos más.
+Could you rephrase the question, please? | ¿Podría reformular la pregunta, por favor?
+@trap
+"Yes, I do." y silencio | "Yes, I do, mainly because..." | Desarrolla siempre.
+Discurso memorizado | Ideas propias con apuntes | El examinador cambiará de tema.
+Pedir la traducción de una palabra | Pedir que reformule en inglés | Es una estrategia válida.
+@vocab
+rephrase | reformular | to say in a different way | Could you rephrase that?
+memorable | memorable | easy to remember | It was a memorable day.
+generation | generación | people of about the same age | My generation travels more.
+influence | influencia, influir | the power to affect | Friends influence us.
+childhood | infancia | the time when you are a child | I had a happy childhood.
+community | comunidad | people living in one area | Our community is small.
+relationship | relación | the way people are connected | We have a good relationship.
+leisure | ocio | free time | Leisure time is important.
+@quiz
+? How long can you prepare in Part 2?
+* one minute
+- two minutes
+- thirty seconds
+- there is no preparation
+! 1 minuto con papel y lápiz.
+? If you don't understand a question, you should:
+* ask the examiner to rephrase it
+- stay silent
+- answer something else
+- speak Spanish
+! Pedirlo en inglés no penaliza como el silencio.
+? Best Part 1 answer to "Do you like cooking?"
+* Yes, I do, especially at weekends, because it helps me relax.
+- Yes.
+- Cooking is defined as the preparation of food.
+- I like football.
+! Respuesta + razón breve.
+? Part 3 questions are usually about:
+* general and abstract issues
+- your phone number
+- your spelling
+- describing a picture
+! Debate sobre temas amplios.
+= Compared ___ ten years ago, life is faster. | with/to | Compared with o compared to.
+= People ___ to spend more time online these days. (tendency) | tend | Tend to.
+# What I remember most clearly is the noise. | Cleft con what.
+# There are a couple of reasons for this. | Organiza la respuesta.
+@task S | Part 2 (2 minutes): Describe a person who has influenced you. Say who the person is, how you know them, what they are like, and explain why they influenced you.
