@@ -1,7 +1,7 @@
 import {P,initCaps,cap,voice,speak,stopSpeak,canSpeak,canListen,canAI,canRecord,record,ask,aiErr,local,save,chunks} from './platform.js';
 import {$,$$,esc,md,day,DAY,norm,same,shuf,toast,ic,sayBtn,enS,D,loadData,loadBook,wordOf,S,put,prof,initLocal,initRemote,flush,exportState,importState,streak,due,addCard,nextInt,grade,learned,errDue,hitErr,play,speakBox,similarity,simHTML,quiz,alive} from './core.js';
 import {examHome,runExam,resumeCard,attemptView,review,reviewHTML,showReview,copyBtn,bandText} from './exam.js';
-import {links} from './export.js';
+import {links,install,initInstall,installed,installName} from './export.js';
 const main=$('#main');let leave=null;
 export const go=h=>{location.hash=h};
 const page=(h,cls='')=>{main.innerHTML=`<div class="wrap ${cls}">${h}</div>`;return main.firstChild};
@@ -20,7 +20,7 @@ function planText(){const m=+prof('mins')||45,h=Math.max(0,need()-doneH()),ds=Ma
   if(d){const left=Math.ceil((new Date(d+'T12:00')-Date.now())/DAY);if(left>0){const mm=Math.ceil(h*60/left);s+=mm<=m?` Llegas a tiempo para tu examen, que es en ${left} días.`:mm<=360?` Tu examen es en ${left} días: necesitarías unos <b>${mm} minutos diarios</b>.`:` Tu examen es en ${left} días. El tiempo no alcanza para ese nivel: conviene mover la fecha o bajar la meta.`}else s+=' La fecha de tu examen ya pasó. Actualízala abajo.'}
   return s}
 function home(){const u=nextUnit(),dc=due().length,er=errDue().length,b=S.pos.last?.v,bk=b&&D.books.find(x=>x.id===b);const m=S.days[day()]?.m||0,goal=+prof('mins')||45;
-  main.innerHTML=`<section class="band"><div class="wrap g2"><div><h1>${m>=goal?'Meta de hoy cumplida':`Hoy: ${Math.max(1,Math.round(goal-m))} minutos`}</h1><p>${prof('level')?`Tu siguiente unidad es <b>${esc(u?.t||'ninguna, terminaste')}</b>.`:'Empieza por la prueba de nivel. Toma unos diez minutos y te ahorra repetir lo que ya sabes.'}</p><div class="row">${prof('level')?(u?`<a class="btn pri" href="#u-${u.id}">Continuar</a>`:'')+'<a class="btn" href="#nivel">Repetir prueba</a>':'<a class="btn pri" href="#nivel">Hacer prueba de nivel</a><a class="btn" href="#u-a1-1">Empezar desde cero</a>'}</div></div><div>${mapHTML()}</div></div></section>
+  main.innerHTML=`<section class="band"><div class="wrap g2"><div><h1>${m>=goal?'Meta de hoy cumplida':`Hoy: ${Math.max(1,Math.round(goal-m))} minutos`}</h1><p>${prof('level')?`Tu siguiente unidad es <b>${esc(u?.t||'ninguna, terminaste')}</b>.`:'Empieza por la prueba de nivel. Toma unos diez minutos y te ahorra repetir lo que ya sabes.'}</p><div class="row">${prof('level')?(u?`<a class="btn pri" href="#u-${u.id}">Continuar</a>`:'')+'<a class="btn" href="#nivel">Repetir prueba</a>':'<a class="btn pri" href="#nivel">Hacer prueba de nivel</a><a class="btn" href="#u-a1-1">Empezar desde cero</a>'}</div>${installed()?'':`<p style="margin-top:22px"><a class="btn" href="#instalar">${ic('down')} Descargar e instalar en ${installName()}</a></p>`}</div><div>${mapHTML()}</div></div></section>
   <div class="wrap"><div class="g2"><section><h2>Sesión de hoy</h2><ul class="list">${resumeCard()}
   <li><div><a class="t" href="#repaso">Repasar palabras</a><div class="mut small">${dc?`${dc} pendientes`:'Nada pendiente ahora'}</div></div><span class="tag ${dc?'y':''}">${Math.max(1,Math.ceil(dc/4))} min</span></li>
   ${er?`<li><div><a class="t" href="#errores">Corregir tus errores</a><div class="mut small">${er} preguntas que fallaste antes</div></div><span class="tag y">${Math.ceil(er/2)} min</span></li>`:''}
@@ -154,12 +154,12 @@ const R={inicio:home,nivel:level,ruta:course,palabras:words,repaso:reviewCards,e
 const PARENT={nivel:'inicio',repaso:'palabras',errores:'taller',dictado:'taller',mixto:'taller',repite:'taller',examen:'examenes'};
 function route(){const h=location.hash.slice(1)||'inicio';try{leave?.()}catch{}leave=null;stopSpeak();$('#pop')?.remove();$('#player').hidden=true;
   const cur=h.startsWith('u-')?'ruta':h.startsWith('libro-')?'libros':h.startsWith('intento-')?'progreso':PARENT[h]||h;$$('#nav a').forEach(a=>a.hash==='#'+cur?(a.setAttribute('aria-current','page'),a.scrollIntoView({block:'nearest',inline:'center'})):a.removeAttribute('aria-current'));
-  if(h.startsWith('u-'))unit(h.slice(2));else if(h.startsWith('libro-'))book(h.slice(6));else if(h.startsWith('intento-'))attemptView(page,h.slice(8));else(R[h]||home)();scrollTo(0,0)}
+  if(h==='instalar')install(page);else if(h.startsWith('u-'))unit(h.slice(2));else if(h.startsWith('libro-'))book(h.slice(6));else if(h.startsWith('intento-'))attemptView(page,h.slice(8));else(R[h]||home)();scrollTo(0,0)}
 export const settings=()=>{voice.accent=local.get('accent')||(cap('tts')?'claude':'en-US');voice.rate=prof('rate')||1};
 (async()=>{
   $('#nav').innerHTML=NAV.map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');initLocal();settings();
   try{await loadData()}catch{page('<h1>No se pudo cargar el curso</h1><p>Revisa tu conexión y recarga la página.</p>');return}
-  addEventListener('hashchange',route);route();
+  initInstall(page);addEventListener('hashchange',route);route();
   if(!P.inClaude&&'serviceWorker'in navigator&&location.protocol.startsWith('http')&&!P.native)navigator.serviceWorker.register('sw.js').catch(()=>{});
   await initCaps();settings();await initRemote();settings();
   const h=location.hash.slice(1)||'inicio';if(P.inClaude&&['inicio','ruta','palabras','taller','tutor','progreso','examenes','enlaces'].includes(h)&&!document.activeElement?.matches('input,textarea,select'))route();

@@ -6,6 +6,8 @@ Curso de inglés para hispanohablantes, de A1 a C1, con simulacros completos de 
 
 ## Instalar
 
+La página web tiene un botón **Instalar** que reconoce tu equipo y muestra la opción correcta.
+
 | Equipo | Qué hacer |
 |---|---|
 | Android 8 o posterior | Descarga `RutaC1-Android.apk` y ábrelo. Android pedirá permitir la instalación desde el navegador. |

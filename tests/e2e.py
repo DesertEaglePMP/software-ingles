@@ -38,6 +38,17 @@ with sync_playwright() as pw:
         c=b.new_context(viewport={'width':w,'height':h},accept_downloads=True,service_workers='block',**k);c.add_init_script(STUB)
         if mock:c.add_init_script('window.__units='+json.dumps([u['id'] for l in D('course') for u in l['units']])+';'+MOCK)
         p=c.new_page();p.errs=[];p.on('pageerror',lambda e:p.errs.append(str(e)));p.on('console',lambda m:m.type=='error' and p.errs.append(m.text));return p
+    # 0. instalar según el equipo
+    if PART in('','instalar'):
+        X='Mozilla/5.0 (%s) AppleWebKit/537.36 (KHTML, like Gecko) %s Safari/537.36'
+        for n,ua,w,h,tx,href in(('celular',X%('Linux; Android 15; K','Chrome/140.0.0.0 Mobile'),375,740,'tu celular','Android.apk'),('tableta',X%('Linux; Android 15; K','Chrome/140.0.0.0'),800,1100,'tu tableta','Android.apk'),('iphone','Mozilla/5.0 (iPhone; CPU iPhone OS 19_0 like Mac OS X) AppleWebKit/605.1.15 Version/19.0 Mobile/15E148 Safari/604.1',375,740,'tu iPhone',None),('ipad','Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/19.0 Safari/605.1.15',820,1180,'tu iPad',None),('windows',X%('Windows NT 10.0; Win64; x64','Chrome/140.0.0.0'),1280,860,'tu computadora','Windows.exe')):
+            p=new(w,h,user_agent=ua,has_touch=n!='windows');n=='ipad' and p.add_init_script("Object.defineProperty(Navigator.prototype,'maxTouchPoints',{get:()=>5})");p.goto(U);p.wait_for_selector('.map');ck(p.is_visible('#get') and tx in p.inner_text('.band'),f'{n}: botón de instalar en la portada');p.screenshot(path=f'{OUT}/portada-{n}.png')
+            p.click('.band a[href="#instalar"]');p.wait_for_selector('h1:has-text("Instalar en")');v=p.evaluate("[...document.querySelectorAll('.wrap a.pri')].filter(a=>!a.closest('details')).map(a=>a.href)")
+            ck((len(v)==1 and v[0].endswith(href)) if href else (v==[] and 'Agregar a inicio' in p.inner_text('.wrap ol >> nth=0')),f'{n}: opción correcta {v}');ck(p.evaluate('document.documentElement.scrollWidth<=innerWidth') and not p.errs,f'{n}: sin desborde ni errores {p.errs}');p.screenshot(path=f'{OUT}/instalar-{n}.png')
+            if n=='celular':
+                p.evaluate("()=>{const e=new Event('beforeinstallprompt');e.prompt=()=>{window.__p=1};e.userChoice=Promise.resolve({outcome:'accepted'});dispatchEvent(e)}");p.click('#in');ck(p.evaluate('window.__p')==1,'instalación directa desde Chrome');p.evaluate("dispatchEvent(new Event('appinstalled'))");ck(not p.is_visible('#get'),'el botón desaparece al instalar')
+            p.context.close()
+        if PART:b.close();print('FALLAS:',fails);sys.exit(bool(fails))
     if 'nube' not in PART:
         # 1. rutas y desbordes
         R=['inicio','nivel','ruta','u-b1-2','palabras','repaso','errores','libros','libro-stories','taller','dictado','mixto','repite','tutor','progreso','examenes','enlaces']

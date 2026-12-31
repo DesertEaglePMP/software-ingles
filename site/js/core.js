@@ -9,7 +9,7 @@ const exp={"n't":' not',"'re":' are',"'ll":' will',"'m":' am',"'ve":' have'};
 export const same=(a,b)=>{const f=s=>norm(s).replace(/can't/g,'cannot').replace(/won't/g,'will not').replace(/n't|'re|'ll|'m|'ve/g,m=>exp[m]).replace(/can not/g,'cannot').replace(/-/g,' ').replace(/\s+/g,' ').trim();return f(a)===f(b)};
 export const shuf=(a,seed)=>{a=[...a];let h=2166136261;for(const c of String(seed??Math.random()))h=Math.imul(h^c.charCodeAt(0),16777619);for(let i=a.length-1;i>0;i--){h=Math.imul(h^(h>>>15),2246822507)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 let tt;export const toast=m=>{$('#toast').textContent=m;clearTimeout(tt);tt=setTimeout(()=>$('#toast').textContent='',4200)};
-const IC={play:'M4 2l12 7-12 7z',stop:'M3 3h12v12H3z',mic:'M9 1a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V4a3 3 0 0 1 3-3zM3 9h1.6a4.4 4.4 0 0 0 8.8 0H15a6 6 0 0 1-5.2 5.9V17H8.2v-2.1A6 6 0 0 1 3 9z',pause:'M3 2h4v14H3zM11 2h4v14h-4z'};
+const IC={down:'M7.5 2h3v6H14l-5 5-5-5h3.5zM3 14h12v2H3z',play:'M4 2l12 7-12 7z',stop:'M3 3h12v12H3z',mic:'M9 1a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V4a3 3 0 0 1 3-3zM3 9h1.6a4.4 4.4 0 0 0 8.8 0H15a6 6 0 0 1-5.2 5.9V17H8.2v-2.1A6 6 0 0 1 3 9z',pause:'M3 2h4v14H3zM11 2h4v14h-4z'};
 export const ic=n=>`<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="${IC[n]}"/></svg>`;
 export const sayBtn=(t,l='Escuchar')=>`<button class="ic" data-say="${esc(t)}" aria-label="${l}">${ic('play')}</button>`;
 export const enS=t=>`<button class="say en" data-say="${esc(t)}" title="Escuchar">${esc(t)}</button>`;
