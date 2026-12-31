@@ -44,7 +44,7 @@ npm run escritorio   # app de computadora
 pip install playwright && CHROME=$(which google-chrome) python tests/e2e.py site /tmp
 ```
 
-La página se publica al subir cambios a `main`. Una etiqueta `v1.2.3` compila las apps, las prueba y crea la versión.
+La página se publica al subir cambios a `main`. Si `package.json` trae un número de versión nuevo, también se compilan las apps, se prueban y se crea la versión.
 
 Para que Android pueda actualizar la app sin desinstalarla, todas las versiones deben llevar la misma firma. Crea un almacén de claves con alias `rutac1` y guárdalo en los secretos `ANDROID_KEYSTORE_B64` y `ANDROID_KEYSTORE_PASS` del repositorio. Sin ellos, cada versión usa una clave de un solo uso: guarda tu copia de seguridad antes de desinstalar la versión anterior.
 
