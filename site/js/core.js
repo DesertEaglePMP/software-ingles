@@ -22,7 +22,7 @@ const bc={};export const loadBook=id=>bc[id]??=load('book-'+id).catch(e=>{delete
 export const wordOf=id=>D.word[id]||S.my[id];
 
 /* ---------- estado: cada registro lleva t; al unir gana el más reciente ---------- */
-const SEC=['prof','units','cards','errs','att','days','my','pos','work'];
+const SEC=['prof','units','cards','errs','att','days','my','pos','work','son'];
 export const S=Object.fromEntries(SEC.map(k=>[k,{}]));
 S.sync='local';
 const dirty=new Set;let col=null,saving=false,timer;
