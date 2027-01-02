@@ -1,6 +1,6 @@
 # Ruta C1: inglés para TOEFL e IELTS
 
-Curso de inglés para hispanohablantes, de A1 a C1, con simulacros completos de TOEFL iBT (formato 2026) e IELTS Academic.
+Curso de inglés para hispanohablantes, de A1 a C1, con tres simulacros completos de TOEFL iBT (formato 2026) y tres de IELTS Academic.
 
 **[Abrir la página web](https://deserteaglepmp.github.io/software-ingles/)** · **[Descargar la app](https://github.com/DesertEaglePMP/software-ingles/releases/latest)**
 
@@ -26,8 +26,8 @@ Los instaladores no llevan firma comercial, por eso los sistemas muestran esos a
 - Asistente para conversar por voz en inglés, con corrección de gramática, y corrector de pronunciación que revisa cada palabra sonido por sonido.
 - 533 palabras con pronunciación AFI, definición y ejemplo, con repaso espaciado y contrarreloj.
 - Cuatro audiolibros con texto sincronizado, leídos por la voz del dispositivo.
-- Simulacro de TOEFL: Reading y Listening adaptativos en dos etapas, Writing y Speaking.
-- Simulacro de IELTS Academic: 40 preguntas de Listening, 40 de Reading, dos tareas de Writing y tres partes de Speaking.
+- Tres simulacros de TOEFL, cada uno con Reading y Listening adaptativos en dos etapas, Writing y Speaking.
+- Tres simulacros de IELTS Academic, cada uno con 40 preguntas de Listening, 40 de Reading, dos tareas de Writing y tres partes de Speaking.
 - Cada respuesta de Reading y Listening se justifica con la frase literal del texto o del audio.
 - Exporta a Anki, Obsidian, Notion (CSV), Quizlet y calendario.
 
@@ -45,7 +45,7 @@ Los instaladores no llevan firma comercial, por eso los sistemas muestran esos a
 
 ```bash
 npm ci
-npm run contenido    # genera site/data desde src/
+npm run contenido    # genera site/data desde src/ y comprueba que cada respuesta tenga evidencia literal
 npm run web          # http://localhost:8080
 npm run escritorio   # app de computadora
 pip install playwright && CHROME=$(which google-chrome) python tests/e2e.py site /tmp

@@ -18,12 +18,12 @@ def ck(c,m):
 D=lambda n:json.load(open(f'{SITE}/data/{n}.json'))
 def solve(p,right=True):
     """Responde la pantalla visible del examen con la clave."""
-    return p.evaluate("""async([right])=>{const c=await import('./js/exam.js');const r=c.run();const s=r.secs[r.si];const X=await (await fetch('data/'+r.exam+'.json')).json();const sec=X[s];
+    return p.evaluate("""async([right])=>{const c=await import('./js/exam.js');const r=c.run();const s=r.secs[r.si];const X=await (await fetch('data/'+r.exam+(r.form?'-'+(r.form+1):'')+'.json')).json();const sec=X[s];
      const flat=[];if(r.exam==='toefl')for(const k of ['stage1','lower','upper'])sec[k]?.forEach((it,i)=>flat.push([k+'.'+i,it]));else sec.forEach((it,i)=>flat.push(['p'+i,it]));
      for(const [id,it] of flat){const qs=it.k==='ctw'?[...it.p.matchAll(/\\w+\\{(\\w+)\\}/g)].map((m,i)=>[id+'.'+i,m[1]]):it.k==='lcr'?[[id+'.0',it.o[0],it.o[1]]]:it.groups?it.groups.flatMap((g,gi)=>g.qs.map((q,i)=>[`${id}.${gi}.${i}`,q.t==='mc'?q.o[0]:q.t==='gap'?q.a.split('|')[0]:q.a,q.t==='mc'?q.o[1]:q.t==='sel'?(q.a+1)%g.opts.length:'zzz'])):it.qs.map((q,i)=>[id+'.'+i,q.o[0],q.o[1]]);
       for(const [q,a,b] of qs){const v=right?a:(b??'zz');const e=document.querySelector(`[data-i="${q}"]`);if(e){e.value=String(v);e.dispatchEvent(new Event('input',{bubbles:true}))}const m=document.querySelector(`[data-q="${q}"]`);if(m)[...m.querySelectorAll('.opt')].find(x=>x.dataset.v===v).click()}}}""",[right])
-def exam(p,e,s,right=True):
-    p.goto(U+'#examenes');p.wait_for_selector(f'[data-e="{e}"][data-s="{s}"]');p.click(f'[data-e="{e}"][data-s="{s}"]');p.click('#st')
+def exam(p,e,s,right=True,form=0):
+    p.goto(U+'#examenes');p.click(f'[data-fe="{e}"][data-form="{form}"]');p.click(f'[data-e="{e}"][data-s="{s}"]');p.click('#st')
     for _ in range(60):
         p.wait_for_timeout(15)
         if p.query_selector('a[href^="#intento-"]'):break
@@ -84,21 +84,22 @@ with sync_playwright() as pw:
         ck('Empiezas en' in p.inner_text('h1'),'prueba de nivel termina: '+p.inner_text('h1'))
         # 4. exámenes de respuesta cerrada
         for e,s,tot in(('toefl','reading',50),('toefl','listening',47),('ielts','reading',40),('ielts','listening',40)):
-            a=exam(p,e,s);ck(a['raw']==tot and a['band']==(6 if e=='toefl' else 9),f'{e} {s} perfecto: {a["raw"]}/{a["of"]} banda {a["band"]} {a.get("mod")}')
-            a=exam(p,e,s,False);ck(a['raw']==0 and a['band']<=1,f'{e} {s} en blanco o mal: {a["raw"]}/{a["of"]} banda {a["band"]} {a.get("mod")}')
+            for f in(0,1,2):
+                a=exam(p,e,s,True,f);ck(a['raw']==tot and a['band']==(6 if e=='toefl' else 9) and a['form']==f,f'{e} {f+1} {s} perfecto: {a["raw"]}/{a["of"]} banda {a["band"]} {a.get("mod")}')
+                a=exam(p,e,s,False,f);ck(a['raw']==0 and a['band']<=1,f'{e} {f+1} {s} en blanco o mal: {a["raw"]}/{a["of"]} banda {a["band"]} {a.get("mod")}')
         p.click('a[href^="#intento-"]');p.wait_for_selector('.fb');ck(p.locator('.fb').count()==40,'revisión muestra 40 respuestas con evidencia')
         # 5. descargas
         p.goto(U+'#enlaces');p.wait_for_selector('[data-f=anki]')
         for f in('anki','obsidian','csv','ics','json'):
             with p.expect_download() as d:p.locator(f'[data-f={f}]').first.click()
             d.value.save_as(f'{OUT}/{d.value.suggested_filename if f!="json" else "progreso.json"}')
-        q=new();q.goto(U+'#enlaces');q.wait_for_selector('#rs',state='attached');q.set_input_files('#rs',f'{OUT}/progreso.json');q.wait_for_timeout(200);ck(q.evaluate("Object.keys(JSON.parse(localStorage['rutac1.att']||'{}')).length")==8,'copia restaurada en otro dispositivo')
+        q=new();q.goto(U+'#enlaces');q.wait_for_selector('#rs',state='attached');q.set_input_files('#rs',f'{OUT}/progreso.json');q.wait_for_timeout(200);ck(q.evaluate("Object.keys(JSON.parse(localStorage['rutac1.att']||'{}')).length")==24,'copia restaurada en otro dispositivo')
         ck(not p.errs,f'sin errores {p.errs[:3]}')
     if 'web' in PART:b.close();print('FALLAS:',fails);sys.exit(bool(fails))
     # 6. dentro de Claude (simulado): escritura, habla, IA, Notion, nube
     p=new(mock=True);p.goto(U);p.wait_for_selector('.nodo');p.wait_for_timeout(300)
-    for e,s in(('toefl','writing'),('toefl','speaking'),('ielts','writing'),('ielts','speaking')):
-        p.goto(U+'#examenes');p.click(f'[data-e="{e}"][data-s="{s}"]');p.click('#st')
+    for e,s,f in[(e,s,f) for f in(0,1,2) for e in('toefl','ielts') for s in('writing','speaking')]:
+        p.goto(U+'#examenes');p.click(f'[data-fe="{e}"][data-form="{f}"]');p.click(f'[data-e="{e}"][data-s="{s}"]');p.click('#st')
         for _ in range(40):
             p.wait_for_timeout(20)
             if p.query_selector('a[href^="#intento-"]'):break
@@ -110,7 +111,7 @@ with sync_playwright() as pw:
                 while p.query_selector('[data-b] button'):p.click('[data-b] button >> nth=0')
             p.click('#z > button.pri')
         p.click('a[href^="#intento-"]');p.click('#gr');p.wait_for_function("document.querySelector('#gr').textContent.includes('nuevo')")
-        ck('estimada' in p.inner_text('#bd'),f'{e} {s} calificado: {p.inner_text("#bd")}');ck('inventado' not in p.inner_text('#main'),'descarta correcciones que no citan la respuesta')
+        ck('estimada' in p.inner_text('#bd'),f'{e} {f+1} {s} calificado: {p.inner_text("#bd")}');ck('inventado' not in p.inner_text('#main'),'descarta correcciones que no citan la respuesta')
     p.evaluate("location.hash='taller'");p.click('[data-g=rt]');p.wait_for_selector('.q');ck('de 2' in p.inner_text('#qq'),'pregunta sin evidencia descartada')
     p.evaluate("location.hash='tutor'");p.fill('#tut','I has a dog');p.click('#sd');p.wait_for_timeout(200);ck('What else' in p.inner_text('#ch'),'tutor responde')
     p.evaluate("location.hash='enlaces'");p.click('#nb');p.wait_for_function("/Listo|Todo/.test(document.querySelector('#ns').textContent)",timeout=20000)

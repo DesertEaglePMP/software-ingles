@@ -1,6 +1,6 @@
 import fs from 'fs';import path from 'path';
 import {dictionary as cmu} from 'cmu-pronouncing-dictionary';
-const S='/home/user/app/src/',O='/home/user/app/site/data/';fs.mkdirSync(O,{recursive:true});
+const S=new URL('src/',import.meta.url).pathname,O=new URL('site/data/',import.meta.url).pathname;fs.mkdirSync(O,{recursive:true});
 const err=[];
 // ---- IPA from the CMU Pronouncing Dictionary (General American)
 const V={AA:'ɑ',AE:'æ',AH:'ʌ',AO:'ɔ',AW:'aʊ',AY:'aɪ',EH:'ɛ',ER:'ɝ',EY:'eɪ',IH:'ɪ',IY:'i',OW:'oʊ',OY:'ɔɪ',UH:'ʊ',UW:'u'};
@@ -37,7 +37,7 @@ for(const l of levels)for(const x of l.units)for(const w of x.vocab)add(w,l.id,x
 for(const l of fs.readFileSync(S+'words.txt','utf8').trim().split('\n'))add(split(l,4,'words'),'AC','');
 for(const x of units)x.vocab=x.vocab.map(w=>w[0].toLowerCase().replace(/[^a-z]+/g,'-'));
 // ---- audiobooks (public domain texts, Project Gutenberg)
-const G='src/libros/';const books=[];
+const G=S+'libros/';const books=[];
 const paras=t=>t.replace(/\r/g,'').split(/\n\s*\n/).map(p=>p.replace(/\s+/g,' ').replace(/--/g,' — ').replace(/_/g,'').replace(/\s+—\s+/g,' — ').trim()).filter(p=>p&&!/^\*[ *]*$/.test(p));
 const book=(id,t,a,y,lv,d,ch)=>{ch=ch.map(([n,p])=>({n,p}));const w=ch.reduce((s,c)=>s+c.p.join(' ').split(' ').length,0);fs.writeFileSync(O+`book-${id}.json`,JSON.stringify(ch));books.push({id,t,a,y,lv,d,ch:ch.map(c=>c.n),w})};
 const tc=s=>s.toLowerCase().replace(/(^|[\s-])([a-z])/g,(m,a,b)=>a+b.toUpperCase()).replace(/ (And|The|Of|To|In|A|How|Is|For) /g,m=>m.toLowerCase());
@@ -47,7 +47,23 @@ const tc=s=>s.toLowerCase().replace(/(^|[\s-])([a-z])/g,(m,a,b)=>a+b.toUpperCase
 {const T=fs.readFileSync(G+'carroll-alice.txt','latin1').replace(/^\s*CHAPTER XII\s+(\S.*)$/m,'\nCHAPTER XII. $1');const P=T.split(/^CHAPTER [IVX]+\. (.+)$/m);const ch=[];for(let i=1;i<P.length;i+=2)ch.push([P[i].trim(),paras(P[i+1]).filter(x=>x!='THE END')]);book('alice',"Alice's Adventures in Wonderland",'Lewis Carroll',1865,'B2','Clásico lleno de juegos de palabras, modales y diálogo rápido.',ch)}
 {const T=fs.readFileSync(G+'chesterton-brown.txt','latin1');const P=T.split(/^([IVX]+\. .+)$/m);const ch=[];for(let i=1;i<P.length;i+=2)ch.push([P[i].replace(/^[IVX]+\. /,'').trim(),paras(P[i+1])]);book('brown','The Wisdom of Father Brown','G. K. Chesterton',1914,'C1','Relatos de detectives con sintaxis compleja, comparable a la lectura más exigente.',ch.filter(([n])=>/Absence|Passage|Machine|Purple/.test(n)))}
 // ---- exams
-const toefl=(await import(S+'toefl.mjs')).default,ielts=(await import(S+'ielts.mjs')).default;
-fs.writeFileSync(O+'course.json',JSON.stringify(levels));fs.writeFileSync(O+'words.json',JSON.stringify(words));fs.writeFileSync(O+'books.json',JSON.stringify(books));fs.writeFileSync(O+'toefl.json',JSON.stringify(toefl));fs.writeFileSync(O+'ielts.json',JSON.stringify(ielts));
+const exams=[];for(const e of['toefl','ielts'])for(const n of['','-2','-3'])exams.push([e+n,e,(await import(S+e+n+'.mjs')).default]);
+// Cada respuesta debe tener evidencia literal y cada forma, la misma estructura que el examen real
+const SHAPE={reading:{stage1:'ctw ctw daily2 daily3 academic5',lower:'ctw daily2 daily3 daily2 daily3',upper:'ctw academic5 academic5'},listening:{stage1:'lcr '.repeat(8)+'conv2 conv2 conv2 ann2 ann2 talk4',lower:'lcr '.repeat(11)+'conv2 conv2 ann2 ann2 ann2 talk4',upper:'lcr '.repeat(7)+'conv2 conv2 ann2 talk4 talk4 talk4'}};
+const sortK=x=>x.trim().split(' ').sort().join(' ');
+for(const[f,e,X]of exams){const bad=x=>err.push(f+': '+x);
+ const q1=(q,src,opts,n)=>{if(!src.some(t=>t.includes(q.e)))bad('sin evidencia: '+q.q+' | '+q.e);
+  if(q.t==='mc'&&(q.o.length!==n||new Set(q.o).size!==n))bad('opciones: '+q.q);if(q.t==='sel'&&!opts?.[q.a])bad('clave fuera de rango: '+q.q);
+  if(q.t==='gap'&&(q.q.split('___').length!==2||/\s/.test(q.a.split('|')[0])))bad('hueco: '+q.q)};
+ if(e==='toefl'){for(const s in SHAPE)for(const k in SHAPE[s]){const got=X[s][k].map(i=>i.k+(i.qs?i.qs.length:'')).join(' ');if(sortK(got)!==sortK(SHAPE[s][k]))bad(`${s} ${k}: ${got}`);
+   for(const i of X[s][k]){if(i.k==='ctw'){const c=[...i.p.matchAll(/(\w+)\{(\w+)\}/g)].length;if(c!==10||i.p.split('{').length!==11)bad(`${i.title}: ${c} huecos`)}else if(i.k==='lcr'){if(new Set(i.o).size!==4)bad(i.s)}else for(const q of i.qs)q1(q,i.text?[i.text]:i.lines.map(l=>l[1]),null,4)}}
+  if(X.writing.build.length!==10||X.speaking.repeat.length!==7||X.speaking.interview.length!==4||X.writing.email.points.length!==3||X.writing.disc.posts.length!==2)bad('writing o speaking incompletos');
+  for(const b of X.writing.build)for(const x of b.x)if((' '+b.a.toLowerCase().replace(/[.?!]$/,'')+' ').includes(' '+x.toLowerCase()+' '))bad('pieza sobrante repetida: '+b.a)}
+ else{for(const s of['listening','reading']){const all=X[s].flatMap(p=>p.groups.flatMap(g=>g.qs));if(all.length!==40||X[s].length!==(s==='reading'?3:4))bad(`${s}: ${all.length} preguntas`);
+   for(const p of X[s]){const src=p.text?[p.text]:p.lines.map(l=>l[1]);for(const g of p.groups)for(const q of g.qs){q1(q,src,g.opts,s==='reading'?4:3);if(s==='reading'&&q.t==='gap'&&!q.a.split('|').some(a=>q.e.toLowerCase().includes(a.toLowerCase())))bad('la clave no está en la evidencia: '+q.q)}
+    for(const l of p.lines||[])if(!['W','M','M2'].includes(l[0]))bad('voz '+l[0])}}
+  const w=X.reading.reduce((a,p)=>a+p.text.split(/\s+/).length,0);if(w<2100||w>2750)bad('palabras de Reading: '+w);if(X.speaking.p1.length!==4||X.speaking.p3.length!==4)bad('speaking')}}
+fs.writeFileSync(O+'course.json',JSON.stringify(levels));fs.writeFileSync(O+'words.json',JSON.stringify(words));fs.writeFileSync(O+'books.json',JSON.stringify(books));for(const[f,,X]of exams)fs.writeFileSync(O+f+'.json',JSON.stringify(X));
 console.log('units',units.length,'quiz',units.length*8,'words',words.length,'no ipa',miss.join(', '));console.log(books.map(b=>`${b.t}: ${b.ch.length} ch ${b.w} w`).join('\n'));console.log('ERR',err);
 console.log(['improve','research','photograph','development','unlikely','environment'].map(w=>w+' '+ipa(w)).join('  '));
+if(err.length)process.exit(1);

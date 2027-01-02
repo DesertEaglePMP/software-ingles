@@ -17,7 +17,7 @@ export const enS=t=>`<button class="say en" data-say="${esc(t)}" title="Escuchar
 /* ---------- datos ---------- */
 export const D={};
 const load=n=>fetch(`data/${n}.json`).then(r=>{if(!r.ok)throw Error(n);return r.json()});
-export async function loadData(){[D.levels,D.words,D.books,D.toefl,D.ielts]=await Promise.all(['course','words','books','toefl','ielts'].map(load));D.units=D.levels.flatMap(l=>l.units.map(u=>({...u,lv:l.id})));D.unit=Object.fromEntries(D.units.map(u=>[u.id,u]));D.word=Object.fromEntries(D.words.map(w=>[w.id,w]));D.form={};for(const w of D.words)D.form[w.w.toLowerCase()]=w.id}
+export async function loadData(){const[l,w,b,...x]=await Promise.all(['course','words','books','toefl','toefl-2','toefl-3','ielts','ielts-2','ielts-3'].map(load));D.levels=l;D.words=w;D.books=b;D.toefl=x.slice(0,3);D.ielts=x.slice(3);D.units=D.levels.flatMap(l=>l.units.map(u=>({...u,lv:l.id})));D.unit=Object.fromEntries(D.units.map(u=>[u.id,u]));D.word=Object.fromEntries(D.words.map(w=>[w.id,w]));D.form={};for(const w of D.words)D.form[w.w.toLowerCase()]=w.id}
 const bc={};export const loadBook=id=>bc[id]??=load('book-'+id).catch(e=>{delete bc[id];throw e});
 export const wordOf=id=>D.word[id]||S.my[id];
 

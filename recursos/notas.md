@@ -1,4 +1,4 @@
-Nuevo: **siete gamas de colores claros**, en azules, verdes y verde agua. Elige la tuya en Más, donde también puedes activar el fondo oscuro. Tu progreso se conserva.
+Nuevo: **cuatro simulacros más**. Ahora hay tres de TOEFL iBT y tres de IELTS Academic, cada uno con Reading, Listening, Writing y Speaking. Elige el número en Exámenes. Tu progreso se conserva.
 
 Si ya tenías la app de Android y no deja actualizar, guarda tu copia en Enlaces, desinstala la versión anterior e instala esta.
 
