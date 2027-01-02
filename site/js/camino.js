@@ -13,14 +13,14 @@ export const nextUnit=()=>D.units.find((u,i)=>i>=base()&&!mastered(u.id))||D.uni
 const done=(u,k)=>k===5?mastered(u.id):mastered(u.id)||!!S.les[u.id+'.'+k];
 const nextK=u=>[0,1,2,3,4,5].find(k=>!done(u,k))??-1;
 const can=(u,k)=>isOpen(idx(u.id))&&(k===5||k===0||done(u,k)||done(u,k-1));
-export const nextHref=()=>{const u=nextUnit();return u?`#l-${u.id}.${Math.max(0,nextK(u))}`:'#examenes'};
+export const nextHref=()=>{const u=nextUnit();return u?`#l-${u.id}-${Math.max(0,nextK(u))}`:'#examenes'};
 
 /* ---------- carretera ---------- */
 const X=[160,236,222,112,76,160],STEP=112;
 function road(u,i,cur){const n=LES.length,h=n*STEP+30,Y=k=>56+k*STEP;let d=`M160 0V${Y(0)-30}`,px=160,py=Y(0)-30;for(let k=0;k<n;k++){const m=(py+Y(k))/2;d+=`C${px} ${m} ${X[k]} ${m} ${X[k]} ${Y(k)}`;px=X[k];py=Y(k)}d+=`V${h}`;const nk=nextK(u),open=isOpen(i);
   return`<div class="via ${open?'':'cer'}" style="height:${h}px"><svg viewBox="0 0 320 ${h}" width="320" height="${h}" aria-hidden="true"><path d="${d}" class="asf"/><path d="${d}" class="raya"/></svg><ol>${LES.map(([t,c],k)=>{const f=done(u,k),ok=can(u,k),now=u.id===cur&&k===nk;const st=f?'hecha':now?'actual':ok?'abierta':'cerrada';
     const perf=S.les[u.id+'.'+k]?.best===1||k===5&&S.units[u.id]?.best===1;
-    return`<li style="left:${X[k]}px;top:${Y(k)}px" class="${X[k]>160?'izq':'der'}"><a class="nodo ${st} ${k===5?'reto':''}" ${ok?`href="#l-${u.id}.${k}"`:`role="link" aria-disabled="true" tabindex="0" data-cer="${open?1:0}"`} ${now?'id="aqui"':''} aria-label="${esc(t)}, ${{hecha:'completada',actual:'siguiente',abierta:'disponible',cerrada:'cerrada'}[st]}">${ic(f?'check':ok?c:'lock')}</a><span class="rot"><b>${t}</b>${now?'<em>Sigue aquí</em>':perf?'<small>Sin errores</small>':f?'<small>Completada</small>':''}</span></li>`}).join('')}</ol></div>`}
+    return`<li style="left:${X[k]}px;top:${Y(k)}px" class="${X[k]>160?'izq':'der'}"><a class="nodo ${st} ${k===5?'reto':''}" ${ok?`href="#l-${u.id}-${k}"`:`role="link" aria-disabled="true" tabindex="0" data-cer="${open?1:0}"`} ${now?'id="aqui"':''} aria-label="${esc(t)}, ${{hecha:'completada',actual:'siguiente',abierta:'disponible',cerrada:'cerrada'}[st]}">${ic(f?'check':ok?c:'lock')}</a><span class="rot"><b>${t}</b>${now?'<em>Sigue aquí</em>':perf?'<small>Sin errores</small>':f?'<small>Completada</small>':''}</span></li>`}).join('')}</ol></div>`}
 const unitHTML=(u,n,cur)=>{const i=idx(u.id),o=isOpen(i);const c=[0,1,2,3,4,5].filter(k=>done(u,k)).length;
   return`<section class="uni" id="uni-${u.id}"><div class="cartel ${o?'':'cer'}"><div><p class="small">Unidad ${n}, ${c} de 6</p><h3>${esc(u.t)}</h3><p>${esc(u.o)}</p></div><div class="row"><a class="btn sm" href="#u-${u.id}">${ic('book')} Guía</a>${o?'':`<a class="btn sm" href="#salto-${u.id}">Saltar aquí</a>`}</div></div>${road(u,i,cur)}</section>`};
 const STOP={A2:['stories','Cuentos cortos'],B1:['buster','Las aventuras de un oso'],B2:['alice','Alicia en inglés original'],C1:['brown','Relatos de detectives']};
@@ -45,7 +45,7 @@ export const toHere=()=>$('#aqui')?.scrollIntoView({block:'center'});
 /* ---------- jugar ---------- */
 export function finish({h,p,stats,next}){$('#main').innerHTML=`<div class="wrap narrow fin"><div class="sello">${ic('star')}</div><h1>${h}</h1><p>${p}</p><dl>${stats.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl><div class="row">${next}</div></div>`;$('.fin .pri')?.focus({preventScroll:true})}
 const pct=r=>r.total?r.right/r.total:1;
-export function playLesson(ref){const m=ref.match(/^(.+)\.(\d)$/),u=m&&D.unit[m[1]],k=m&&+m[2];if(!u||!LES[k]){location.hash='inicio';return}if(!can(u,k)){toast('Esa parada todavía está cerrada.');location.hash='inicio';return}
+export function playLesson(ref){const m=ref.match(/^(.+)-(\d)$/),u=m&&D.unit[m[1]],k=m&&+m[2];if(!u||!LES[k]){location.hash='inicio';return}if(!can(u,k)){toast('Esa parada todavía está cerrada.');location.hash='inicio';return}
   const id=`${u.id}.${k}`,old=S.les[id],seed=id+(old?.n||0),was=mastered(u.id);
   return lesson({title:`${u.t}: ${LES[k][0]}`,steps:unitSteps(u,k,seed),retry:k!==5,onDone:r=>{const p=pct(r),pass=k!==5||p>=.8;jump=true;
     if(k===5){const s=S.units[u.id]||{best:0,n:0};put('units',u.id,{best:Math.max(s.best,p),last:p,n:s.n+1})}else put('les',id,{n:(old?.n||0)+1,best:Math.max(old?.best||0,p)});
@@ -58,4 +58,4 @@ export function playLesson(ref){const m=ref.match(/^(.+)\.(\d)$/),u=m&&D.unit[m[
 export function playJump(id){const i=idx(id);if(i<1||isOpen(i)){location.hash='inicio';return}const from=D.units.slice(0,i).filter((u,j)=>u.lv!=='EX'&&j>=i-5&&!mastered(u.id)),seed=Math.random();
   const per=Math.ceil(10/from.length),qs=from.flatMap(u=>shuf(u.quiz.map((q,j)=>({...q,key:`${u.id}.${j}`,src:u.id})),u.id+seed).slice(0,per));
   return lesson({title:'Prueba para saltar',steps:quizSteps(shuf(qs,seed).slice(0,10)),retry:false,onDone:r=>{const ok=pct(r)>=.8,u=D.units[i];jump=true;if(ok)prof('open',Math.max(prof('open')||0,i));earn({x:ok?20:5});
-    finish({h:ok?`Se abrió «${esc(u.t)}»`:'Todavía no',p:ok?'Puedes seguir desde aquí. Las unidades anteriores quedan abiertas.':'Necesitas 80 % para saltar. Sigue por el camino o inténtalo otra vez.',stats:[['Puntos',`+${ok?20:5}`],['Aciertos',Math.round(pct(r)*100)+' %'],['Días seguidos',streak()]],next:ok?`<a class="btn pri" href="#l-${id}.0">Empezar la unidad</a><a class="btn" href="#inicio">Volver al camino</a>`:`<a class="btn pri" href="#inicio">Volver al camino</a>`})}})}
+    finish({h:ok?`Se abrió «${esc(u.t)}»`:'Todavía no',p:ok?'Puedes seguir desde aquí. Las unidades anteriores quedan abiertas.':'Necesitas 80 % para saltar. Sigue por el camino o inténtalo otra vez.',stats:[['Puntos',`+${ok?20:5}`],['Aciertos',Math.round(pct(r)*100)+' %'],['Días seguidos',streak()]],next:ok?`<a class="btn pri" href="#l-${id}-0">Empezar la unidad</a><a class="btn" href="#inicio">Volver al camino</a>`:`<a class="btn pri" href="#inicio">Volver al camino</a>`})}})}

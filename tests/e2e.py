@@ -51,7 +51,7 @@ with sync_playwright() as pw:
         if PART:b.close();print('FALLAS:',fails);sys.exit(bool(fails))
     if 'nube' not in PART:
         # 1. rutas y desbordes
-        R=['inicio','nivel','ruta','u-b1-2','palabras','repaso','tarjetas','aprende','veloz','mas','l-a1-1.0','salto-b1-1','errores','libros','libro-stories','taller','dictado','mixto','repite','tutor','progreso','examenes','enlaces']
+        R=['inicio','nivel','ruta','u-b1-2','palabras','repaso','tarjetas','aprende','veloz','mas','l-a1-1-0','salto-b1-1','errores','libros','libro-stories','taller','dictado','mixto','repite','tutor','progreso','examenes','enlaces']
         for w,h in((1280,860),(375,740)):
             p=new(w,h);p.goto(U);p.wait_for_selector('.nodo')
             for r in R:

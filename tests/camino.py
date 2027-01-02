@@ -30,7 +30,7 @@ with sync_playwright() as pw:
     shot=lambda p,n,**k:p.screenshot(path=f'{OUT}/{n}.png',**k)
     # 1. principiante en celular: la primera unidad, parada por parada
     p=new(375,740,device_scale_factor=2);nov(p,'camino');shot(p,'camino-nuevo-375');ck(p.locator('.nodo.actual').count()==1 and p.locator('.nodo.abierta').count()==1,'empieza con la primera parada y el reto abiertos')
-    go(p,'l-a1-1.1');ck('#inicio' in p.url,'una parada cerrada no se abre por enlace')
+    go(p,'l-a1-1-1');ck('#inicio' in p.url,'una parada cerrada no se abre por enlace')
     p.click('#sigue');p.wait_for_selector('.jue');seen=set()
     for _ in range(40):
         t=p.evaluate("import('./js/leccion.js').then(m=>m.now()?.step.t+(m.now()?.step.say?'-voz':''))")
@@ -46,10 +46,10 @@ with sync_playwright() as pw:
     # salir a mitad
     p.click('#aqui');p.wait_for_selector('.jue');p.evaluate('__tap()');p.click('#jx');ck('Salir' in p.inner_text('#jf'),'pide confirmar antes de salir');shot(p,'salir-375');p.click('#jq');ck('Continuar' in p.inner_text('#jf') or 'Comprobar' in p.inner_text('#jf'),'sigue donde estaba');p.evaluate('__tap()');p.click('#jx');p.click('#jy');p.wait_for_selector('.nodo');ck(not p.evaluate("document.body.classList.contains('foco')"),'vuelve al camino')
     # reto: fallar y luego superar
-    go(p,'l-a1-1.5');p.evaluate('__all(80,false)');ck('Casi' in p.inner_text('h1') and p.evaluate("Object.keys(JSON.parse(localStorage['rutac1.errs'])).length")==8,'reto fallado: 8 errores para repasar')
-    p.click('#otra');p.wait_for_selector('.jue');p.evaluate('__all()');ck('Unidad superada' in p.inner_text('h1') and 'Presente simple' in p.inner_text('.fin'),'reto superado abre la unidad 2');p.click('.fin .pri');ck('l-a1-2.0' in p.url,'sigue en la unidad 2')
+    go(p,'l-a1-1-5');p.evaluate('__all(80,false)');ck('Casi' in p.inner_text('h1') and p.evaluate("Object.keys(JSON.parse(localStorage['rutac1.errs'])).length")==8,'reto fallado: 8 errores para repasar')
+    p.click('#otra');p.wait_for_selector('.jue');p.evaluate('__all()');ck('Unidad superada' in p.inner_text('h1') and 'Presente simple' in p.inner_text('.fin'),'reto superado abre la unidad 2');p.click('.fin .pri');ck('l-a1-2-0' in p.url,'sigue en la unidad 2')
     # saltar
-    go(p,'inicio');ck(p.locator('a[href="#salto-a1-4"]').count()==1,'unidad cerrada ofrece saltar');go(p,'salto-a1-4');p.evaluate('__all()');ck('Se abrió' in p.inner_text('h1'),'el salto abre la unidad 4');p.click('.fin .pri');ck('l-a1-4.0' in p.url,'empieza la unidad 4')
+    go(p,'inicio');ck(p.locator('a[href="#salto-a1-4"]').count()==1,'unidad cerrada ofrece saltar');go(p,'salto-a1-4');p.evaluate('__all()');ck('Se abrió' in p.inner_text('h1'),'el salto abre la unidad 4');p.click('.fin .pri');ck('l-a1-4-0' in p.url,'empieza la unidad 4')
     # palabras
     p.evaluate("()=>{const c=JSON.parse(localStorage['rutac1.cards']);Object.values(c).forEach((x,i)=>{x.d=1;x.i=[0,3,9,30][i%4];x.r=2});localStorage['rutac1.cards']=JSON.stringify(c)}");p.goto(U+'#palabras');p.reload();p.wait_for_selector('.jardin');p.evaluate(SOLVE);nov(p,'palabras');shot(p,'palabras-375')
     go(p,'repaso');e=p.evaluate('__all()');ck('Repaso terminado' in p.inner_text('h1') and 'type' in e and 'mc' in e,f'repaso mixto {e}');ck(p.evaluate("Object.values(JSON.parse(localStorage['rutac1.cards'])).every(c=>c.d>Date.now())"),'las palabras repasadas se reprograman')
@@ -60,7 +60,7 @@ with sync_playwright() as pw:
     for r in('mas','progreso','ruta','u-a1-1-4'):go(p,r);nov(p,r);shot(p,r+'-375')
     ck(not p.errs,f'celular sin errores {p.errs[:3]}')
     # 2. teclado en computadora
-    p=new(1280,860);shot(p,'camino-1280');go(p,'l-a1-1.0');p.keyboard.press('Enter');p.keyboard.press('Enter');p.keyboard.press('2');p.keyboard.press('Enter');ck(p.evaluate("document.querySelector('#jf').className")in('ok','bad'),'se juega con el teclado');shot(p,'teclado-1280')
+    p=new(1280,860);shot(p,'camino-1280');go(p,'l-a1-1-0');p.keyboard.press('Enter');p.keyboard.press('Enter');p.keyboard.press('2');p.keyboard.press('Enter');ck(p.evaluate("document.querySelector('#jf').className")in('ok','bad'),'se juega con el teclado');shot(p,'teclado-1280')
     # 3. las 240 lecciones se pueden resolver
     r=p.evaluate("""async()=>{const {D}=await import('./js/core.js'),{LES,unitSteps,lesson}=await import('./js/leccion.js');const bad=[],len=[];let n=0;for(const u of D.units)for(let k=0;k<6;k++)for(const seed of['a','b']){const st=unitSteps(u,k,seed);len.push(st.length);if(st.length<6)bad.push(u.id+'.'+k+' corta '+st.length);let end=null;lesson({title:'t',steps:st,onDone:r=>end=r});const o=__all();n+=o.length;const e=o.filter(x=>x.startsWith('ERROR'));if(e.length||!end||end.right!==end.total)bad.push(u.id+'.'+k+' '+e.join())}return{n,bad,min:Math.min(...len),max:Math.max(...len)}}""")
     ck(not r['bad'],f"240 lecciones: {r['n']} ejercicios, de {r['min']} a {r['max']} por lección {r['bad'][:6]}");ck(not p.errs,f'computadora sin errores {p.errs[:3]}')
