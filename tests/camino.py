@@ -57,6 +57,7 @@ with sync_playwright() as pw:
     go(p,'veloz');p.click('#st');nov(p,'contrarreloj');shot(p,'veloz-375')
     for _ in range(3):p.evaluate("async()=>{const D=(await import('./js/core.js')).D;const w=document.querySelector('.vel').textContent,es=D.words.find(x=>x.w===w).es;[...document.querySelectorAll('#z .opt')].find(x=>x.textContent!==es).click()}");p.wait_for_timeout(1250)
     ck('Acertaste 0' in p.inner_text('.fin'),'contrarreloj termina con tres fallos')
+    go(p,'mas');ck(p.evaluate('document.documentElement.dataset.gama')=='agua' and p.locator('.gamas input').count()==7,'empieza en verde agua, con siete gamas');p.click('label:has(#g-cielo)');p.reload();p.wait_for_selector('.gamas');ck(p.evaluate('document.documentElement.dataset.gama')=='cielo' and p.is_checked('#g-cielo'),'la gama elegida se conserva');p.click('label:has(#g-agua)');p.evaluate(SOLVE)
     for r in('mas','progreso','ruta','u-a1-1-4'):go(p,r);nov(p,r);shot(p,r+'-375')
     ck(not p.errs,f'celular sin errores {p.errs[:3]}')
     # 2. teclado en computadora

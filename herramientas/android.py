@@ -18,6 +18,6 @@ open(p,'w').write(s)
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','recursos','android')
 for f in glob.glob(f'{R}/mipmap-*/*.png'):shutil.copy(f,f.replace(R,f'{M}/res'))
 for f in glob.glob(f'{M}/res/drawable*/splash.png'):shutil.copy(f'{R}/splash.png',f)
-p=f'{M}/res/values/ic_launcher_background.xml';open(p,'w').write('<?xml version="1.0" encoding="utf-8"?>\n<resources><color name="ic_launcher_background">#FFD91A</color></resources>\n')
+p=f'{M}/res/values/ic_launcher_background.xml';open(p,'w').write('<?xml version="1.0" encoding="utf-8"?>\n<resources><color name="ic_launcher_background">#A6E7D8</color></resources>\n')
 for f in glob.glob(f'{M}/res/drawable*/ic_launcher_*.xml'):os.remove(f)
 for f in glob.glob(f'{M}/res/mipmap-anydpi-v26/*.xml'):assert '@mipmap/ic_launcher_foreground' in open(f).read() and '@color/ic_launcher_background' in open(f).read(),f
