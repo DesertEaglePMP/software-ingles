@@ -5,7 +5,7 @@ const ROOT=path.join(__dirname,'..','site');
 protocol.registerSchemesAsPrivileged([{scheme:'rutac1',privileges:{standard:true,secure:true,supportFetchAPI:true,stream:true}}]);
 const web=u=>{if(/^https:\/\//.test(u))shell.openExternal(u)};
 function open(){
-  const w=new BrowserWindow({width:1280,height:860,minWidth:360,minHeight:500,backgroundColor:'#ffd91a',autoHideMenuBar:true,webPreferences:{contextIsolation:true,nodeIntegration:false,sandbox:true}});
+  const w=new BrowserWindow({width:1280,height:860,minWidth:360,minHeight:500,backgroundColor:'#a6e7d8',autoHideMenuBar:true,webPreferences:{contextIsolation:true,nodeIntegration:false,sandbox:true}});
   w.webContents.setWindowOpenHandler(({url})=>{web(url);return{action:'deny'}});
   w.webContents.on('will-navigate',(e,url)=>{if(!url.startsWith('rutac1://app/')){e.preventDefault();web(url)}});
   w.loadURL('rutac1://app/index.html');

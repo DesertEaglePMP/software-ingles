@@ -1,4 +1,4 @@
-Nuevo: **el camino**. El curso ahora se recorre en 240 lecciones cortas, seis por unidad, con puntos, misiones del día y racha. Las palabras se aprenden jugando y vuelven justo antes de que las olvides. Conserva el progreso que ya tenías.
+Nuevo: **siete gamas de colores claros**, en azules, verdes y verde agua. Elige la tuya en Más, donde también puedes activar el fondo oscuro. Tu progreso se conserva.
 
 Si ya tenías la app de Android y no deja actualizar, guarda tu copia en Enlaces, desinstala la versión anterior e instala esta.
 
