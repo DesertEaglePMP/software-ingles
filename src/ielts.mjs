@@ -52,7 +52,7 @@ g('Needed for the card: a ___','photograph|photo',"we'll need a photograph")]}]}
 ['W',"And lastly the Woodland Hut. That's where we welcome school groups. If you enjoy working with children, please speak to me afterwards."]],
 groups:[{instr:'Questions 11 to 15. Choose the correct answer.',qs:[
 m('Before it became a nature reserve, the site was used for',['digging gravel','growing food','building boats'],'this was a gravel pit'),
-m('According to the survey, most visitors come in order to',['walk in a peaceful place','watch birds','take photographs'],'the main reason people gave was simply to have a quiet walk'),
+m('According to the survey, most visitors come in order to',['walk in a peaceful place','watch birds','take photographs of rare birds'],'the main reason people gave was simply to have a quiet walk'),
 m('Volunteers are asked to work',['one morning a week','one full day a week','whenever they are free'],'one morning a week'),
 m('What must volunteers pay for themselves?',['footwear','gloves','bus travel'],'you buy your own boots'),
 m('What is the most important safety rule?',['Never approach the water alone','Always wear a jacket','Report all visitors to the warden'],"don't go near the water alone")]},
@@ -87,9 +87,9 @@ s('Woodland Hut',3,"That's where we welcome school groups")]}]},
 ['W',"I'll correct it while I'm working on the articles."],
 ['M',"Excellent. Send me the new version by the twentieth."]],
 groups:[{instr:'Questions 21 to 25. Choose the correct answer.',qs:[
-m('Why did the students interview fewer people than planned?',['They advertised at the wrong time','Students were too busy','The posters were unclear'],'we put the posters up during the holidays'),
+m('Why did the students interview fewer people than planned?',['They advertised at the wrong time','Students were too busy','The posters did not explain the project'],'we put the posters up during the holidays'),
 m('What did Priya find surprising?',['People prepare more food than they need','People throw away food that has gone bad','People cook only for one person'],'most said they simply cook too much'),
-m('Why does Dr Moss tell Josh to be careful?',['Guilt may make answers unreliable','He apologised too often','The group is too small'],'When people feel guilty, they may tell you less than the truth'),
+m('Why does Dr Moss tell Josh to be careful?',['Guilt may make answers unreliable','He apologised too often','The group is too small to be useful'],'When people feel guilty, they may tell you less than the truth'),
 m('Why does the tutor prefer photographs to a food diary?',['They are quicker for participants','They are cheaper','They are more attractive in a report'],'Photographs take two seconds'),
 m('What is the weakness of the literature review?',['The studies are not connected','It contains too few studies','The method is not described'],'you never say how they relate to each other')]},
 {instr:'Questions 26 to 30. Who will do each task?',opts:['Priya','Josh','both students'],qs:[
@@ -193,7 +193,7 @@ m('What does the writer say about the newspaper stories of 2005?',['They support
 m('The later study of trainee taxi drivers was important because it suggested that',['training changes the brain','people with large brains become drivers','most trainees fail','taxi drivers have better general memory'],'Practice, it seemed, had shaped the brain'),
 m('What is the writer\'s opinion of the three-year study?',['It is too small to be conclusive','It proves that navigation systems are harmful','It was badly reported by scientists','It should not have been published'],'it should be treated as a reason for further research and not as a verdict'),
 m('In the fourth paragraph, the writer\'s main point is that',['different designs may have different effects','maps are always better than landmarks','landmarks are useful when roads are closed','technology has no effect on navigation'],'Much depends on design, and on how we choose to use it'),
-m('Why does the writer mention Plato?',['To show that worries about losing abilities are not new','To prove that memory has improved','To recommend learning poems','To criticise the use of books'],'Plato reported the complaint that writing would weaken memory')]},
+m('Why does the writer mention Plato?',['To show that worries about losing abilities are not new','To prove that memory has improved','To recommend that people learn long poems by heart','To criticise the use of books'],'Plato reported the complaint that writing would weaken memory')]},
 {instr:"Questions 32 to 36. Do the statements agree with the writer's views?",opts:['YES','NO','NOT GIVEN'],fixed:1,qs:[
 s('It is predictable that people remember less of a route when they follow spoken instructions.',0,'That is hardly surprising, since they were never asked to pay attention to it'),
 s('Writing and satellite navigation have had the same kind of effect on the mind.',1,'I doubt, however, that the comparison is quite fair'),
