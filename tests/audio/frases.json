@@ -1,0 +1,14 @@
+{
+ "bien": {
+  "texto": "She finished the third job early.",
+  "claro": []
+ },
+ "mal": {
+  "texto": "She finished the third job early.",
+  "oido": "cheap finish it the turd job early",
+  "claro": [
+   "finished",
+   "third"
+  ]
+ }
+}

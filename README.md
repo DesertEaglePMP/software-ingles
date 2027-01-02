@@ -21,6 +21,7 @@ Los instaladores no llevan firma comercial, por eso los sistemas muestran esos a
 ## Qué incluye
 
 - 40 unidades paso a paso con explicación, audio, vocabulario, cuestionario y tarea. Prueba de nivel al inicio.
+- Asistente para conversar por voz en inglés, con corrección de gramática, y corrector de pronunciación que revisa cada palabra sonido por sonido.
 - 533 palabras con pronunciación AFI, definición y ejemplo, con repaso espaciado.
 - Cuatro audiolibros con texto sincronizado, leídos por la voz del dispositivo.
 - Simulacro de TOEFL: Reading y Listening adaptativos en dos etapas, Writing y Speaking.
@@ -33,7 +34,9 @@ Los instaladores no llevan firma comercial, por eso los sistemas muestran esos a
 - Las preguntas son originales. No son exámenes oficiales, y este proyecto no está afiliado a ETS, IELTS ni Cambridge.
 - Las bandas de Reading y Listening son estimaciones. ETS no publica una tabla de aciertos a banda para el formato nuevo.
 - La corrección de Writing y Speaking usa Claude con una clave de API propia, que se guarda solo en tu dispositivo. Orienta, no reemplaza a un evaluador.
-- El Speaking se evalúa por la transcripción: no mide la pronunciación. En la app de computadora no hay dictado, así que se escribe la respuesta o se usa Chrome.
+- El Speaking de los simulacros se evalúa por la transcripción: no mide la pronunciación. En la app de computadora no hay dictado, así que se escribe la respuesta o se usa Chrome.
+- La conversación libre usa Claude con la misma clave. Sin clave hay conversaciones guiadas, y la pronunciación se corrige igual.
+- El corrector de pronunciación solo se midió con voces sintéticas. No distingue bien «b» de «v», «s» de «z» ni «d» de la «th» de this, y no evalúa la entonación. El análisis se hace en el dispositivo; el dictado, en cambio, usa el servicio de voz del navegador o del celular.
 - El progreso se guarda en cada dispositivo. Para pasarlo a otro, usa la copia de seguridad en Enlaces.
 
 ## Desarrollo
@@ -44,6 +47,7 @@ npm run contenido    # genera site/data desde src/
 npm run web          # http://localhost:8080
 npm run escritorio   # app de computadora
 pip install playwright && CHROME=$(which google-chrome) python tests/e2e.py site /tmp
+CHROME=$(which google-chrome) python tests/voz.py site /tmp   # asistente y pronunciación, con micrófono simulado
 ```
 
 La página se publica al subir cambios a `main`. Si `package.json` trae un número de versión nuevo, también se compilan las apps, se prueban y se crea la versión.

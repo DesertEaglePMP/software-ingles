@@ -55,17 +55,14 @@ export function listen(on,end){
   const n=native()?.SpeechRecognition;
   if(n){(async()=>{try{const p=await n.requestPermissions();if(p.speechRecognition!=='granted')return fin('not_granted');await n.removeAllListeners();await n.addListener('partialResults',r=>{if(r.matches?.[0])on(r.matches[0])});stopFn=async()=>{try{await n.stop()}catch{}await wait(350);n.removeAllListeners();end?.()};await n.start({language:'en-US',partialResults:true,popup:false})}catch(e){fin(String(e?.message||'error'))}})();return}
   if(!SR){fin('unavailable');return}
-  const r=new SR();r.lang=voice.accent.startsWith('en')?voice.accent:'en-US';r.continuous=true;r.interimResults=true;let live=true;
-  r.onresult=e=>{let f='',p='';for(let i=0;i<e.results.length;i++)(e.results[i].isFinal?f+=e.results[i][0].transcript+' ':p+=e.results[i][0].transcript);on((done+' '+f+p).replace(/\s+/g,' ').trim());r._f=f};
+  // Chrome en Android repite el texto acumulado en cada resultado del modo continuo: ahí se escucha frase por frase.
+  const AN=/Android/.test(navigator.userAgent);const r=new SR();r.lang=voice.accent.startsWith('en')?voice.accent:'en-US';r.continuous=!AN;r.interimResults=true;let live=true;
+  r.onresult=e=>{let f='',p='';for(let i=AN?e.results.length-1:0;i<e.results.length;i++)(e.results[i].isFinal?f+=e.results[i][0].transcript+' ':p+=e.results[i][0].transcript);on((done+' '+f+p).replace(/\s+/g,' ').trim());r._f=f};
   r.onerror=e=>{if(e.error==='not-allowed'||e.error==='audio-capture'||e.error==='network'){live=false;fin(e.error)}};
   r.onend=()=>{if(live){done=(done+' '+(r._f||'')).trim();r._f='';try{r.start()}catch{fin()}}};
   stopFn=async()=>{live=false;try{r.stop()}catch{}await wait(350);end?.()};
   try{r.start()}catch{fin('error')}
 }
-/* grabarse y escucharse (web y app; no en el artefacto) */
-export const canRecord=()=>!inClaude&&!!navigator.mediaDevices?.getUserMedia&&'MediaRecorder'in window;
-export async function record(){const s=await navigator.mediaDevices.getUserMedia({audio:true});const m=new MediaRecorder(s),b=[];m.ondataavailable=e=>b.push(e.data);m.start();return()=>new Promise(r=>{m.onstop=()=>{s.getTracks().forEach(t=>t.stop());r(URL.createObjectURL(new Blob(b,{type:m.mimeType})))};m.stop()})}
-
 /* ---------- IA ---------- */
 export const canAI=()=>!!caps.sample||!!local.get('key');
 export async function ask(input,{json,onText,signal}={}){

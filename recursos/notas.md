@@ -1,4 +1,6 @@
-Primera versión. Curso de A1 a C1 con simulacros de TOEFL iBT 2026 e IELTS Academic.
+Nuevo: **Hablar**, un asistente para conversar en inglés que corrige tu gramática y tu pronunciación, sonido por sonido.
+
+Si ya tenías la app de Android y no deja actualizar, guarda tu copia en Enlaces, desinstala la versión anterior e instala esta.
 
 - **Android:** `RutaC1-Android.apk`
 - **Windows:** `RutaC1-Windows.exe`
