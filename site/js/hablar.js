@@ -3,6 +3,7 @@ import {P,voice,stopSpeak,canListen,canAI,ask,aiErr,local,listen,stopListen} fro
 import {$,$$,esc,toast,ic,sayBtn,S,put,prof,play,alive,D,shuf} from './core.js';
 import {warm,check,canCheck,canBoth,micErr,startRec,cancelRec} from './voz.js';
 import {tokens} from '../voz/analisis.js';
+import {earn} from './juego.js';
 import {SON,DE,OYO,SINMEDIR,GUION} from './sonidos.js';
 const IPA={AA:'ɑ',AE:'æ',AH:'ʌ',AO:'ɔ',AW:'aʊ',AY:'aɪ',EH:'ɛ',ER:'ɝ',EY:'eɪ',IH:'ɪ',IY:'i',OW:'oʊ',OY:'ɔɪ',UH:'ʊ',UW:'u',CH:'tʃ',DH:'ð',G:'ɡ',HH:'h',JH:'dʒ',NG:'ŋ',SH:'ʃ',TH:'θ',Y:'j',ZH:'ʒ'};
 const ipa=p=>'/'+p.map(x=>IPA[x]||x.toLowerCase()).join('')+'/';
@@ -22,9 +23,10 @@ export const weakest=()=>Object.entries(S.son).filter(([k,v])=>SON[k]&&v.ok+v.ba
 // Analiza y pinta. Devuelve el resultado o null.
 export async function grade(el,pcm,url,text){el.innerHTML='<p class="mut">Analizando tu pronunciación…</p>';
   try{const r=await check(pcm,text);if(!el.isConnected)return null;if(r.status!=='ok'){el.innerHTML=`<div class="fb bad">${r.status==='quiet'?'No se oyó nada. Revisa que el micrófono correcto esté activo.':OTHER}</div>${url?`<audio controls src="${url}" aria-label="Tu grabación"></audio>`:''}`;return null}
-    keep(r);el.innerHTML=resultHTML(text,r,url);return r}
+    keep(r);earn({x:2,h:1});el.innerHTML=resultHTML(text,r,url);return r}
   catch(e){console.warn('corrector',e);if(el.isConnected)el.innerHTML='<div class="fb bad">No se pudo cargar el corrector. Revisa tu conexión y graba otra vez.</div>';return null}}
 
+export const sayable=s=>!/\d/.test(s)&&tokens(s).length<13;
 /* ---------- botón de grabar reutilizable ---------- */
 export function recButton(b,{text,out,label='Grabar',onResult}){let rec=null,busy=false;const t=()=>typeof text==='function'?text():text;
   const idle=l=>{b.classList.remove('rec');b.style.removeProperty('--lv');b.disabled=false;b.innerHTML=ic('mic')+`<span>${l}</span>`};idle(label);
@@ -86,7 +88,7 @@ export function speakPage(page,onLeave){
     const open=talk.turns.find(x=>!x.said)?.reply;hist.push({role:'user',content:text+inst});hist[0]={role:'user',content:sys+(open?` You opened with: "${open}".`:'')+'\n\nStudent: '+hist[0].content};
     ctl=new AbortController();try{let j;try{j=await ask(hist,{json:true,signal:ctl.signal})}catch(e){if(e?.code!=='bad_json')throw e;j=await ask(hist,{json:true,signal:ctl.signal})}
       if(gone)return;const reply=clean(j.reply,900);if(!reply)throw{code:'bad_json'};const same=(a,b)=>tokens(a).join(' ')===tokens(b).join(' ');
-      t.heard=clean(j.heard,900)||text;t.fix=clean(j.fix,900);if(same(t.fix,t.heard))t.fix='';t.why=t.fix?clean(j.why,500):'';t.practice=clean(j.practice,200);if(/\d/.test(t.practice)||tokens(t.practice).length<2)t.practice='';t.reply=reply;talk.note='';talk.turns.push(t);
+      t.heard=clean(j.heard,900)||text;t.fix=clean(j.fix,900);if(same(t.fix,t.heard))t.fix='';t.why=t.fix?clean(j.why,500):'';t.practice=clean(j.practice,200);if(/\d/.test(t.practice)||tokens(t.practice).length<2)t.practice='';t.reply=reply;earn({x:2,h:a?1:0});talk.note='';talk.turns.push(t);
       wb.remove();fill(t);bubble(reply);down();speakIt(reply);
       if(a){const ref=/\d/.test(t.heard)?'':t.heard;if(ref&&tokens(ref).length<=60)check(a.pcm,ref).then(r=>{if(r.status!=='ok')return;keep(r);learn(t,r);t.html=resultHTML(ref,r,a.url);if(!t.fix&&!t.practice)t.practice=ref;fill(t)}).catch(()=>{})}
     }catch(e){if(gone||e?.name==='AbortError')return;wb.remove();t.el.remove();$('#tx').value=text;set('libre');say(aiErr(e))}}
