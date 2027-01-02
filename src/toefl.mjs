@@ -1,10 +1,4 @@
-// m(question, [correct, wrong, wrong, wrong], evidence, explanation)
-const m=(q,o,e,x)=>({t:'mc',q,o,e,x});
-const ctw=(title,p)=>({k:'ctw',title,p});
-const rd=(k,title,text,qs)=>({k,title,text,qs});
-const L=(k,title,lines,qs)=>({k,title,lines,qs});
-// lcr(what is heard, options with the correct one first, why)
-const r=(s,o,x)=>({k:'lcr',s,o,x});
+import {m,ctw,rd,L,r} from './tipos.mjs';
 export default {
 id:'toefl-1',name:'TOEFL iBT, forma 1',
 reading:{

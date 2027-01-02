@@ -1,6 +1,4 @@
-const m=(q,o,e,x)=>({t:'mc',q,o,e,x});
-const g=(q,a,e)=>({t:'gap',q,a,e});
-const s=(q,a,e,x)=>({t:'sel',q,a,e,x}); // pick from the group's shared options
+import {m,g,s} from './tipos.mjs';
 export default {
 id:'ielts-1',name:'IELTS Academic, forma 1',
 listening:[
