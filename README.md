@@ -20,9 +20,11 @@ Los instaladores no llevan firma comercial, por eso los sistemas muestran esos a
 
 ## Qué incluye
 
-- 40 unidades paso a paso con explicación, audio, vocabulario, cuestionario y tarea. Prueba de nivel al inicio.
+- Un camino de 40 unidades con seis paradas cada una: 240 lecciones cortas de palabras, reglas, frases, escucha y habla, más un reto para superar la unidad. Prueba de nivel al inicio y pruebas para saltar lo que ya sabes.
+- Puntos, tres misiones diarias y racha. Lo que fallas vuelve al final de la lección; no hay vidas ni esperas.
+- Una guía por unidad con la teoría completa, el cuestionario y una tarea.
 - Asistente para conversar por voz en inglés, con corrección de gramática, y corrector de pronunciación que revisa cada palabra sonido por sonido.
-- 533 palabras con pronunciación AFI, definición y ejemplo, con repaso espaciado.
+- 533 palabras con pronunciación AFI, definición y ejemplo, con repaso espaciado y contrarreloj.
 - Cuatro audiolibros con texto sincronizado, leídos por la voz del dispositivo.
 - Simulacro de TOEFL: Reading y Listening adaptativos en dos etapas, Writing y Speaking.
 - Simulacro de IELTS Academic: 40 preguntas de Listening, 40 de Reading, dos tareas de Writing y tres partes de Speaking.
@@ -47,6 +49,7 @@ npm run contenido    # genera site/data desde src/
 npm run web          # http://localhost:8080
 npm run escritorio   # app de computadora
 pip install playwright && CHROME=$(which google-chrome) python tests/e2e.py site /tmp
+CHROME=$(which google-chrome) python tests/camino.py site /tmp   # resuelve las 240 lecciones
 CHROME=$(which google-chrome) python tests/voz.py site /tmp   # asistente y pronunciación, con micrófono simulado
 ```
 

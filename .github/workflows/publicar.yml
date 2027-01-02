@@ -14,6 +14,8 @@ jobs:
       - run: python3 -m venv /tmp/v && /tmp/v/bin/pip install -q playwright==1.* && mkdir -p /tmp/capturas
       - name: Curso, exámenes y descargas
         run: CHROME=$(which google-chrome) /tmp/v/bin/python tests/e2e.py site /tmp/capturas
+      - name: Camino y lecciones
+        run: CHROME=$(which google-chrome) /tmp/v/bin/python tests/camino.py site /tmp/capturas
       - name: Asistente de voz y pronunciación
         run: CHROME=$(which google-chrome) /tmp/v/bin/python tests/voz.py site /tmp/capturas
       - uses: actions/upload-artifact@v6

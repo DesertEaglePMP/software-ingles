@@ -20,7 +20,7 @@ else{
     session.defaultSession.setPermissionRequestHandler((wc,p,cb)=>cb(ok(wc,p)));
     session.defaultSession.setPermissionCheckHandler((wc,p)=>!!ok(wc,p));
     const w=open();
-    if(process.env.RUTA_PRUEBA)w.webContents.once('did-finish-load',()=>setTimeout(async()=>{const t=await w.webContents.executeJavaScript("document.querySelectorAll('.map .cells a').length");console.log('UNIDADES',t);app.exit(t===40?0:1)},2500));
+    if(process.env.RUTA_PRUEBA)w.webContents.once('did-finish-load',()=>setTimeout(async()=>{const t=await w.webContents.executeJavaScript("document.querySelectorAll('#cam .nodo').length");console.log('PARADAS',t);app.exit(t===36?0:1)},2500));
   });
   app.on('activate',()=>{if(!BrowserWindow.getAllWindows().length)open()});
   app.on('window-all-closed',()=>{if(process.platform!=='darwin')app.quit()});

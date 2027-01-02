@@ -9,8 +9,8 @@ const exp={"n't":' not',"'re":' are',"'ll":' will',"'m":' am',"'ve":' have'};
 export const same=(a,b)=>{const f=s=>norm(s).replace(/can't/g,'cannot').replace(/won't/g,'will not').replace(/n't|'re|'ll|'m|'ve/g,m=>exp[m]).replace(/can not/g,'cannot').replace(/-/g,' ').replace(/\s+/g,' ').trim();return f(a)===f(b)};
 export const shuf=(a,seed)=>{a=[...a];let h=2166136261;for(const c of String(seed??Math.random()))h=Math.imul(h^c.charCodeAt(0),16777619);for(let i=a.length-1;i>0;i--){h=Math.imul(h^(h>>>15),2246822507)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 let tt;export const toast=m=>{$('#toast').textContent=m;clearTimeout(tt);tt=setTimeout(()=>$('#toast').textContent='',4200)};
-const IC={down:'M7.5 2h3v6H14l-5 5-5-5h3.5zM3 14h12v2H3z',play:'M4 2l12 7-12 7z',stop:'M3 3h12v12H3z',mic:'M9 1a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V4a3 3 0 0 1 3-3zM3 9h1.6a4.4 4.4 0 0 0 8.8 0H15a6 6 0 0 1-5.2 5.9V17H8.2v-2.1A6 6 0 0 1 3 9z',pause:'M3 2h4v14H3zM11 2h4v14h-4z'};
-export const ic=n=>`<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path d="${IC[n]}"/></svg>`;
+const IC={check:'M2 9l2.200-2.200L7 9.600 13.800 3 16 5.200 7 14z',x:'M3 5l2-2 4 4 4-4 2 2-4 4 4 4-2 2-4-4-4 4-2-2 4-4z',lock:'M4 8V6a5 5 0 0 1 10 0v2h1v8H3V8zM6.200 8h5.600V6a2.800 2.800 0 0 0-5.600 0z',flag:'M3 1h2v1h10l-3 4 3 4H5v7H3z',words:'M2 5h9v11H2zM7 1h9v11h-3.500V3.500H7z',say:'M2 2h14v10H8l-4 4v-4H2z',ear:'M2 10a7 7 0 0 1 14 0v6h-4v-6h2a5 5 0 0 0-10 0h2v6H2z',book:'M1 3h7v12H1zM10 3h7v12h-7z',road:'M6 1h6l4 16H2zM8 3v3h2V3zM8 8v3h2V8zM8 13v3h2v-3z',dots:'M1 7h4v4H1zM7 7h4v4H7zM13 7h4v4h-4z',flame:'M9 1c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 2 1.500 2C8 7 7 4 9 1z',star:'M9 1l2.400 5 5.600.700-4.100 3.800 1.100 5.500L9 13.300 4 16l1.100-5.500L1 6.700 6.600 6z',cup:'M4 1h10v2h3v3a4 4 0 0 1-3.500 4A5 5 0 0 1 10 12.500V15h3v2H5v-2h3v-2.500A5 5 0 0 1 4.500 10 4 4 0 0 1 1 6V3h3z',down:'M7.5 2h3v6H14l-5 5-5-5h3.5zM3 14h12v2H3z',play:'M4 2l12 7-12 7z',stop:'M3 3h12v12H3z',mic:'M9 1a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V4a3 3 0 0 1 3-3zM3 9h1.6a4.4 4.4 0 0 0 8.8 0H15a6 6 0 0 1-5.2 5.9V17H8.2v-2.1A6 6 0 0 1 3 9z',pause:'M3 2h4v14H3zM11 2h4v14h-4z'};
+export const ic=n=>`<svg class="i" viewBox="0 0 18 18" aria-hidden="true"><path fill-rule="evenodd" d="${IC[n]}"/></svg>`;
 export const sayBtn=(t,l='Escuchar')=>`<button class="ic" data-say="${esc(t)}" aria-label="${l}">${ic('play')}</button>`;
 export const enS=t=>`<button class="say en" data-say="${esc(t)}" title="Escuchar">${esc(t)}</button>`;
 
@@ -22,11 +22,11 @@ const bc={};export const loadBook=id=>bc[id]??=load('book-'+id).catch(e=>{delete
 export const wordOf=id=>D.word[id]||S.my[id];
 
 /* ---------- estado: cada registro lleva t; al unir gana el más reciente ---------- */
-const SEC=['prof','units','cards','errs','att','days','my','pos','work','son'];
+const SEC=['prof','units','cards','errs','att','days','my','pos','work','son','les','xp'];
 export const S=Object.fromEntries(SEC.map(k=>[k,{}]));
 S.sync='local';
 const dirty=new Set;let col=null,saving=false,timer;
-const mergeInto=(k,src)=>{for(const[i,v]of Object.entries(src||{})){const c=S[k][i];if(k==='days'){if(!c||v.m>c.m)S[k][i]={...v}}else if(!c||(v.t||0)>(c.t||0))S[k][i]=structuredClone(v)}};
+const mergeInto=(k,src)=>{for(const[i,v]of Object.entries(src||{})){const c=S[k][i];if(k==='xp'){const o=S.xp[i]={...c,t:Math.max(c?.t||0,v.t||0)};for(const f of['x','l','r','h'])o[f]=Math.max(c?.[f]||0,+v[f]||0)}else if(k==='days'){if(!c||v.m>c.m)S[k][i]={...v}}else if(!c||(v.t||0)>(c.t||0))S[k][i]=structuredClone(v)}};
 export const put=(k,i,v)=>{S[k][i]={...v,t:Date.now()};dirty.add(k);prune(k);local.set(k,S[k]);clearTimeout(timer);timer=setTimeout(flush,2500)};
 function prune(k){const lim={errs:250,att:80,work:60}[k];if(!lim)return;const e=Object.entries(S[k]);if(e.length>lim)for(const[i]of e.sort((a,b)=>a[1].t-b[1].t).slice(0,e.length-lim))delete S[k][i]}
 export const prof=(k,v)=>v===undefined?S.prof[k]?.v:put('prof',k,{v});
@@ -42,7 +42,7 @@ export const importState=o=>{if(!o||typeof o!=='object'||!SEC.some(k=>o[k]&&type
 /* ---------- tiempo de estudio: cuenta solo minutos con actividad ---------- */
 let last=Date.now();for(const e of['pointerdown','keydown','scroll'])addEventListener(e,()=>last=Date.now(),{passive:true,capture:true});export const alive=()=>last=Date.now();
 setInterval(()=>{if(document.hidden||Date.now()-last>9e4)return;const d=day();put('days',d,{m:(S.days[d]?.m||0)+.5})},30000);
-export const streak=()=>{let n=0,d=new Date();if(!(S.days[day(d)]?.m>=1))d=new Date(+d-DAY);while(S.days[day(d)]?.m>=1){n++;d=new Date(+d-DAY)}return n};
+export const streak=()=>{const on=d=>S.days[day(d)]?.m>=1||S.xp[day(d)]?.l>0;let n=0,d=new Date();if(!on(d))d=new Date(+d-DAY);while(on(d)){n++;d=new Date(+d-DAY)}return n};
 
 /* ---------- repaso espaciado (variante de SM-2) ---------- */
 export const due=()=>{const n=Date.now();return Object.entries(S.cards).filter(([i,c])=>!c.off&&c.d<=n&&wordOf(i)).sort((a,b)=>a[1].d-b[1].d).map(e=>e[0])};

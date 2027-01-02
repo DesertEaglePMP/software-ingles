@@ -1,4 +1,4 @@
-Nuevo: **Hablar**, un asistente para conversar en inglés que corrige tu gramática y tu pronunciación, sonido por sonido.
+Nuevo: **el camino**. El curso ahora se recorre en 240 lecciones cortas, seis por unidad, con puntos, misiones del día y racha. Las palabras se aprenden jugando y vuelven justo antes de que las olvides. Conserva el progreso que ya tenías.
 
 Si ya tenías la app de Android y no deja actualizar, guarda tu copia en Enlaces, desinstala la versión anterior e instala esta.
 

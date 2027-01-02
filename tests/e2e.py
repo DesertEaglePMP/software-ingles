@@ -42,7 +42,7 @@ with sync_playwright() as pw:
     if PART in('','instalar'):
         X='Mozilla/5.0 (%s) AppleWebKit/537.36 (KHTML, like Gecko) %s Safari/537.36'
         for n,ua,w,h,tx,href in(('celular',X%('Linux; Android 15; K','Chrome/140.0.0.0 Mobile'),375,740,'tu celular','Android.apk'),('tableta',X%('Linux; Android 15; K','Chrome/140.0.0.0'),800,1100,'tu tableta','Android.apk'),('iphone','Mozilla/5.0 (iPhone; CPU iPhone OS 19_0 like Mac OS X) AppleWebKit/605.1.15 Version/19.0 Mobile/15E148 Safari/604.1',375,740,'tu iPhone',None),('ipad','Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/19.0 Safari/605.1.15',820,1180,'tu iPad',None),('windows',X%('Windows NT 10.0; Win64; x64','Chrome/140.0.0.0'),1280,860,'tu computadora','Windows.exe')):
-            p=new(w,h,user_agent=ua,has_touch=n!='windows');n=='ipad' and p.add_init_script("Object.defineProperty(Navigator.prototype,'maxTouchPoints',{get:()=>5})");p.goto(U);p.wait_for_selector('.map');ck(p.is_visible('#get') and tx in p.inner_text('.band'),f'{n}: botón de instalar en la portada');p.screenshot(path=f'{OUT}/portada-{n}.png')
+            p=new(w,h,user_agent=ua,has_touch=n!='windows');n=='ipad' and p.add_init_script("Object.defineProperty(Navigator.prototype,'maxTouchPoints',{get:()=>5})");p.goto(U);p.wait_for_selector('.nodo');ck(p.is_visible('#get') and tx in p.inner_text('.band'),f'{n}: botón de instalar en la portada');p.screenshot(path=f'{OUT}/portada-{n}.png')
             p.click('.band a[href="#instalar"]');p.wait_for_selector('h1:has-text("Instalar en")');v=p.evaluate("[...document.querySelectorAll('.wrap a.pri')].filter(a=>!a.closest('details')).map(a=>a.href)")
             ck((len(v)==1 and v[0].endswith(href)) if href else (v==[] and 'Agregar a inicio' in p.inner_text('.wrap ol >> nth=0')),f'{n}: opción correcta {v}');ck(p.evaluate('document.documentElement.scrollWidth<=innerWidth') and not p.errs,f'{n}: sin desborde ni errores {p.errs}');p.screenshot(path=f'{OUT}/instalar-{n}.png')
             if n=='celular':
@@ -51,9 +51,9 @@ with sync_playwright() as pw:
         if PART:b.close();print('FALLAS:',fails);sys.exit(bool(fails))
     if 'nube' not in PART:
         # 1. rutas y desbordes
-        R=['inicio','nivel','ruta','u-b1-2','palabras','repaso','errores','libros','libro-stories','taller','dictado','mixto','repite','tutor','progreso','examenes','enlaces']
+        R=['inicio','nivel','ruta','u-b1-2','palabras','repaso','tarjetas','aprende','veloz','mas','l-a1-1.0','salto-b1-1','errores','libros','libro-stories','taller','dictado','mixto','repite','tutor','progreso','examenes','enlaces']
         for w,h in((1280,860),(375,740)):
-            p=new(w,h);p.goto(U);p.wait_for_selector('.map')
+            p=new(w,h);p.goto(U);p.wait_for_selector('.nodo')
             for r in R:
                 p.evaluate(f"location.hash='{r}'");p.wait_for_timeout(120)
                 o=p.evaluate('document.documentElement.scrollWidth-innerWidth')
@@ -72,7 +72,7 @@ with sync_playwright() as pw:
             ok=p.inner_text('.fb');assert ok.startswith('Correcto'),(q,ok);p.click('.fb + .pri')
         ck('100 %' in p.inner_text('#z'),'cuestionario perfecto da 100 %')
         ck(p.evaluate("Object.keys(JSON.parse(localStorage['rutac1.cards'])).length")==8,'8 palabras entran al repaso')
-        p.goto(U+'#repaso');p.wait_for_selector('#see');p.click('#see');p.click('[data-g="2"]');p.wait_for_timeout(50);ck('Quedan 7' in p.inner_text('#z'),'repaso espaciado avanza')
+        p.goto(U+'#tarjetas');p.wait_for_selector('#see');p.click('#see');p.click('[data-g="2"]');p.wait_for_timeout(50);ck('Quedan 7' in p.inner_text('#z'),'repaso espaciado avanza')
         # 3. prueba de nivel: todo mal lleva a A1
         p.goto(U+'#nivel');p.wait_for_selector('.q')
         for _ in range(30):
@@ -96,7 +96,7 @@ with sync_playwright() as pw:
         ck(not p.errs,f'sin errores {p.errs[:3]}')
     if 'web' in PART:b.close();print('FALLAS:',fails);sys.exit(bool(fails))
     # 6. dentro de Claude (simulado): escritura, habla, IA, Notion, nube
-    p=new(mock=True);p.goto(U);p.wait_for_selector('.map');p.wait_for_timeout(300)
+    p=new(mock=True);p.goto(U);p.wait_for_selector('.nodo');p.wait_for_timeout(300)
     for e,s in(('toefl','writing'),('toefl','speaking'),('ielts','writing'),('ielts','speaking')):
         p.goto(U+'#examenes');p.click(f'[data-e="{e}"][data-s="{s}"]');p.click('#st')
         for _ in range(40):
